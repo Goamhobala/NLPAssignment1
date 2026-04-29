@@ -1,0 +1,3 @@
+[submodule "dataset/masakhane-nlu"]
+	path = dataset/masakhane-nlu
+	url = git@github.com:masakhane-io/masakhane-nlu.git
