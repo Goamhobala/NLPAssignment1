@@ -7,44 +7,55 @@ import pandas as pd
 import numpy as np
 import string
 
+"""
+This is not really needed
+- Dataset_root_path: is for configuration of dataset for dataloader
+- Languages (not used anywhere currently): here to help remember which two languages we are working with.
+"""
 config = {
     "languages": ["xho", "orm"],
     "dataset_root_path": Path("dataset") / "masakhane-nlu" / "InjongoIntent"
 }
 
-
 def main():
-    tune_baselines()
-    # test_baselines()
+    # tune_baselines(language="orm")
+    # tune_baselines(language="xho")
+    test_baselines(language="orm")
+    # test_baselines(language="xho")
 
+def tune_baselines(language="orm"):
+    """
+    Does hyperparameter tuning for the two baseline pipelines (character n-gram and unigram) using GridSearchCV.
+    Prints the best hyperparameters and the corresponding dev and test accuracies.
 
-def tune_baselines():
-    data_loader = DataLoader(language="orm")
-    train = data_loader.load_data(feature_set="train")
-    val = data_loader.load_data(feature_set="dev")
-    # test = data_loader.load_data(feature_set="test")
+    #### Currently best hyperparameters found for ORM:
+    ##### Character N-Gram Pipeline
+    - Best Character N-Gram Parameters: {'model__C': 1.0, 'vectoriser__n_range': (3, 5)}
+    - Best Dev Accuracy: 0.9375
+    ##### Unigram Pipeline
+    - Best Unigram Parameters: {'model__C': 5.0}
+    - Best Dev Accuracy: 0.89375
+    """
+
+    data_loader = DataLoader(language=language)
+    # Read the function docstring for more details on why we are using a predefined split here.
+    combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
+    _, _, test = data_loader.get_all_data()
 
     # hyperparameter grids for tuning
+
+    # this takes a long time.
+    # character_ngram_param_grid = {
+    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0],
+    #     "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)]
+    # }
     character_ngram_param_grid = {
         "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0],
-        "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)]
+        "vectoriser__n_range": [(3, 3)]
     }
-
     unigram_param_grid = {
         "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0]
     }
-
-    # prepare the data for the predefined split. To prevent cross validation
-    # combine the data
-    combined_X = pd.concat([train["text"], val["text"]], ignore_index=True)
-    combined_Y = pd.concat([train["intent"], val["intent"]], ignore_index=True)
-
-    # create the split map
-    # -1 = training set, 0 = validation set
-    train_indices = np.full(len(train), -1)
-    val_indices = np.full(len(val), 0)
-    test_fold = np.concatenate([train_indices, val_indices])
-    ps = PredefinedSplit(test_fold)
 
     # base_line models
     unigram_pipeline = Pipeline([
@@ -53,7 +64,7 @@ def tune_baselines():
     ])
 
     character_ngram_pipeline = Pipeline([
-        ("vectoriser", CharacterNGramVectoriser(n_range=(2,3))),
+        ("vectoriser", CharacterNGramVectoriser(n_range=(3, 5))),
         ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
     ])
 
@@ -63,33 +74,39 @@ def tune_baselines():
         estimator=character_ngram_pipeline,
         param_grid=character_ngram_param_grid,
         cv=ps,
-        n_jobs=-1
+        n_jobs=-1   # runs the cv in parallel with all cores
     )
     character_ngram_grid_search.fit(combined_X, combined_Y)
+    character_ngram_test_score = character_ngram_grid_search.score(test["text"], test["intent"])
 
     print(f"Best Character N-Gram Parameters: {character_ngram_grid_search.best_params_}")
     print(f"Best Dev Accuracy: {character_ngram_grid_search.best_score_}")
+    print(f"Test Accuracy: {character_ngram_test_score}")
 
-
-    print("--- Tuning Unigram Pipeline (Predefined Split) ---")
+    print("--- Tuning Unigram Pipeline ---")
 
     unigram_grid_search = GridSearchCV(
         estimator=unigram_pipeline,
         param_grid=unigram_param_grid,
         cv=ps,
-        n_jobs=-1
+        n_jobs=-1   # runs the cv in parallel with all cores
     )
     unigram_grid_search.fit(combined_X, combined_Y)
+    unigram_test_score = unigram_grid_search.score(test["text"], test["intent"])
 
     print(f"Best Unigram Parameters: {unigram_grid_search.best_params_}")
     print(f"Best Dev Accuracy: {unigram_grid_search.best_score_}")
+    print(f"Test Accuracy: {unigram_test_score}")
 
 
-def test_baselines():
-    data_loader = DataLoader(language="orm")
-    train = data_loader.load_data(feature_set="train")
-    val = data_loader.load_data(feature_set="dev")
-    # test = data_loader.load_data(feature_set="test")
+def test_baselines(language="orm"):
+    """
+    Tests the two baseline pipelines (character n-gram and unigram) with default hyperparameters.
+    Prints the dev accuracy and some false predictions.
+    """
+
+    data_loader = DataLoader(language=language)
+    train, val, test = data_loader.get_all_data()
 
     # base_line models
     unigram_pipeline = Pipeline([
@@ -105,27 +122,31 @@ def test_baselines():
     print("Unigram Pipeline")
 
     unigram_pipeline.fit(train["text"], train["intent"])
-    print(unigram_pipeline.score(val["text"], val["intent"]))
+    print(f"Unigram Pipeline Score: {unigram_pipeline.score(val["text"], val["intent"])}")
 
+    print("False Predictions:")
     predictions = unigram_pipeline.predict(val["text"])
     false_mask = predictions != val["intent"]
     false_predictions = val[false_mask]
     false_predictions["predicted_intent"] = predictions[false_mask]
-    print(false_predictions)
-
+    print(false_predictions.head())
+    print()
 
     print("Character N-Gram Pipeline")
 
     character_ngram_pipeline.fit(train["text"], train["intent"])
-    print(character_ngram_pipeline.score(val["text"], val["intent"]))
+    print(f"Character N-Gram Pipeline Score: {character_ngram_pipeline.score(val["text"], val["intent"])}")
 
+    print("False Predictions:")
     predictions = character_ngram_pipeline.predict(val["text"])
     false_mask = predictions != val["intent"]
     false_predictions = val[false_mask]
     false_predictions["predicted_intent"] = predictions[false_mask]
-    print(false_predictions)
+    print(false_predictions.head())
 
 class DataLoader:
+    """ Dataloader class with helper functions to load the data in desired formats"""
+
     def __init__(self, language):
         self.language = language
 
@@ -136,7 +157,42 @@ class DataLoader:
 
         return data[["text", "intent"]]
 
+    def get_all_data(self):
+        """Loads all the data (train, test, and validation) and returns a single DataFrame."""
+        train = self.load_data(feature_set="train")
+        val = self.load_data(feature_set="dev")
+        test = self.load_data(feature_set="test")
+
+        return train, val, test
+
+    def predefined_dataset_split(self):
+        """
+        ### Returns
+            - combined_X: the combined text data from the training and validation sets
+            - combined_Y: the combined intent labels from the training and validation sets
+            - ps: a PredefinedSplit object that can be used for cross-validation with the combined data
+
+        By default GridSearchCV uses cross-validation, We use predefined split to use validation to tune just on validation set.
+
+        https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.PredefinedSplit.html
+        """
+        train = self.load_data(feature_set="train")
+        val = self.load_data(feature_set="dev")
+
+        # stack/combine data vertically (rows)
+        combined_X = pd.concat([train["text"], val["text"]], ignore_index=True)
+        combined_Y = pd.concat([train["intent"], val["intent"]], ignore_index=True)
+
+        # -1 = training set (exclude samples from any test set), 0 = validation set
+        train_indices = np.full(len(train), -1)
+        val_indices = np.full(len(val), 0)
+        test_fold = np.concatenate([train_indices, val_indices])
+        ps = PredefinedSplit(test_fold)
+
+        return combined_X, combined_Y, ps
+
 class BagOfWordsVectoriser(BaseEstimator, TransformerMixin):
+    """Bag-of-words Transformer. Split on spaces between words. Code is compatible with sklearn pipelines."""
     def __init__(self):
         self.vocabulary = {}
 
@@ -184,6 +240,7 @@ class BagOfWordsVectoriser(BaseEstimator, TransformerMixin):
 
 
 class CharacterNGramVectoriser(BaseEstimator, TransformerMixin):
+    """Character N-Gram Transformer. Like a sliding window operation on the text. Code is compatible with sklearn pipelines."""
     def __init__(self, n_range=(2, 3)):
         self.n_range = n_range
         self.vocabulary = {}
