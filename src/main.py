@@ -202,6 +202,8 @@ class BagOfWordsVectoriser(BaseEstimator, TransformerMixin):
         - X: Panda Series of text data
 
         Fits the vectoriser to the data. Builds the vocabulary."""
+        self.vocabulary = {}
+
         for document in X:
             document = self.document_normalisation(document)
             words = document.split(" ")
@@ -246,6 +248,8 @@ class CharacterNGramVectoriser(BaseEstimator, TransformerMixin):
         self.vocabulary = {}
 
     def fit(self, X, Y=None):
+        self.vocabulary = {}
+        
         for document in X:
             document = self.document_normalisation(document)
             n_grams = self.get_n_grams(document)
