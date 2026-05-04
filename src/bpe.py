@@ -4,7 +4,7 @@ from math import inf
 import unicodedata 
 from collections import Counter, defaultdict
 import argparse
-
+from sklearn.feature_extraction.text import TfidfVectorizer
 class BPE:
     def __init__(self, input_file):
         self.merges = {}
@@ -127,6 +127,7 @@ class BPE:
         #normalise text to get rid of unicode variations
         word_map = {}
         output_lines = []
+
         for datum in self.__read_jsonl(input_file):
             encoded_sentence = []
             for token in datum["text"].split():
