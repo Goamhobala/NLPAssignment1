@@ -27,8 +27,10 @@ def main():
     # tune_baselines(language="xho")
     # test_baselines(language="orm")
     # test_baselines(language="xho")
-    # tune_bpe_tfidf(language="orm")
+    tune_bpe_tfidf(language="orm")
     tune_bpe_tfidf(language="xho")
+    # tune_bpe_baseline(language="orm")
+    # tune_bpe_baseline(language="xho")
 
 def tune_baselines(language="orm"):
     """
@@ -104,20 +106,58 @@ def tune_baselines(language="orm"):
     print(f"Best Unigram Parameters: {unigram_grid_search.best_params_}")
     print(f"Best Dev Accuracy: {unigram_grid_search.best_score_}")
     print(f"Test Accuracy: {unigram_test_score}")
+
+def tune_bpe_baseline(language="xho"):
+    """
+    Tunes the BPE tokeniser with different hyperparameters.
+    For orm:
+    Best BPE Baseline Parameters: {'bpe__vocab_size': 1500, 'model__C': 10.0}
+    Best Dev Accuracy: 0.909375
+    Test Accuracy: 0.88125
+    For xho:
+    Best BPE Baseline Parameters: {'bpe__vocab_size': 1500, 'model__C': 0.5}
+    Best Dev Accuracy: 0.95
+    Test Accuracy: 0.9484375
+    """
+    data_loader = DataLoader(language=language)
+    # Read the function docstring for more details on why we are using a predefined split here.
+    combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
+    _, _, test = data_loader.get_all_data()
+
+    param_grid = {
+        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
+        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
+    }
+    bpe_tfidf_pipeline = Pipeline([
+        ("bpe", BPETokeniserAdapter()),
+        ("vectoriser", BagOfWordsVectoriser()),
+        ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
+    ])
     
+    grid_search = GridSearchCV(
+        estimator=bpe_tfidf_pipeline,
+        param_grid=param_grid,
+        cv=ps,
+        n_jobs=-1   # runs the cv in parallel with all cores
+    )
+    grid_search.fit(combined_X, combined_Y)
+    bpe_baseline_test_score = grid_search.score(test["text"], test["intent"])
+    
+    print(f"Best BPE Baseline Parameters: {grid_search.best_params_}")
+    print(f"Best Dev Accuracy: {grid_search.best_score_}")
+    print(f"Test Accuracy: {bpe_baseline_test_score}")
+
 def tune_bpe_tfidf(language="xho"):
     """
     Tunes the BPE tokeniser with different hyperparameters.
-    For xho:
-    Best BPE TF-IDF Parameters: {'bpe__vocab_size': 750, 'tfidf__min_df': 1}
-    Best Dev Accuracy: 0.953125
-    Test Accuracy: 0.9578125
-    
     For orm:
-    Best BPE TF-IDF Parameters: {'bpe__vocab_size': 2000, 'tfidf__min_df': 1}
-    Best Dev Accuracy: 0.925
-    Test Accuracy: 0.8984375
-    This is probably because Oromo doesn't have many affixes, so a larger vocabulary works better by capturing the frequently appeared words.
+    Best BPE TF-IDF Parameters: {'bpe__vocab_size': 2000, 'model__C': 20, 'tfidf__min_df': 1}
+    Best Dev Accuracy: 0.928125
+    Test Accuracy: 0.91875
+    For xho:
+    Best BPE TF-IDF Parameters: {'bpe__vocab_size': 1500, 'model__C': 15.0, 'tfidf__min_df': 3}
+    Best Dev Accuracy: 0.965625
+    Test Accuracy: 0.96875
     """
     data_loader = DataLoader(language=language)
     # Read the function docstring for more details on why we are using a predefined split here.
@@ -127,6 +167,7 @@ def tune_bpe_tfidf(language="xho"):
     param_grid = {
         "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
         "tfidf__min_df": [1, 2, 3, 5],
+        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
     }
     bpe_tfidf_pipeline = Pipeline([
         ("bpe", BPETokeniserAdapter()),
