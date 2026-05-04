@@ -1,12 +1,16 @@
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import GridSearchCV, PredefinedSplit
 from sklearn.base import BaseEstimator, TransformerMixin
+from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.pipeline import Pipeline
 from pathlib import Path
+import json
+import tempfile
 import pandas as pd
 import numpy as np
 import string
-
+from bpe import BPE
+import os
 """
 This is not really needed
 - Dataset_root_path: is for configuration of dataset for dataloader
@@ -17,11 +21,14 @@ config = {
     "dataset_root_path": Path("dataset") / "masakhane-nlu" / "InjongoIntent"
 }
 
+
 def main():
     # tune_baselines(language="orm")
     # tune_baselines(language="xho")
-    test_baselines(language="orm")
+    # test_baselines(language="orm")
     # test_baselines(language="xho")
+    # tune_bpe_tfidf(language="orm")
+    tune_bpe_tfidf(language="xho")
 
 def tune_baselines(language="orm"):
     """
@@ -97,8 +104,54 @@ def tune_baselines(language="orm"):
     print(f"Best Unigram Parameters: {unigram_grid_search.best_params_}")
     print(f"Best Dev Accuracy: {unigram_grid_search.best_score_}")
     print(f"Test Accuracy: {unigram_test_score}")
+    
+def tune_bpe_tfidf(language="xho"):
+    """
+    Tunes the BPE tokeniser with different hyperparameters.
+    For xho:
+    Best BPE TF-IDF Parameters: {'bpe__vocab_size': 750, 'tfidf__min_df': 1}
+    Best Dev Accuracy: 0.953125
+    Test Accuracy: 0.9578125
+    
+    For orm:
+    Best BPE TF-IDF Parameters: {'bpe__vocab_size': 2000, 'tfidf__min_df': 1}
+    Best Dev Accuracy: 0.925
+    Test Accuracy: 0.8984375
+    This is probably because Oromo doesn't have many affixes, so a larger vocabulary works better by capturing the frequently appeared words.
+    """
+    data_loader = DataLoader(language=language)
+    # Read the function docstring for more details on why we are using a predefined split here.
+    combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
+    _, _, test = data_loader.get_all_data()
 
+    param_grid = {
+        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
+        "tfidf__min_df": [1, 2, 3, 5],
+    }
+    bpe_tfidf_pipeline = Pipeline([
+        ("bpe", BPETokeniserAdapter()),
+        ("tfidf", TfidfVectorizer(analyzer="word", sublinear_tf=True)),
+        ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
+    ])
+    
+    grid_search = GridSearchCV(
+        estimator=bpe_tfidf_pipeline,
+        param_grid=param_grid,
+        cv=ps,
+        n_jobs=-1   # runs the cv in parallel with all cores
+    )
+    grid_search.fit(combined_X, combined_Y)
+    bpe_tfidf_test_score = grid_search.score(test["text"], test["intent"])
+    
+    print(f"Best BPE TF-IDF Parameters: {grid_search.best_params_}")
+    print(f"Best Dev Accuracy: {grid_search.best_score_}")
+    print(f"Test Accuracy: {bpe_tfidf_test_score}")
+    
 
+    
+    
+    
+    
 def test_baselines(language="orm"):
     """
     Tests the two baseline pipelines (character n-gram and unigram) with default hyperparameters.
@@ -143,6 +196,9 @@ def test_baselines(language="orm"):
     false_predictions = val[false_mask]
     false_predictions["predicted_intent"] = predictions[false_mask]
     print(false_predictions.head())
+
+
+
 
 class DataLoader:
     """ Dataloader class with helper functions to load the data in desired formats"""
@@ -290,6 +346,43 @@ class CharacterNGramVectoriser(BaseEstimator, TransformerMixin):
         translator = str.maketrans("", "", string.punctuation)
         norm_doc = norm_doc.translate(translator)
         return norm_doc
+    
+    
+class BPETokeniserAdapter(BaseEstimator, TransformerMixin):
+    """
+    Adapt BPE tokeniser to ingest pandas data format.
+    """
+    def __init__(self, vocab_size=300):
+        self.vocab_size = vocab_size
+    def fit(self, X, y=None):
+        temp_jsonl = self.__create_temp_jsonl(X)
+        self.bpe_ = BPE(temp_jsonl)
+        self.bpe_.train(vocab_size=self.vocab_size, cache_trained_bpe=False)
+        os.unlink(temp_jsonl)
+        
+        return self
+                
+    def __create_temp_jsonl(self, X):
+        """
+        Create a temporary jsonl file for bpe.py to read
+        
+        Returns:
+        tempfile
+        """
+        temp_jsonl = tempfile.NamedTemporaryFile(mode="w", suffix="jsonl", delete=False)
+        
+        with open(temp_jsonl.name, "w") as f:
+            for sentence in X:
+                json.dump({"text": sentence}, f)
+                f.write("\n")
+        return temp_jsonl.name
+        
+    
+    def transform(self, X):
+        temp_jsonl = self.__create_temp_jsonl(X)
+        
+        return self.bpe_.encode(temp_jsonl, "text").strip().split("\n")
+        
 
 if __name__ == "__main__":
     main()
