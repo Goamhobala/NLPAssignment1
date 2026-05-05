@@ -3,6 +3,7 @@ from sklearn.model_selection import GridSearchCV, PredefinedSplit
 from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.pipeline import Pipeline
+from scipy.sparse import lil_matrix
 from pathlib import Path
 import json
 import tempfile
@@ -22,17 +23,29 @@ config = {
 }
 
 
+def dump_results(df, predictions, tokens, file_path):
+    """
+    Saves every row (correct and incorrect) with its prediction to file_path.
+    """
+    os.makedirs(os.path.dirname(os.path.abspath(file_path)), exist_ok=True)
+    pd.DataFrame({
+        'text': df["text"].values,
+        'true': df["intent"].values,
+        'pred': predictions,
+        'tokens': tokens
+    }).to_csv(file_path, index=False)
+
 def main():
-    # tune_baselines(language="orm")
-    # tune_baselines(language="xho")
+    tune_baselines(language="orm")
+    tune_baselines(language="xho")
     # test_baselines(language="orm")
     # test_baselines(language="xho")
-    # tune_bpe_tfidf(language="orm")
-    # tune_bpe_tfidf(language="xho")
-    # tune_bpe_baseline(language="orm")
-    # tune_bpe_baseline(language="xho")
-    tune_bpe_ngram(language="orm")
-    tune_bpe_ngram(language="xho")
+    tune_bpe_tfidf(language="orm")
+    tune_bpe_tfidf(language="xho")
+    tune_bpe_baseline(language="orm")
+    tune_bpe_baseline(language="xho")
+    # tune_bpe_ngram(language="orm")
+    # tune_bpe_ngram(language="xho")
 
 def tune_baselines(language="orm"):
     """
@@ -51,7 +64,7 @@ def tune_baselines(language="orm"):
     data_loader = DataLoader(language=language)
     # Read the function docstring for more details on why we are using a predefined split here.
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
-    _, _, test = data_loader.get_all_data()
+    _, val, test = data_loader.get_all_data()
 
     # hyperparameter grids for tuning
 
@@ -60,13 +73,21 @@ def tune_baselines(language="orm"):
     #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0],
     #     "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)]
     # }
-    character_ngram_param_grid = {
-        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0],
-        "vectoriser__n_range": [(3, 3)]
-    }
+    # character_ngram_param_grid = {
+    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0],
+    #     "vectoriser__n_range": [(3, 3)]
+    # }
+    # unigram_param_grid = {
+    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0]
+    # }
+    # For data dumping
     unigram_param_grid = {
-        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0]
+         "model__C": [5.0]
     }
+    character_ngram_param_grid = {
+         "model__C": [1.0],
+         "vectoriser__n_range": [(3, 5)]
+     }
 
     # base_line models
     unigram_pipeline = Pipeline([
@@ -93,6 +114,11 @@ def tune_baselines(language="orm"):
     print(f"Best Character N-Gram Parameters: {character_ngram_grid_search.best_params_}")
     print(f"Best Dev Accuracy: {character_ngram_grid_search.best_score_}")
     print(f"Test Accuracy: {character_ngram_test_score}")
+    word_tokens = lambda df: df["text"].str.split().str.join(" ").tolist()
+    dump_results(val,  character_ngram_grid_search.predict(val["text"]),  word_tokens(val),
+                 f"../results/experiment_{language}_ngram_dev.csv")
+    dump_results(test, character_ngram_grid_search.predict(test["text"]), word_tokens(test),
+                 f"../results/experiment_{language}_ngram_test.csv")
 
     print("--- Tuning Unigram Pipeline ---")
 
@@ -108,6 +134,10 @@ def tune_baselines(language="orm"):
     print(f"Best Unigram Parameters: {unigram_grid_search.best_params_}")
     print(f"Best Dev Accuracy: {unigram_grid_search.best_score_}")
     print(f"Test Accuracy: {unigram_test_score}")
+    dump_results(val,  unigram_grid_search.predict(val["text"]),  word_tokens(val),
+                 f"../results/experiment_{language}_unigram_dev.csv")
+    dump_results(test, unigram_grid_search.predict(test["text"]), word_tokens(test),
+                 f"../results/experiment_{language}_unigram_test.csv")
 
 def tune_bpe_baseline(language="xho"):
     """
@@ -124,18 +154,34 @@ def tune_bpe_baseline(language="xho"):
     data_loader = DataLoader(language=language)
     # Read the function docstring for more details on why we are using a predefined split here.
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
-    _, _, test = data_loader.get_all_data()
+    _, val, test = data_loader.get_all_data()
 
-    param_grid = {
-        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
-        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
-    }
+    # param_grid = {
+    #     "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
+    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
+    # }
+    # bpe_tfidf_pipeline = Pipeline([
+    #     ("bpe", BPETokeniserAdapter()),
+    #     ("vectoriser", BagOfWordsVectoriser()),
+    #     ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
+    # ])
+    # For data dumping
+    if language=="orm":
+        param_grid = {
+            "bpe__vocab_size": [1500],
+            "model__C": [10.0]
+        }
+    else:
+        param_grid = {
+            "bpe__vocab_size": [1500],
+            "model__C": [0.5]
+        }
     bpe_tfidf_pipeline = Pipeline([
         ("bpe", BPETokeniserAdapter()),
         ("vectoriser", BagOfWordsVectoriser()),
         ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
     ])
-    
+
     grid_search = GridSearchCV(
         estimator=bpe_tfidf_pipeline,
         param_grid=param_grid,
@@ -144,31 +190,59 @@ def tune_bpe_baseline(language="xho"):
     )
     grid_search.fit(combined_X, combined_Y)
     bpe_baseline_test_score = grid_search.score(test["text"], test["intent"])
-    
+
     print(f"Best BPE Baseline Parameters: {grid_search.best_params_}")
     print(f"Best Dev Accuracy: {grid_search.best_score_}")
     print(f"Test Accuracy: {bpe_baseline_test_score}")
+    bpe_step = grid_search.best_estimator_.named_steps['bpe']
+    dump_results(val,  grid_search.predict(val["text"]),  bpe_step.transform(val["text"]),
+                 f"../results/experiment_{language}_bpe_baseline_dev.csv")
+    dump_results(test, grid_search.predict(test["text"]), bpe_step.transform(test["text"]),
+                 f"../results/experiment_{language}_bpe_baseline_test.csv")
 
 def tune_bpe_ngram(language="xho"):
     """
-    "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)]
+    Orm:
+    Best BPE N-gram Parameters: {'bpe__vocab_size': 1500, 'model__C': 0.5, 'vectoriser__n_range': (3, 5)}
+    Best Dev Accuracy: 0.934375
+    Test Accuracy: 0.9265625
+    Xho:
+    Best BPE N-gram Parameters: {'bpe__vocab_size': 300, 'model__C': 0.1, 'vectoriser__n_range': (3, 5)}
+    Best Dev Accuracy: 0.971875
+    Test Accuracy: 0.9671875
     """
     data_loader = DataLoader(language=language)
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
-    _, _, test = data_loader.get_all_data()
+    _, val, test = data_loader.get_all_data()
+    # Original param grid
+    # param_grid = {
+    #     "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500,2000],
+    #     # "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
+    #     "vectoriser_n_range": [(3, 5), (3, 6), (4, 6), (3,7)],
+    #     "model__C": [0.01, 0.1, 0.5, 1, 3, 5, 10, 15, 20, 30, 50, 100]
+    # }
     
-    param_grid = {
-        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
-        "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
-        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
-    }
-    
+    if language =="orm":
+        param_grid = {
+        "bpe__vocab_size": [ 1500],
+        # "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
+        "vectoriser__n_range": [(3, 5)],
+        "model__C": [0.5]
+        }
+    else:
+        param_grid = {
+        "bpe__vocab_size": [ 300],
+        # "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
+        "vectoriser__n_range": [(3, 5)],
+        "model__C": [0.1]
+        }
+
     bpe_ngram_pipeline = Pipeline([
         ("bpe", BPETokeniserAdapter()),
         ("vectoriser", CharacterNGramVectoriser()),
         ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
     ])
-    
+
     grid_search = GridSearchCV(
         estimator=bpe_ngram_pipeline,
         param_grid=param_grid,
@@ -177,10 +251,15 @@ def tune_bpe_ngram(language="xho"):
     )
     grid_search.fit(combined_X, combined_Y)
     bpe_ngram_test_score = grid_search.score(test["text"], test["intent"])
-    
+
     print(f"Best BPE N-gram Parameters: {grid_search.best_params_}")
     print(f"Best Dev Accuracy: {grid_search.best_score_}")
     print(f"Test Accuracy: {bpe_ngram_test_score}")
+    bpe_step = grid_search.best_estimator_.named_steps['bpe']
+    dump_results(val,  grid_search.predict(val["text"]),  bpe_step.transform(val["text"]),
+                 f"../results/experiment_{language}_bpe_ngram_dev.csv")
+    dump_results(test, grid_search.predict(test["text"]), bpe_step.transform(test["text"]),
+                 f"../results/experiment_{language}_bpe_ngram_test.csv")
 
 
 def tune_bpe_tfidf(language="xho"):
@@ -198,13 +277,27 @@ def tune_bpe_tfidf(language="xho"):
     data_loader = DataLoader(language=language)
     # Read the function docstring for more details on why we are using a predefined split here.
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
-    _, _, test = data_loader.get_all_data()
+    _, val, test = data_loader.get_all_data()
 
-    param_grid = {
-        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
-        "tfidf__min_df": [1, 2, 3, 5],
-        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
-    }
+    # For data dumping
+    if language=="orm":
+        param_grid ={
+            "bpe__vocab_size": [2000],
+            "tfidf__min_df": [1],
+            "model__C": [20]
+        }
+    else:
+        param_grid = {
+            "bpe__vocab_size": [1500],
+            "tfidf__min_df": [3],
+            "model__C": [15.0]
+        }
+    # Original param grid
+    # param_grid = {
+    #     "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500,2000],
+    #     "tfidf__min_df": [1, 2, 3, 5],
+    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
+    # }
     bpe_tfidf_pipeline = Pipeline([
         ("bpe", BPETokeniserAdapter()),
         ("tfidf", TfidfVectorizer(analyzer="word", sublinear_tf=True)),
@@ -223,12 +316,13 @@ def tune_bpe_tfidf(language="xho"):
     print(f"Best BPE TF-IDF Parameters: {grid_search.best_params_}")
     print(f"Best Dev Accuracy: {grid_search.best_score_}")
     print(f"Test Accuracy: {bpe_tfidf_test_score}")
-    
+    bpe_step = grid_search.best_estimator_.named_steps['bpe']
+    dump_results(val,  grid_search.predict(val["text"]),  bpe_step.transform(val["text"]),
+                 f"../results/experiment_{language}_bpe_tfidf_dev.csv")
+    dump_results(test, grid_search.predict(test["text"]), bpe_step.transform(test["text"]),
+                 f"../results/experiment_{language}_bpe_tfidf_test.csv")
 
-    
-    
-    
-    
+
 def test_baselines(language="orm"):
     """
     Tests the two baseline pipelines (character n-gram and unigram) with default hyperparameters.
@@ -394,21 +488,15 @@ class CharacterNGramVectoriser(BaseEstimator, TransformerMixin):
         return self
 
     def transform(self, X):
-        matrix_x = []
+        mat = lil_matrix((len(X), len(self.vocabulary)))
 
-        for document in X:
+        for i, document in enumerate(X):
             document = self.document_normalisation(document)
-            n_grams = self.get_n_grams(document)
-            vector_x = [0] * len(self.vocabulary)
-
-            for n_gram in n_grams:
+            for n_gram in self.get_n_grams(document):
                 if n_gram in self.vocabulary:
-                    index = self.vocabulary[n_gram]
-                    vector_x[index] += 1
+                    mat[i, self.vocabulary[n_gram]] += 1
 
-            matrix_x.append(vector_x)
-
-        return np.array(matrix_x)
+        return mat.tocsr()
 
     def get_n_grams(self, document):
         n_grams = []
