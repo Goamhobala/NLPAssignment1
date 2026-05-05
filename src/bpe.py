@@ -1,7 +1,7 @@
 # bpe.py
 import json
 from math import inf
-import unicodedata 
+import unicodedata
 from collections import Counter, defaultdict
 import argparse
 
@@ -12,17 +12,17 @@ class BPE:
         self.vocab = set()
         self.word_freq = defaultdict(int)
         line_generator = self.__read_jsonl(input_file)
-        
+
         for line in line_generator:
             for token in line["text"].split():
                 chars = tuple(token + "_")
                 self.word_freq[chars] += 1
-        
+
         for word_tuple, freq in self.word_freq.items():
             self.vocab.update(word_tuple)
             for i in range(len(word_tuple) - 1):
                 self.pairs[(word_tuple[i], word_tuple[i + 1])] += freq
-                
+
     def __read_jsonl(self, input_file, normalisation="NFC"):
         """
         Read JSONL file as a generator that yields pretokenised lines one line at a time
@@ -31,12 +31,12 @@ class BPE:
             for line in f:
                 datum = json.loads(line)
                 yield {**datum, "text": unicodedata.normalize(normalisation, datum["text"])}
-                
-    
+
+
     def train(self, vocab_size, cache_trained_bpe=True, cached_bpe_path="trained_bpe.json"):
         """
         Train the BPE model.
-        
+
         Args:
             vocab_size (int): The target vocabulary size.
             cache_trained_bpe (bool): Whether to cache the trained BPE merges.
@@ -47,7 +47,7 @@ class BPE:
                 with open(cached_bpe_path, "r") as f:
                     # Load the list from json
                     saved_merges = json.load(f)
-                    
+
                     # Rebuild the dictionary with tuple keys
                     self.merges = {(t1, t2): rank for t1, t2, rank in saved_merges}
                 print("Loaded trained BPE from cache")
@@ -55,7 +55,7 @@ class BPE:
             except FileNotFoundError:
                 print("No cache found. Starting training...")
                 pass
-        
+
         num_merge = vocab_size - len(self.vocab) # to get the number of merges we can do
         for k in range(num_merge):
             if not self.pairs:
@@ -64,22 +64,25 @@ class BPE:
             # Reconstruct pairs from word_freq
             # most_common(1) returns [((t1, t2), count)]
             t1, t2 = self.pairs.most_common(1)[0][0]
+
+            self.vocab.add(t1 + t2)
+
             # merge stores the priority so the right merge is applied. Use a dict for O(1)
             self.merges[(t1, t2)] = k
             self.__merge(t1, t2)
-        
+
         if cache_trained_bpe:
             with open(cached_bpe_path, "w") as f:
                 # Convert the Tuple-keyed dict into a safe List of Lists
                 # because JSON doesn't support tuple keys
                 merges_to_save = [[t1, t2, rank] for (t1, t2), rank in self.merges.items()]
                 json.dump(merges_to_save, f)
-        
+
 
     def __merge(self, t1, t2):
         """
         naviely merge all occurrences of t1 and t2 in word tuples.
-        
+
         Args:
             t1, t2: Tuple elements to merge
         """
@@ -98,12 +101,12 @@ class BPE:
 
         self.word_freq = new_word_freq
         self.pairs = self.__update_pairs()
-        
-    
+
+
     def __update_pairs(self):
         """
         Naive update pairs counter based on current word frequencies.
-        
+
         Returns:
             Updated pairs counter
         """
@@ -112,7 +115,7 @@ class BPE:
             for i in range(len(word_tuple) - 1):
                 pairs[(word_tuple[i], word_tuple[i + 1])] += freq
         return pairs
-    
+
     def encode(self, input_file, output_format="text"):
         """
         Encode text using the trained BPE model.
@@ -147,21 +150,21 @@ class BPE:
 
         # Join everything at the very end
         return "\n".join(output_lines) + "\n"
-    
+
     def __encode_word(self, word):
         """
         Encode a single word using the trained BPE model.
-        
+
         Args:
             word: Tuple of characters representing a word
-            
+
         Returns:
             List of BPE tokens for the word
         """
 
         word = list(word)
 
-       
+
        # nothing to merge if word is a single char
         while len(word) > 1:
             new_word = []
@@ -180,7 +183,7 @@ class BPE:
                 if j == len(word) - 1:
                     new_word.append(word[j])
                     break
-                
+
                 if word[j] == min_pair[0] and word[j + 1] == min_pair[1]:
                     new_word.append(min_pair[0] + min_pair[1])
                     j += 2
@@ -188,10 +191,10 @@ class BPE:
                     new_word.append(word[j])
                     j += 1
             word = new_word
-        
+
         return tuple(word)
-                
-    
+
+
     def decode(self, tokens):
         pass
 
@@ -211,4 +214,4 @@ if __name__ == "__main__":
     result = bpe.encode(args.encode_file, output_format=args.output_format)
     with open(args.output_file, "w") as f:
         f.write(result)
-    
+
