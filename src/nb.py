@@ -9,6 +9,11 @@ def main():
     naive_bayes_hyperparameter()
 
 def naive_bayes_hyperparameter():
+    """
+    Best Validation Accuracy : 0.9094
+    Best k (BPE merges)      : 1500
+    Best alpha (smoothing)   : 0.1
+    """
     dl = DataLoader("orm")
 
     # hyperparameter grid
