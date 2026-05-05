@@ -4,7 +4,7 @@ from math import inf
 import unicodedata 
 from collections import Counter, defaultdict
 import argparse
-from sklearn.feature_extraction.text import TfidfVectorizer
+
 class BPE:
     def __init__(self, input_file):
         self.merges = {}

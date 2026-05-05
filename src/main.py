@@ -27,10 +27,12 @@ def main():
     # tune_baselines(language="xho")
     # test_baselines(language="orm")
     # test_baselines(language="xho")
-    tune_bpe_tfidf(language="orm")
-    tune_bpe_tfidf(language="xho")
+    # tune_bpe_tfidf(language="orm")
+    # tune_bpe_tfidf(language="xho")
     # tune_bpe_baseline(language="orm")
     # tune_bpe_baseline(language="xho")
+    tune_bpe_ngram(language="orm")
+    tune_bpe_ngram(language="xho")
 
 def tune_baselines(language="orm"):
     """
@@ -146,6 +148,40 @@ def tune_bpe_baseline(language="xho"):
     print(f"Best BPE Baseline Parameters: {grid_search.best_params_}")
     print(f"Best Dev Accuracy: {grid_search.best_score_}")
     print(f"Test Accuracy: {bpe_baseline_test_score}")
+
+def tune_bpe_ngram(language="xho"):
+    """
+    "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)]
+    """
+    data_loader = DataLoader(language=language)
+    combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
+    _, _, test = data_loader.get_all_data()
+    
+    param_grid = {
+        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
+        "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
+        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
+    }
+    
+    bpe_ngram_pipeline = Pipeline([
+        ("bpe", BPETokeniserAdapter()),
+        ("vectoriser", CharacterNGramVectoriser()),
+        ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
+    ])
+    
+    grid_search = GridSearchCV(
+        estimator=bpe_ngram_pipeline,
+        param_grid=param_grid,
+        cv=ps,
+        n_jobs=-1   # runs the cv in parallel with all cores
+    )
+    grid_search.fit(combined_X, combined_Y)
+    bpe_ngram_test_score = grid_search.score(test["text"], test["intent"])
+    
+    print(f"Best BPE N-gram Parameters: {grid_search.best_params_}")
+    print(f"Best Dev Accuracy: {grid_search.best_score_}")
+    print(f"Test Accuracy: {bpe_ngram_test_score}")
+
 
 def tune_bpe_tfidf(language="xho"):
     """
