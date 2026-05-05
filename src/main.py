@@ -36,16 +36,16 @@ def dump_results(df, predictions, tokens, file_path):
     }).to_csv(file_path, index=False)
 
 def main():
-    tune_baselines(language="orm")
-    tune_baselines(language="xho")
-    # test_baselines(language="orm")
-    # test_baselines(language="xho")
-    tune_bpe_tfidf(language="orm")
-    tune_bpe_tfidf(language="xho")
-    tune_bpe_baseline(language="orm")
-    tune_bpe_baseline(language="xho")
-    # tune_bpe_ngram(language="orm")
-    # tune_bpe_ngram(language="xho")
+    # tune_baselines(language="orm")
+    # tune_baselines(language="xho")
+    # # test_baselines(language="orm")
+    # # test_baselines(language="xho")
+    # tune_bpe_tfidf(language="orm")
+    # tune_bpe_tfidf(language="xho")
+    # tune_bpe_baseline(language="orm")
+    # tune_bpe_baseline(language="xho")
+    tune_bpe_ngram(language="orm")
+    tune_bpe_ngram(language="xho")
 
 def tune_baselines(language="orm"):
     """
@@ -215,12 +215,12 @@ def tune_bpe_ngram(language="xho"):
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
     _, val, test = data_loader.get_all_data()
     # Original param grid
-    # param_grid = {
-    #     "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500,2000],
-    #     # "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
-    #     "vectoriser_n_range": [(3, 5), (3, 6), (4, 6), (3,7)],
-    #     "model__C": [0.01, 0.1, 0.5, 1, 3, 5, 10, 15, 20, 30, 50, 100]
-    # }
+    param_grid = {
+        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500,2000],
+        # "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
+        "vectoriser_n_range": [(1,2), (1,3), (2,3), (2,4),(3, 5)],
+        "model__C": [0.01, 0.1, 0.5, 1, 3, 5, 10, 15, 20, 30, 50, 100]
+    }
     
     if language =="orm":
         param_grid = {
