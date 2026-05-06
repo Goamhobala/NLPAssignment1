@@ -1,6 +1,6 @@
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import GridSearchCV, PredefinedSplit
-from sklearn.base import BaseEstimator, TransformerMixin
+from sklearn.base import BaseEstimator, TransformerMixin, clone
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.pipeline import Pipeline
 from scipy.sparse import lil_matrix
@@ -35,6 +35,27 @@ def dump_results(df, predictions, tokens, file_path):
         'tokens': tokens
     }).to_csv(file_path, index=False)
 
+def dump_weights(model, vocab, file_path, top_n=50):
+    """
+    Saves the top-N highest-weighted tokens per intent class to file_path.
+    Columns: intent, rank, token, weight.
+    """
+    os.makedirs(os.path.dirname(os.path.abspath(file_path)), exist_ok=True)
+    idx_to_token = {idx: token for token, idx in vocab.items()}
+    rows = []
+    for cidx, class_name in enumerate(model.classes_):
+        weights = model.coef_[cidx]
+        top_indices = np.argsort(weights)[::-1][:top_n]
+        for rank, token_idx in enumerate(top_indices):
+            rows.append({
+                'intent': class_name,
+                'rank': rank + 1,
+                'token': idx_to_token[token_idx],
+                'weight': float(weights[token_idx])
+            })
+    pd.DataFrame(rows).to_csv(file_path, index=False)
+
+
 def main():
     # tune_baselines(language="orm")
     # tune_baselines(language="xho")
@@ -44,13 +65,15 @@ def main():
     # tune_bpe_tfidf(language="xho")
     # tune_bpe_baseline(language="orm")
     # tune_bpe_baseline(language="xho")
-    tune_bpe_ngram(language="orm")
-    tune_bpe_ngram(language="xho")
+    # tune_bpe_ngram(language="orm")
+    # tune_bpe_ngram(language="xho")
+    plot_bpe_vocab_size()
 
 def tune_baselines(language="orm"):
     """
     Does hyperparameter tuning for the two baseline pipelines (character n-gram and unigram) using GridSearchCV.
     Prints the best hyperparameters and the corresponding dev and test accuracies.
+    Returns the fitted GridSearchCV for the character n-gram pipeline so cv_results_ can be used for analysis.
 
     #### Currently best hyperparameters found for ORM:
     ##### Character N-Gram Pipeline
@@ -66,28 +89,17 @@ def tune_baselines(language="orm"):
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
     _, val, test = data_loader.get_all_data()
 
-    # hyperparameter grids for tuning
-
-    # this takes a long time.
-    # character_ngram_param_grid = {
-    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0],
-    #     "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)]
-    # }
-    # character_ngram_param_grid = {
-    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0],
-    #     "vectoriser__n_range": [(3, 3)]
-    # }
-    # unigram_param_grid = {
-    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0]
-    # }
     # For data dumping
     unigram_param_grid = {
          "model__C": [5.0]
     }
-    character_ngram_param_grid = {
-         "model__C": [1.0],
-         "vectoriser__n_range": [(3, 5)]
-     }
+    if param_grid is None:
+        character_ngram_param_grid = {
+            "model__C": [1.0],
+            "vectoriser__n_range": [(3, 5)]
+        }
+    else:
+        character_ngram_param_grid = param_grid
 
     # base_line models
     unigram_pipeline = Pipeline([
@@ -114,30 +126,38 @@ def tune_baselines(language="orm"):
     print(f"Best Character N-Gram Parameters: {character_ngram_grid_search.best_params_}")
     print(f"Best Dev Accuracy: {character_ngram_grid_search.best_score_}")
     print(f"Test Accuracy: {character_ngram_test_score}")
-    word_tokens = lambda df: df["text"].str.split().str.join(" ").tolist()
-    dump_results(val,  character_ngram_grid_search.predict(val["text"]),  word_tokens(val),
+    
+    fitted_vectoriser = character_ngram_grid_search.best_estimator_.named_steps['vectoriser']
+    fitted_model = character_ngram_grid_search.best_estimator_.named_steps['model']
+    ngram_tokens = lambda df: [
+        " ".join(fitted_vectoriser.get_n_grams(fitted_vectoriser.document_normalisation(text)))
+        for text in df["text"]
+    ]
+    dump_results(val,  character_ngram_grid_search.predict(val["text"]),  ngram_tokens(val),
                  f"../results/experiment_{language}_ngram_dev.csv")
-    dump_results(test, character_ngram_grid_search.predict(test["text"]), word_tokens(test),
+    dump_results(test, character_ngram_grid_search.predict(test["text"]), ngram_tokens(test),
                  f"../results/experiment_{language}_ngram_test.csv")
+    dump_weights(fitted_model, fitted_vectoriser.vocabulary,
+                 f"../results/experiment_{language}_ngram_weights.csv")
 
-    print("--- Tuning Unigram Pipeline ---")
+    # print("--- Tuning Unigram Pipeline ---")
 
-    unigram_grid_search = GridSearchCV(
-        estimator=unigram_pipeline,
-        param_grid=unigram_param_grid,
-        cv=ps,
-        n_jobs=-1   # runs the cv in parallel with all cores
-    )
-    unigram_grid_search.fit(combined_X, combined_Y)
-    unigram_test_score = unigram_grid_search.score(test["text"], test["intent"])
+    # unigram_grid_search = GridSearchCV(
+    #     estimator=unigram_pipeline,
+    #     param_grid=unigram_param_grid,
+    #     cv=ps,
+    #     n_jobs=-1   # runs the cv in parallel with all cores
+    # )
+    # unigram_grid_search.fit(combined_X, combined_Y)
+    # unigram_test_score = unigram_grid_search.score(test["text"], test["intent"])
 
-    print(f"Best Unigram Parameters: {unigram_grid_search.best_params_}")
-    print(f"Best Dev Accuracy: {unigram_grid_search.best_score_}")
-    print(f"Test Accuracy: {unigram_test_score}")
-    dump_results(val,  unigram_grid_search.predict(val["text"]),  word_tokens(val),
-                 f"../results/experiment_{language}_unigram_dev.csv")
-    dump_results(test, unigram_grid_search.predict(test["text"]), word_tokens(test),
-                 f"../results/experiment_{language}_unigram_test.csv")
+    # print(f"Best Unigram Parameters: {unigram_grid_search.best_params_}")
+    # print(f"Best Dev Accuracy: {unigram_grid_search.best_score_}")
+    # print(f"Test Accuracy: {unigram_test_score}")
+    # dump_results(val,  unigram_grid_search.predict(val["text"]),  word_tokens(val),
+    #              f"../results/experiment_{language}_unigram_dev.csv")
+    # dump_results(test, unigram_grid_search.predict(test["text"]), word_tokens(test),
+    #              f"../results/experiment_{language}_unigram_test.csv")
 
 def tune_bpe_baseline(language="xho"):
     """
@@ -156,26 +176,26 @@ def tune_bpe_baseline(language="xho"):
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
     _, val, test = data_loader.get_all_data()
 
-    # param_grid = {
-    #     "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
-    #     "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
-    # }
-    # bpe_tfidf_pipeline = Pipeline([
-    #     ("bpe", BPETokeniserAdapter()),
-    #     ("vectoriser", BagOfWordsVectoriser()),
-    #     ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
-    # ])
+    param_grid = {
+        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500, 2000],
+        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
+    }
+    bpe_tfidf_pipeline = Pipeline([
+        ("bpe", BPETokeniserAdapter()),
+        ("vectoriser", BagOfWordsVectoriser()),
+        ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
+    ])
     # For data dumping
-    if language=="orm":
-        param_grid = {
-            "bpe__vocab_size": [1500],
-            "model__C": [10.0]
-        }
-    else:
-        param_grid = {
-            "bpe__vocab_size": [1500],
-            "model__C": [0.5]
-        }
+    # if language=="orm":
+    #     param_grid = {
+    #         "bpe__vocab_size": [1500],
+    #         "model__C": [10.0]
+    #     }
+    # else:
+    #     param_grid = {
+    #         "bpe__vocab_size": [1500],
+    #         "model__C": [0.5]
+    #     }
     bpe_tfidf_pipeline = Pipeline([
         ("bpe", BPETokeniserAdapter()),
         ("vectoriser", BagOfWordsVectoriser()),
@@ -196,10 +216,61 @@ def tune_bpe_baseline(language="xho"):
     print(f"Best Dev Accuracy: {grid_search.best_score_}")
     print(f"Test Accuracy: {bpe_baseline_test_score}")
     bpe_step = grid_search.best_estimator_.named_steps['bpe']
+    
     dump_results(val,  grid_search.predict(val["text"]),  bpe_step.transform(val["text"]),
                  f"../results/experiment_{language}_bpe_baseline_dev.csv")
     dump_results(test, grid_search.predict(test["text"]), bpe_step.transform(test["text"]),
                  f"../results/experiment_{language}_bpe_baseline_test.csv")
+
+
+def plot_bpe_vocab_size():
+    """
+    Plots dev accuracy vs bpe__vocab_size for both languages on the same plot.
+    For each vocab_size, takes the best dev accuracy across all C values.
+    """
+    import matplotlib.pyplot as plt
+
+    vocab_sizes = [100, 300, 500, 750, 1000, 1500, 2000]
+    param_grid = {
+        "bpe__vocab_size": vocab_sizes,
+        "model__C": [0.01, 0.1, 0.5, 1.0, 5.0, 10.0, 15.0, 20, 25, 50, 100]
+    }
+
+    results = {}
+    for language in ["xho", "orm"]:
+        data_loader = DataLoader(language=language)
+        combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
+
+        pipeline = Pipeline([
+            ("bpe", BPETokeniserAdapter()),
+            ("vectoriser", BagOfWordsVectoriser()),
+            ("model", LogisticRegression(solver="lbfgs", max_iter=1000))
+        ])
+        gs = GridSearchCV(estimator=pipeline, param_grid=param_grid, cv=ps, n_jobs=-1)
+        gs.fit(combined_X, combined_Y)
+
+        cv_results = pd.DataFrame(gs.cv_results_)
+        # For each vocab_size, take the best mean_test_score across all C values
+        best_per_vocab = (
+            cv_results.groupby("param_bpe__vocab_size")["mean_test_score"]
+            .max()
+            .reindex(vocab_sizes)
+        )
+        results[language] = best_per_vocab
+
+    plt.figure(figsize=(8, 5))
+    for language, scores in results.items():
+        plt.plot(vocab_sizes, scores.values, marker="o", label=language)
+
+    plt.xlabel("BPE Vocabulary Size")
+    plt.ylabel("Dev Accuracy (best C per vocab size)")
+    plt.title("BPE Vocab Size vs Dev Accuracy")
+    plt.legend()
+    plt.tight_layout()
+    plt.savefig("../results/bpe_vocab_size_plot.png", dpi=150)
+    plt.show()
+    print("Plot saved to ../results/bpe_vocab_size_plot.png")
+
 
 def tune_bpe_ngram(language="xho"):
     """
@@ -216,12 +287,12 @@ def tune_bpe_ngram(language="xho"):
     combined_X, combined_Y, ps = data_loader.predefined_dataset_split()
     _, val, test = data_loader.get_all_data()
     # Original param grid
-    param_grid = {
-        "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500,2000],
-        # "vectoriser__n_range": [(2, 3), (2, 4), (3, 5)],
-        "vectoriser_n_range": [(1,2), (1,3), (2,3), (2,4),(3, 5)],
-        "model__C": [0.01, 0.1, 0.5, 1, 3, 5, 10, 15, 20, 30, 50, 100]
-    }
+    # param_grid = {
+    #     "bpe__vocab_size": [100, 300, 500, 750, 1000, 1500,2000],
+    #     # "vectoriser__n_range": [(2, 3), (2, 4), (3, 5), (3,6), (4,6)],
+    #     "vectoriser_n_range": [(1,2), (1,3), (2,3), (2,4),(3, 5)],
+    #     "model__C": [0.01, 0.1, 0.5, 1, 3, 5, 10, 15, 20, 30, 50, 100]
+    # }
     
     if language =="orm":
         param_grid = {

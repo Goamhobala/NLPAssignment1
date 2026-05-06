@@ -1,0 +1,641 @@
+text,true,pred,tokens
+Nceda usete i-alam ka-5 Ngecawe emva kwemini. ,alarm,alarm,Nceda_ use t e_ i- al am_ ka - 5 _ N g ec aw e_ em va_ kw em in i._
+Ndicela undisetele i-alam ka-4 ngolwesibini ekuseni.,alarm,alarm,Ndicela_ undi se t ele_ i- al am_ ka - 4 _ ng ol we si b ini_ e ku s en i._
+Seta i-alam ka-3 yangongomao ekuseni. ,alarm,alarm,S e t a_ i- al am_ ka - 3 _ ya ngo ngom a o_ e ku s en i._
+Ndicela undisetele i-alam ka-7 ngomso ekuseni. ,alarm,alarm,Ndicela_ undi se t ele_ i- al am_ ka - 7 _ ngom s o_ e ku s en i._
+Nceda undisetele i-alam ka-10 ekuseni ngomso.,alarm,alarm,Nceda_ undi se t ele_ i- al am_ ka - 1 0_ e ku s en i_ ngom s o._
+Ndicela undisetele i-alam ka-6 ngoLwesine ekuseni. ,alarm,alarm,Ndicela_ undi se t ele_ i- al am_ ka - 6 _ ngo L we s in e_ e ku s en i._
+Nceda usete i-alam ka-11 ngoMgqibelo ebusuku.,alarm,alarm,Nceda_ use t e_ i- al am_ ka - 1 1 _ ngo M g q ib el o_ eb us uku ._
+Ndicela undisetele i-alam yangomso emini.,alarm,alarm,Ndicela_ undi se t ele_ i- al am_ ya ngom s o_ em in i._
+Nceda usete i-alam ka-12 ngoMvulo emini. ,alarm,alarm,Nceda_ use t e_ i- al am_ ka - 1 2 _ ngo M v ulo_ em in i._
+Ndicela undibonise isetwa njani i-alam kulefowuni.,alarm,alarm,Ndicela_ undi bon ise_ is e t wa_ njani_ i- al am_ kul e f ow un i._
+Ndicela usete i-alam ka-2 ngomso emva kwemini. ,alarm,alarm,Ndicela_ use t e_ i- al am_ ka - 2 _ ngom s o_ em va_ kw em in i._
+Ndicela undisetele i-alam entsha yangomso.,alarm,alarm,Ndicela_ undi se t ele_ i- al am_ ent sha_ ya ngom s o._
+Ndicela usete i-alam ka-10 ngolwesine kusasa. ,alarm,alarm,Ndicela_ use t e_ i- al am_ ka - 1 0_ ng ol we s in e_ ku sa s a._
+Ndicela undisetele i-alam ka-8 ngolwesine ngokuhlwa. ,alarm,alarm,Ndicela_ undi se t ele_ i- al am_ ka - 8 _ ng ol we s in e_ ngoku hl w a._
+Nceda usete i-alam ka-8 ngolwesithathu kusasa,alarm,alarm,Nceda_ use t e_ i- al am_ ka - 8 _ ng ol we si th ath u_ ku sa s a_
+Nceda usete i-alam ka-5 ngoLwesihlanu emva kwemini. ,alarm,alarm,Nceda_ use t e_ i- al am_ ka - 5 _ ngo L we si hl an u_ em va_ kw em in i._
+Ndicela undijongele ukuba ndinemali eyaneleyo ebhankini ukuze ndithenge ijezi yeR250. ,balance,balance,Ndicela_ undi j ong ele_ ukuba_ ndi n em ali_ ey an el eyo_ e bhank ini_ uku z e_ ndi theng e_ i j e zi_ ye R 2 5 0 ._
+ndingakwazi ukuthenga itikit eliya eDubai kule mali ndinayo ebhankini?,balance,balance,ndi ngakwazi_ uku the nga_ it ik it _ eli ya_ e D ub a i_ kul e_ m ali_ ndi n ayo_ e bhank in i?_
+Ndicela undijongele ukuba imali endinayo ebhankini ingaphezukweR5 000 na.,balance,balance,Ndicela_ undi j ong ele_ ukuba_ imali_ endi n ayo_ e bhank ini_ i nga ph ez u kw e R 5 _ 0 0 0_ n a._
+Ndicela undibonise imali ekhoyo kwiakhawunti yam yebhanki.,balance,balance,Ndicela_ undi bon ise_ imali_ e kh o y o_ kwi akhawunti_ yam_ ye bhank i._
+Ndicela undijongele ukuba ndinayo imali eyaneleyo ebhankini ukuze ndithenge ifowuni?,balance,balance,Ndicela_ undi j ong ele_ ukuba_ ndi n ayo_ imali_ ey an el eyo_ e bhank ini_ uku z e_ ndi theng e_ i f ow un i?_
+Ndicela undijongele ukuba ndinamalini engxoweni. ,balance,balance,Ndicela_ undi j ong ele_ ukuba_ ndi n am alini_ e ng x ow en i._
+Ndicela ujonge ukuba ndinayo imali kwiakhawunti yam yaseFNB?,balance,balance,Ndicela_ u j ong e_ ukuba_ ndi n ayo_ imali_ kwi akhawunti_ yam_ ya se F N B ?_
+Ingakanani imali endishiyeke nayo kwityala lam laseTelkom?,balance,bill_balance,Inga kan ani_ imali_ endi sh i y ek e_ n ayo_ kwi tyala_ lam_ la se T el k om ?_
+Ndicela undijongele kuAbsa wam ukuba ndinganayo imali yokuthenga iiPad.,balance,balance,Ndicela_ undi j ong ele_ ku A b s a_ w am_ ukuba_ ndi ng an ayo_ imali_ yoku the nga_ ii P a d ._
+Ungakwazi ukundibuzela eAbsa ukuba yimalini endiyifumeneyo kutyalomali lwam?,balance,interest_rate,Ungakwazi_ ukundi b u z ela_ e A b s a_ ukuba_ y im alini_ endi yi f um en eyo_ ku ty al om ali_ l w am ?_
+"Kule mali isebhankini, ndingakwazi ukuthenga imoto?",balance,balance,"K ul e_ m ali_ is e bhank in i ,_ ndi ngakwazi_ uku the nga_ im ot o?_"
+Ndishiyekelwe yimalini ukuze ndigqibe ukubhatala ityala laseAbsa?,balance,bill_balance,Ndi sh i y ek elw e_ y im alini_ uku z e_ ndi g q ib e_ uku bhat ala_ i tyala_ la se A b sa ?_
+Ungakwazi ukundijongela ukuba ndinemali eyaneleyo ebhankini ukuze ndithenge ijezi yeR250?,balance,balance,Ungakwazi_ ukundi j ong ela_ ukuba_ ndi n em ali_ ey an el eyo_ e bhank ini_ uku z e_ ndi theng e_ i j e zi_ ye R 2 5 0 ?_
+Ndicela undijongele ukuba ndishiyekelwe yimalini ukuze ndigqibe ityala lam lemali-mboleko eAbsa.,balance,balance,Ndicela_ undi j ong ele_ ukuba_ ndi sh i y ek elw e_ y im alini_ uku z e_ ndi g q ib e_ i tyala_ lam_ l em al i- m b ol ek o_ e A b s a._
+Ingaba ndisenemali eRand Merchant Bank?,balance,balance,Ingaba_ ndi s en em ali_ e R and _ M e r ch an t _ B ank ?_
+Ndicela undijongele eAbsa ukuba yimalini endiyifumaneyo eyinzala yotyalomali yam.,balance,interest_rate,Ndicela_ undi j ong ele_ e A b s a_ ukuba_ y im alini_ endi yi f uman eyo_ ey in z ala_ y o ty al om ali_ yam ._
+Ungakwazi ukundibalela imali endiyityalwa kumqashi wam?,bill_balance,bill_balance,Ungakwazi_ ukundi b al ela_ imali_ endi yi ty al wa_ ku m q a sh i_ w am ?_
+Yimalini emandiyibhatale ukucaphula kwimali yokuzibekela indawo kolu khenketho luzayo?,bill_balance,bill_balance,Y im alini_ em andi yi bhatal e_ uku c a ph ul a_ kw imali_ yoku zi b ek ela_ indawo_ k ol u_ kh enk eth o_ l u z ay o?_
+Nceda undazise ngomntu onokundinceda ngeenkcukacha zetyala lam zezitulo.,bill_balance,bill_balance,Nceda_ un d a z ise_ ngom n tu_ on oku ndi n ceda_ nge enk c u ka ch a_ z e tyala_ lam_ z ezi t ul o._
+Yimalini eseleyo kwityala lam lokufunda?,bill_balance,bill_balance,Y im alini_ es el eyo_ kwi tyala_ lam_ loku fun d a?_
+Bakuxelele ukuba zithini izikhewu zakho emgalelweni?,bill_balance,bill_balance,B a ku xel ele_ ukuba_ zi th ini_ i zi kh e w u_ z akh o_ em g al elw en i?_
+Ukwazile ukuwubhatala umasingcwabane le R450 ishiyekileyo?,bill_balance,bill_balance,U kwa zi l e_ uku w u bhat ala_ um a si ng c wa ban e_ l e_ R 4 5 0_ ish i y ek il ey o?_
+Zisa iinkcukacha ezichaza ityala lethu lokutya kule restyu.,bill_balance,share_location,Z isa_ i in k c u ka ch a_ ezi ch a z a_ i tyala_ l eth u_ loku tya_ kul e_ r es ty u ._
+Nceda undazise ngetyala lamanzi lale nyanga.,bill_balance,bill_balance,Nceda_ un d a z ise_ nge tyala_ l am an zi_ l al e_ n ya nga ._
+Uyayazi ukuba kumasingcwabane funeka uyibhatale yonke imali oyityalayo?,bill_balance,bill_balance,U ya ya zi_ ukuba_ ku m a si ng c wa ban e_ fun eka_ u yi bhatal e_ y on k e_ imali_ o yi ty al ay o?_
+Ungakwazi ukundibalela undixelele imali endiyityalayo yefowuni?,bill_balance,bill_balance,Ungakwazi_ ukundi b al ela_ undi xel ele_ imali_ endi yi ty al ayo_ ye f ow un i?_
+Nceda undibonise imali eshiyekileyo kwikhadi leakhawunti lasePnP.,bill_balance,bill_balance,Nceda_ undi bon ise_ imali_ e sh i y ek il eyo_ kwi kha d i_ l e akhawunti_ la se P n P ._
+Ngubani onoxanduva lokubhatala ityala leempahla elishiyekileyo?,bill_balance,bill_balance,N gu ban i_ on o x and u va_ loku bhat ala_ i tyala_ l e em p a hl a_ el ish i y ek il ey o?_
+Yimalini endiyityalwa ecaweni?,bill_balance,bill_balance,Y im alini_ endi yi ty al wa_ ec aw en i?_
+Ingaba unalo ulwazi lokuba le mali ishiyekileyo kwityala likamabonakude ndiyibhatala phi?,bill_balance,bill_balance,Ingaba_ un al o_ ul wa zi_ loku ba_ l e_ m ali_ ish i y ek il eyo_ kwi tyala_ l ik am ab on a ku d e_ ndi yi bhat ala_ ph i?_
+Ndincede undijongele ukuba ndityala malini kwaVodacom.,bill_balance,balance,Ndi n ce d e_ undi j ong ele_ ukuba_ ndi tyala_ m alini_ kwa V o d a c om ._
+Yimalini endiyityalayo kwityala lemoto?,bill_balance,bill_balance,Y im alini_ endi yi ty al ayo_ kwi tyala_ l em ot o?_
+Nceda uthengele umntu oseDubai itikiti lenqwelomoya ngoku useChina. ,book_flight,book_flight,Nceda_ u theng ele_ um n tu_ o se D ub a i_ it ik i ti_ len q w el om o ya_ ngoku _ use C h in a._
+Uzakundiza ngoluphi usuku ukuya eBraam Fischer?,book_flight,book_flight,U za ku ndi z a_ ng ol u phi_ us uku _ uku ya_ e B r a am_ F is ch e r ?_
+Ungacebisa ukuba akhethe esiphi isitulo umntu oqalayo ukuthenga itikiti lenqwelomoya?,book_flight,book_flight,U nga ce b isa_ ukuba_ akh eth e_ e si phi_ is it ulo_ um n tu_ o q al ayo_ uku the nga_ it ik i ti_ len q w el om o ya ?_
+Ndingalifumana itikiti eliya eThailand ndisuka eCongo ngeR500?,book_flight,book_flight,Ndi ng al i f uman a_ it ik i ti_ eli ya_ e T h a il and _ ndi s uka_ e C ong o_ nge R 5 0 0 ?_
+nceda ubhabhise le nqwelomoya ngoku kungekanethi kakhulu.,book_flight,book_flight,n ceda_ u bh a bh ise_ l e_ n q w el om o ya_ ngoku _ ku ng ek an eth i_ ka kh ul u ._
+"Sicebisa ukuba niwathenge amatikiti okundizela eThailand ngokukhawuleza, ayaphela.",book_flight,book_flight,"S i ce b isa_ ukuba_ n i w ath e ng e_ am at ik i ti_ oku ndi z ela_ e T h a il and _ ngoku kh aw ul ez a ,_ a ya ph el a._"
+Ingaba kunyanzelekile sitshintshe iinkampani ezisinceda ukuthenga amatikiti okundiza xa sikhenketha?,book_flight,book_flight,Ingaba_ ku n y an z el ek ile_ si tsh int sh e_ i in k am p ani_ ez is in ceda_ uku the nga_ am at ik i ti_ oku ndi z a_ xa_ si kh enk eth a?_
+Yimalini itikiti lokundiza ukusuka eKapa ukuya eMelika. ,book_flight,book_flight,Y im alini_ it ik i ti_ loku ndi z a_ ukus uka_ e K ap a_ uku ya_ eM eli ka ._
+Ziintoni ekufuneka uzazi xa undiza okokuqala?,book_flight,travel_suggestion,Z i int on i_ e ku fun eka_ u za zi_ xa_ undi z a_ ok oku q al a?_
+Uthini umahluko kumatikiti okuya eKapa phakathi kukaKhulula neFlysafair?,book_flight,book_flight,U th ini_ um a hl uk o_ ku m at ik i ti_ oku ya_ e K ap a_ ph a ka th i_ ku ka K h ul ul a_ n e F l y sa f a ir ?_
+Ndicela nilungiselele usapho lwam ukuba lukhwele inqwelomoya,book_flight,book_flight,Ndicela_ n il ung is el ele_ u sa ph o_ l w am_ ukuba_ l u kh w ele_ in q w el om o ya_
+Sicela usitshintshele usuku lokundizela eThekwini ukuya eKapa.,book_flight,book_flight,S i cela_ u si tsh int sh ele_ us uku _ loku ndi z ela_ e T h e kw ini_ uku ya_ e K ap a._
+Ndicela undincede ndithenge itikiti lokundiza.,book_flight,book_flight,Ndicela_ undi n ce d e_ ndi theng e_ it ik i ti_ loku ndi z a._
+Yimalini ukuya eNairobi usuka eMzantsi ngenqwelomoya?,book_flight,book_flight,Y im alini_ uku ya_ e N a ir o b i_ us uka_ eM z an t s i_ ng en q w el om o ya ?_
+Ndicela uthengise la matikiti enqwelomoya ubundithengele ona. ,book_flight,book_flight,Ndicela_ u theng ise_ l a_ m at ik i ti_ en q w el om o ya_ ub undi theng ele_ on a._
+ndincede ndibulele abazali ngokubathengela amatikiti enqwelomoya aya eThailand.,book_flight,book_flight,ndi n ce d e_ ndi b ul ele_ ab a z ali_ ngoku b ath e ng ela_ am at ik i ti_ en q w el om o ya_ ay a_ e T h a il and ._
+Ndicela undifunele igumbi lehotele elilingene abantu abayi 3 ukusuka ngoLwesine ukuya ngoMvulo ePolokwane.,book_hotel,book_hotel,Ndicela_ undi fun ele_ i g um b i_ l e h ot ele_ el il i ng en e_ a bantu_ ab ay i_ 3 _ ukus uka_ ngo L we s in e_ uku ya_ ngo M v ulo_ e P ol o kw an e._
+Ndicela undifunele igumbi lehotele elilingene abantu abayi 3 ukusuka ngoLwesibini ukuya ngoLwesithathu eMalahleni..,book_hotel,book_hotel,Ndicela_ undi fun ele_ i g um b i_ l e h ot ele_ el il i ng en e_ a bantu_ ab ay i_ 3 _ ukus uka_ ngo L we si b ini_ uku ya_ ngo L we si th ath u_ eM al a hl en i . ._
+Ndifumanele ihotele enophononongo oluhle eMthatha.,book_hotel,book_hotel,Ndi f uman ele_ i h ot ele_ en o ph on on ong o_ ol uhl e_ eM th ath a._
+Jonga ukuba lkhona igumbi lehotele elinokwamkela abantu abali-11 kuleveki izayo.,book_hotel,book_hotel,J o nga_ ukuba_ l kh ona_ i g um b i_ l e h ot ele_ el in o kw am k ela_ a bantu_ ab al i- 1 1 _ kul e v ek i_ i z ay o._
+Ndibhukishele igumbi ngoJuni nge-16 ukuya kwi-19 eKapa.,book_hotel,book_hotel,Ndi bh uk ish ele_ i g um b i_ ngo J un i_ nge - 1 6 _ uku ya_ kwi- 1 9 _ e K ap a._
+Ndifumanele ihotele enophononongo oluhle eJohannesburg.,book_hotel,book_hotel,Ndi f uman ele_ i h ot ele_ en o ph on on ong o_ ol uhl e_ e J o h an n es b ur g ._
+Ndicela undincede ndibhukishe indawo yokuhlala eLimpopo ukusukela ngoMvulo ukuya ngeCawe.,book_hotel,book_hotel,Ndicela_ undi n ce d e_ ndi bh uk ish e_ indawo_ yoku hl ala_ e L im p o p o_ ukus uk ela_ ngo M v ulo_ uku ya_ nge C aw e._
+Ungandifumanela ihotele yabantu abahlanu ngomhla we-16 ka-Januwari ukuya kwi-21 eNgqushwa.,book_hotel,book_hotel,Ungandi f uman ela_ i h ot ele_ ya bantu_ ab a hl an u_ ngom hl a_ we - 1 6 _ ka - J an u wa r i_ uku ya_ kwi- 2 1 _ e N g q u sh w a._
+Ndifumanele ihotele enophononongo oluhle eWolkom.,book_hotel,book_hotel,Ndi f uman ele_ i h ot ele_ en o ph on on ong o_ ol uhl e_ e W ol k om ._
+Ndibhukishele igumbi ngoNovemba nge-16 ukuya kwi-25 eCala.,book_hotel,book_hotel,Ndi bh uk ish ele_ i g um b i_ ngo N o v em ba_ nge - 1 6 _ uku ya_ kwi- 2 5 _ e C al a._
+Ndifumanele ihotele enophononongo oluhle ePretoria.,book_hotel,book_hotel,Ndi f uman ele_ i h ot ele_ en o ph on on ong o_ ol uhl e_ e P r e t o ri a._
+Ungandifumanela ihotele yabantu abane ngomhla we-1 ka-Disemba ukuya kwi-12 eMthatha.,book_hotel,book_hotel,Ungandi f uman ela_ i h ot ele_ ya bantu_ a ban e_ ngom hl a_ we - 1 _ ka - D is em ba_ uku ya_ kwi- 1 2 _ eM th ath a._
+Ndicela undifunele igumbi lehotele elilingene abantu abayi 4 ukusuka ngoLwesithahtu ukuya ngoMgqibelo eTinarha..,book_hotel,book_hotel,Ndicela_ undi fun ele_ i g um b i_ l e h ot ele_ el il i ng en e_ a bantu_ ab ay i_ 4 _ ukus uka_ ngo L we si th a h tu_ uku ya_ ngo M g q ib el o_ e T in ar h a . ._
+"Ndifumanele ihotele enophononongo oluhle eQonce,",book_hotel,book_hotel,"Ndi f uman ele_ i h ot ele_ en o ph on on ong o_ ol uhl e_ e Q on ce ,_"
+Ndidinga undibhukishele indawo yokuhlala eLimpopo ukusuka nge-10 ukuya nge-19 kaJulayi.,book_hotel,book_hotel,Ndi dinga_ undi bh uk ish ele_ indawo_ yoku hl ala_ e L im p o p o_ ukus uka_ nge - 1 0_ uku ya_ nge - 1 9 _ ka J ul ay i._
+Ndicela undincede ndibhukishe indawo yokuhlala eRhawutini ukusukela ngolwesine ukuya kuMvulo olandelayo.,book_hotel,book_hotel,Ndicela_ undi n ce d e_ ndi bh uk ish e_ indawo_ yoku hl ala_ e R h aw u t ini_ ukus uk ela_ ng ol we s in e_ uku ya_ ku M v ulo_ ol and el ay o._
+Ndicela ucime zonke iintlanganiso zange24 kaMeyi ezikwikhalenda yam.,calendar_update,calendar_update,Ndicela_ u c im e_ z on k e_ i int la ng an is o_ za nge 2 4 _ ka M ey i_ ezi kwi kh al en da_ yam ._
+Ukwazile ukulisusa kwikhalenda idinga lam langoMgqibelo notitshala ,calendar_update,calendar_update,U kwa zi l e_ uku l is us a_ kwi kh al en da_ idinga_ lam_ la ngo M g q ib el o_ n ot it sh ala_
+Ndicela ubhale phantsi idinga lokutya isidlo sasemini nabazala. ,calendar_update,cancel_reservation,Ndicela_ u bh al e_ ph an t s i_ idinga_ loku tya_ isi dl o_ sa se m ini_ n ab a z al a._
+Ndicela ucime kwikhalenda idinga endinalo nosodolophu ngomso.,calendar_update,calendar_update,Ndicela_ u c im e_ kwi kh al en da_ idinga_ endi n al o_ n o s o d ol o ph u_ ngom s o._
+Ndicela undinyakathisele kwikhalenda intlanganiso engoLwesibini.,calendar_update,calendar_update,Ndicela_ undi n ya ka th is ele_ kwi kh al en da_ int la ng an is o_ e ngo L we si b in i._
+Uzitshintshile iintsuku zepasika zingabingoMatshi zibekuEpreli kulo nyaka?,calendar_update,pin_change,U zi tsh int sh ile_ i int s uku _ z e p a si k a_ zi nga b i ngo M at sh i_ zi b e ku E p r el i_ kul o_ n ya ka ?_
+Ndicela usondeze intlanganiso nebhodi yoluntu ize kuMvulo isuke kula Lwesine.,calendar_update,shopping_list_update,Ndicela_ us on d ez e_ int la ng an is o_ n e bh o d i_ y ol un tu_ i z e_ ku M v ulo_ is uk e_ kul a_ L we s in e._
+Ungakwazi ukundifakela usuku lomtshato kwikhalenda kaDisemba?,calendar_update,calendar_update,Ungakwazi_ ukundi fak ela_ us uku _ l om tsh at o_ kwi kh al en da_ ka D is em b a?_
+Ukwazile ukutshintsha iintsuku zepasika zingabingoMatshi zibekuEpreli kulo nyaka? ,calendar_update,pin_change,U kwa zi l e_ uku tsh int sha_ i int s uku _ z e p a si k a_ zi nga b i ngo M at sh i_ zi b e ku E p r el i_ kul o_ n ya ka ?_
+Ndicela ufake isimemo sentlanganiso kwikhalenda yam,calendar_update,calendar_update,Ndicela_ u fak e_ is im em o_ s ent la ng an is o_ kwi kh al en da_ yam_
+Unako ukususa kwikhalenda ela dinga lokudibana nenqununu lwange15 kaEpreli?,calendar_update,calendar_update,U n ako_ ukus us a_ kwi kh al en da_ ela_ dinga_ loku di ban a_ n en q un un u_ l wa nge 1 5 _ ka E p r eli ?_
+Ndicela ufake kwikhalenda yam umtshato wasekhaya ngoDisemba.,calendar_update,calendar_update,Ndicela_ u fak e_ kwi kh al en da_ yam_ um tsh at o_ wa se kh ay a_ ngo D is em b a._
+Ungakwazi ukucima zonke iintlanganiso endinazo kwikhalenda nge24 kaMeyi?,calendar_update,calendar_update,Ungakwazi_ uku c im a_ z on k e_ i int la ng an is o_ endi n a z o_ kwi kh al en da_ nge 2 4 _ ka M ey i?_
+Uqinisekile ukuba iyavela i27 kaMatshi njengosuku lokuya emapoliseni kule khalenda yakho?,calendar_update,calendar_update,U qin is ek ile_ ukuba_ i ya v ela_ i 2 7 _ ka M at sh i_ nj e ngo s uku _ loku ya_ em ap ol is en i_ kul e_ kh al en da_ ya kh o?_
+Unako ukunyakathisa kwikhalenda intlanganiso noceba ngomso?,calendar_update,calendar_update,U n ako_ uku n ya ka th isa_ kwi kh al en da_ int la ng an is o_ n o ce ba_ ngom s o?_
+Ndicela ufake idinga lam lokulolongwa kwikhalenda.,calendar_update,calendar_update,Ndicela_ u fak e_ idinga_ lam_ loku l ol ong wa_ kwi kh al en d a._
+ndicela urhoxise idinga lam lokutya eRocomamas ngo10 ekuseni ,cancel_reservation,cancel_reservation,ndi cela_ ur h o x ise_ idinga_ lam_ loku tya_ e R o c om ama s _ ngo 1 0_ e ku s en i_
+Ndicela ucime isicelo sam sokubekelwa bucala itafile eThe Carvery.,cancel_reservation,cancel_reservation,Ndicela_ u c im e_ isi c el o_ s am_ s oku b ek el wa_ b u c ala_ it af ile_ e T h e_ C ar v e r y ._
+Ungakwazi ukundisusa kuluhlu obelucele ukubekelwa itafile ngesidlo sasemini eMthatha Lounge?,cancel_reservation,cancel_reservation,Ungakwazi_ ukundi s us a_ kul uhl u_ o b el u c ele_ uku b ek el wa_ it af ile_ nge si dl o_ sa se m ini_ eM th atha_ L o u nge ?_
+Unako ukundirhoxisela isicelo sokubekelwa itafile yokutya bucala esingoLwesine ngo3?,cancel_reservation,cancel_reservation,U n ako_ ukundi r h o x is ela_ isi c el o_ s oku b ek el wa_ it af ile_ yoku tya_ b u c ala_ e si ngo L we s in e_ ngo 3 ?_
+Ungakwazi ukundicimela isicelo sam sokubekelwa bucala itafile yabantu ababini ngesidlo sasemini?,cancel_reservation,cancel_reservation,Ungakwazi_ ukundi c im ela_ isi c el o_ s am_ s oku b ek el wa_ b u c ala_ it af ile_ ya bantu_ ab ab ini_ nge si dl o_ sa se m in i?_
+Ungakwazi ukundirhoxisela iding lokuyotya kwaMcDonald ngomso?,cancel_reservation,cancel_reservation,Ungakwazi_ ukundi r h o x is ela_ i di ng _ loku y o tya_ kwa M c D on al d _ ngom s o?_
+Ungakwazi ukuba sirhoxise idinga lethu lokuyophunga ePotholes and Donkeys ngomso?,cancel_reservation,cancel_reservation,Ungakwazi_ ukuba_ si r h o x ise_ idinga_ l eth u_ loku y o ph u nga_ e P o th ol es _ and _ D on k ey s _ ngom s o?_
+Ungakwazi ukundicimela idinga lesidlo sakusasa ebendilenze eWimpy?,cancel_reservation,cancel_reservation,Ungakwazi_ ukundi c im ela_ idinga_ l e si dl o_ sa ku sa s a_ eb endi l enz e_ e W im p y ?_
+Ndicela uqhubeke nokucima idinga lam lokutya ePotholes and Donkey noJane.,cancel_reservation,cancel_reservation,Ndicela_ u q h ub ek e_ noku c im a_ idinga_ lam_ loku tya_ e P o th ol es _ and _ D on k ey _ n o J an e._
+Unako ukundicelela ukuba bandisuse kuluhlu lwabantu ebebecele ukubekelwa itafile yokutya ngo7 emalanga?,cancel_reservation,cancel_reservation,U n ako_ ukundi c el ela_ ukuba_ ban di s us e_ kul uhl u_ l wa bantu_ eb eb ec ele_ uku b ek el wa_ it af ile_ yoku tya_ ngo 7 _ em al a nga ?_
+Ungakwazi ukurhoxisa idinga lethu lokudibanela impungo eSteakhouse?,cancel_reservation,cancel_reservation,Ungakwazi_ uku r h o x isa_ idinga_ l eth u_ loku di ban ela_ im p ung o_ e S t e akh o use ?_
+ Ndicela undicimele idinga lesidlo sakusasa ebendilenze eWimpy.,cancel_reservation,cancel_reservation,Ndicela_ undi c im ele_ idinga_ l e si dl o_ sa ku sa s a_ eb endi l enz e_ e W im p y ._
+Ungakwazi ukundirhoxisela idinga lam lokutya eRocomamas ngo10 ekuseni?,cancel_reservation,cancel_reservation,Ungakwazi_ ukundi r h o x is ela_ idinga_ lam_ loku tya_ e R o c om ama s _ ngo 1 0_ e ku s en i?_
+Ungakwazi ukucima idinga lam elingo12 lokutya eOsner hotel?,cancel_reservation,cancel_reservation,Ungakwazi_ uku c im a_ idinga_ lam_ eli ngo 1 2 _ loku tya_ e O s n e r _ h ot el ?_
+Ndicela uqhube nokurhoxisa idinga lam lokutya isidlo sasemini eNandos,cancel_reservation,cancel_reservation,Ndicela_ u q h ub e_ noku r h o x isa_ idinga_ lam_ loku tya_ isi dl o_ sa se m ini_ e N and o s _
+Ndicela ukurhoxisa idinga lethu lokuyophunga ikofu ePotholes and Donkeys ngomso.,cancel_reservation,cancel_reservation,Ndicela_ uku r h o x isa_ idinga_ l eth u_ loku y o ph u nga_ ik o f u_ e P o th ol es _ and _ D on k ey s _ ngom s o._
+Kuthatha ixesha elingakanani ukuze uyinikwe imoto xa uyiqasshile?,car_rental,car_rental,K uth atha_ ixesha_ elingakanani_ uku z e_ u y in i kw e_ im ot o_ xa_ u yi q a s sh il e ?_
+Ngubani apha kuni odinga ukuqashelwa imoto xa sifika eDubai?,car_rental,car_rental,N gu ban i_ a ph a_ ku n i_ o dinga_ uku q a sh el wa_ im ot o_ xa_ si f ik a_ e D ub a i?_
+Nceda undikhangelele aba bantu bebefune imoto eqashwayo ekhoyo ngo6.,car_rental,car_rental,Nceda_ undi kha ng el ele_ a ba_ bantu_ b eb e fun e_ im ot o_ e q a sh w ayo_ e kh o y o_ ngo 6 ._
+Ukhona umntu oqashisa ngemoto encinci apha ekuhlaleni?,car_rental,car_rental,U kh ona_ um n tu_ o q a sh isa_ nge m ot o_ en cin c i_ a ph a_ e ku hl al en i?_
+Ndicela undixelele into endizidingayo xa ndiqasha imoto okwethutyana. ,car_rental,car_rental,Ndicela_ undi xel ele_ int o_ endi zi di nga y o_ xa_ ndi q a sha_ im ot o_ o kw eth u ty an a._
+"Ndidinga iLamborghini endingayiqasha, awazi ndingayifumana phi?",car_rental,car_rental,"Ndi dinga_ i L amb o r g h ini_ endi nga yi q a sh a ,_ aw a zi_ ndi nga yi f uman a_ ph i?_"
+Awunalwazi lokuba ndingayifumana phi iToyota Hilux xa ndifuna ukuyiqasha eLiberia?,car_rental,car_rental,A w un al wa zi_ loku ba_ ndi nga yi f uman a_ phi_ i T o y ot a_ H il u x _ xa_ ndi fun a_ uku yi q a sha_ e L ib e ri a?_
+Unako ukundiqashela imoto endizoyisebenzisa ngoLwesihlanu?,car_rental,car_rental,U n ako_ ukundi q a sh ela_ im ot o_ endi z o y is eb enz isa_ ngo L we si hl an u ?_
+Nceda undikhangelise iLamboghini endingayiqasha.,car_rental,car_rental,Nceda_ undi kha ng el ise_ i L amb o g h ini_ endi nga yi q a sh a._
+Ungakwazi ukundifunela imoto endingayisebenzisa eGoli phakathi kwe3 ne4 kaJuni?,car_rental,car_rental,Ungakwazi_ ukundi fun ela_ im ot o_ endi nga y is eb enz isa_ e G ol i_ ph a ka th i_ kw e 3 _ n e 4 _ ka J un i?_
+Nceda undicacisele ukuba imoto iqashwa kanjani.,car_rental,car_rental,Nceda_ undi c a c is ele_ ukuba_ im ot o_ i q a sh wa_ kan j an i._
+Ungakwazi ukundibhukhishela iBMW X6?,car_rental,car_rental,Ungakwazi_ ukundi bh u kh ish ela_ i B M W _ X 6 ?_
+Uyayazi ukuba iimoto zengqesho ziphuma nomqhubi kusini na?,car_rental,car_rental,U ya ya zi_ ukuba_ i im ot o_ z e ng q e sh o_ zi ph um a_ n om q h ub i_ ku s ini_ n a?_
+Ndicela undiqashele iMazda 626 xa ndisiya eMonti.,car_rental,car_rental,Ndicela_ undi q a sh ele_ i M a z da_ 6 2 6 _ xa_ ndi si ya_ eM on t i._
+Bangaphi abantu abafolele ukuzothatha iimoto abaziqeshele impelaveki apha?,car_rental,car_rental,B a nga phi_ a bantu_ ab af ol ele_ uku z o th atha_ i im ot o_ ab a zi q e sh ele_ im p el a v ek i_ a ph a?_
+Awunalwazi lokuba ndingayifumana phi iMerc C200 xa ndifuna ukuyiqasha eMonti?,car_rental,car_rental,A w un al wa zi_ loku ba_ ndi nga yi f uman a_ phi_ i M e r c _ C 2 0 0_ xa_ ndi fun a_ uku yi q a sha_ eM on t i?_
+Ungakwazi ukuqinisekisa ukuba idinga lam lesophoro ngo7 ngoLwesine liyaziwa eMike's kitchen?,confirm_reservation,confirm_reservation,Ungakwazi_ uku qin is ek isa_ ukuba_ idinga_ lam_ l es o ph o r o_ ngo 7 _ ngo L we s in e_ li ya zi wa_ eM ik e ' s _ k it ch en ?_
+Ungakwazi ukuqinisekisa ukuba idinga lam lokutya eKlein Constantia Wine Estate ngomso ngo1 liyaziwa?,confirm_reservation,confirm_reservation,Ungakwazi_ uku qin is ek isa_ ukuba_ idinga_ lam_ loku tya_ e K l e in _ C on s t an t i a_ W in e_ E s t at e_ ngom s o_ ngo 1 _ li ya zi wa ?_
+Ndicela undijongele ukuba idinga lam lokutya isophoro eHighness Cafe liyaziwa?,confirm_reservation,confirm_reservation,Ndicela_ undi j ong ele_ ukuba_ idinga_ lam_ loku tya_ is o ph o r o_ e H i g h n es s _ C af e_ li ya zi wa ?_
+Ndicela uqinisekise ukuba idinga lam lokutya isidlo sasemini eFable liyaziwa.,confirm_reservation,confirm_reservation,Ndicela_ u qin is ek ise_ ukuba_ idinga_ lam_ loku tya_ isi dl o_ sa se m ini_ e F ab l e_ li ya zi w a._
+Ndicela uqinisekise ukuba idinga lam lokutya isidlo sasekuseni liyaziwa eSpur. ,confirm_reservation,confirm_reservation,Ndicela_ u qin is ek ise_ ukuba_ idinga_ lam_ loku tya_ isi dl o_ sa se ku s en i_ li ya zi wa_ e S p ur ._
+Ndicela uqinisekise ukuba idinga lam lokutya isidlo sasekuseni eMthatha country club liyaziwa. ,confirm_reservation,confirm_reservation,Ndicela_ u qin is ek ise_ ukuba_ idinga_ lam_ loku tya_ isi dl o_ sa se ku s en i_ eM th atha_ c o un t r y _ c l ub _ li ya zi w a._
+Ndicela uqinisekise ukuba ndiyibekelwe itafile yesidlo sasemini eGood Chef ngo2 namhlanje. ,confirm_reservation,confirm_reservation,Ndicela_ u qin is ek ise_ ukuba_ ndi yi b ek elw e_ it af ile_ ye si dl o_ sa se m ini_ e G o o d _ C h e f _ ngo 2 _ n am hl an j e._
+Ungakwazi ukundijqinisekisela ukuba idinga lam lokutya isophoro eIvory likhona?,confirm_reservation,confirm_reservation,Ungakwazi_ ukundi j qin is ek is ela_ ukuba_ idinga_ lam_ loku tya_ is o ph o r o_ e I v o r y _ li kh on a?_
+Ungakwazi ukuqinisekisa ukuba liyaziwa idinga lam lokutya isidlo sasemini ePanarottis?,confirm_reservation,confirm_reservation,Ungakwazi_ uku qin is ek isa_ ukuba_ li ya zi wa_ idinga_ lam_ loku tya_ isi dl o_ sa se m ini_ e P an ar ot t is ?_
+Ndicela undiqinisekisele idinga lam lokutya isopholo eKFC ngomso,confirm_reservation,confirm_reservation,Ndicela_ undi qin is ek is ele_ idinga_ lam_ loku tya_ is o ph ol o_ e K F C _ ngom s o_
+Ndicela uqinisekise ukuba idinga lam lokutya isidlo sasemini lisekhona ePanarottis ngomso ngo2. ,confirm_reservation,confirm_reservation,Ndicela_ u qin is ek ise_ ukuba_ idinga_ lam_ loku tya_ isi dl o_ sa se m ini_ l is e kh ona_ e P an ar ot t is _ ngom s o_ ngo 2 ._
+Ndicela undijongele ukuba idinga lam lokutya isophoro eIvory lisekhona?,confirm_reservation,cancel_reservation,Ndicela_ undi j ong ele_ ukuba_ idinga_ lam_ loku tya_ is o ph o r o_ e I v o r y _ l is e kh on a?_
+Ndicela uqinisekise ukuba idinga lam lokutya eHazendal Wine Estate ngomso ngo1 emini liyaziwa. ,confirm_reservation,confirm_reservation,Ndicela_ u qin is ek ise_ ukuba_ idinga_ lam_ loku tya_ e H a z en d al _ W in e_ E s t at e_ ngom s o_ ngo 1 _ em ini_ li ya zi w a._
+Ungakwazi ukundiqinisekisela ukuba idinga lam lokutya isidlo sasekuseni liyaziwa eLa Piazza? ,confirm_reservation,confirm_reservation,Ungakwazi_ ukundi qin is ek is ela_ ukuba_ idinga_ lam_ loku tya_ isi dl o_ sa se ku s en i_ li ya zi wa_ e L a_ P i a z za ?_
+Ndicela undiqinisekisele idinga lam lokutya isidlo sasemini ngomso ngo2 eSage. ,confirm_reservation,confirm_reservation,Ndicela_ undi qin is ek is ele_ idinga_ lam_ loku tya_ isi dl o_ sa se m ini_ ngom s o_ ngo 2 _ e S a g e._
+Ndicela uqinisekise ukuba  ndiyibekelwe itafile yesophoro ngoLwesine ngo6 eBaracca. ,confirm_reservation,confirm_reservation,Ndicela_ u qin is ek ise_ ukuba_ ndi yi b ek elw e_ it af ile_ ye s o ph o r o_ ngo L we s in e_ ngo 6 _ e B ar a c c a._
+Inyama yegusha iyakwazi ukuvuthwa ngeyure enye.,cook_time,cook_time,I n yama_ ye gu sha_ i ya kwazi_ uku v uth wa_ ng ey ur e_ en ye ._
+Inyama ebomvu ithatha ixesha elingakanani ukuvuthwa?,cook_time,cook_time,I n yama_ eb om v u_ ith atha_ ixesha_ elingakanani_ uku v uth wa ?_
+Umbona uyakwazi ukuvuthwa ngeyure enye?,cook_time,cook_time,U m bon a_ u ya kwazi_ uku v uth wa_ ng ey ur e_ en ye ?_
+Ikeyiki ithatha ixesha elingakanani ukuvuthwa xa uyibhaka.,cook_time,cook_time,I k ey ik i_ ith atha_ ixesha_ elingakanani_ uku v uth wa_ xa_ u yi bh a ka ._
+Umleqwa uhatha ixesha elingakanani ukuvuthwa.,cook_time,cook_time,U m l e q wa_ u h atha_ ixesha_ elingakanani_ uku v uth w a._
+Kuthatha ixesha elingakanani ukupheka umngqusho.,cook_time,cook_time,K uth atha_ ixesha_ elingakanani_ uku ph eka_ um ng q u sh o._
+Irhweu lithatha ixesha elingakanani ukuvuthwa.,cook_time,cook_time,I r h we u_ l ith atha_ ixesha_ elingakanani_ uku v uth w a._
+Ikhaphetshu lithatha ixesha elingakanani ukuvuthwa.,cook_time,cook_time,I kha ph e tsh u_ l ith atha_ ixesha_ elingakanani_ uku v uth w a._
+Kuthatha ixesha elingakanani ukupheka umqombothi.,cook_time,cook_time,K uth atha_ ixesha_ elingakanani_ uku ph eka_ um q om b o th i._
+Inyama yehagu ithatha ixesha elingakanani ukuvuthwa.,cook_time,cook_time,I n yama_ ye h a g u_ ith atha_ ixesha_ elingakanani_ uku v uth w a._
+Kuthatha ixesha elingakanani ukupheka umleqwa.,cook_time,cook_time,K uth atha_ ixesha_ elingakanani_ uku ph eka_ um l e q w a._
+IItapile zithatha ixesha elingakanani ukuvuthwa.,cook_time,cook_time,I I t ap ile_ zi th atha_ ixesha_ elingakanani_ uku v uth w a._
+Inyama yebhokhwe iyakwazi ukuvuthwa ngeyure enye.,cook_time,cook_time,I n yama_ ye bh o kh w e_ i ya kwazi_ uku v uth wa_ ng ey ur e_ en ye ._
+Kuthatha ixesha elingakanani ukupheka inyama yegusha.,cook_time,cook_time,K uth atha_ ixesha_ elingakanani_ uku ph eka_ in yama_ ye gu sh a._
+Mingaphi imizuzu ebandakanyekayo ekulungiseleleni intloko yebhokhwe.,cook_time,cook_time,M i nga phi_ im i z u z u_ e ban d ak an y ek ayo_ e kul ung is el el en i_ int l ok o_ ye bh o kh we ._
+Umngqusho omhlophe uthatha ixesha elingakanani ukuvuthwa. ,cook_time,cook_time,U m ng q u sh o_ om hl o ph e_ uth atha_ ixesha_ elingakanani_ uku v uth w a._
+"Xa uthelekisa phakathi kwe dinar kunye nerandi, ngeyiphi enamandla.",exchange_rate,exchange_rate,"X a_ uth el ek isa_ ph a ka th i_ kw e_ di n ar _ ku n ye_ n e r andi ,_ ng ey i phi_ en am an dl a._"
+"Xa uthelekisa phakathi kwe swis frank kunye nerandi, ngeyiphi enamandla.",exchange_rate,exchange_rate,"X a_ uth el ek isa_ ph a ka th i_ kw e_ s w is _ f r ank _ ku n ye_ n e r andi ,_ ng ey i phi_ en am an dl a._"
+Guqula iiyen ezingama-540 kwiiswis franc.,exchange_rate,exchange_rate,G u q ul a_ ii y en _ ezi ng ama - 5 4 0_ kwi is w is _ f r an c ._
+Ingaba zingaphi iipula endinokuzitshintshisa ngeeyen ezili-670.,exchange_rate,exchange_rate,Ingaba_ zi nga phi_ ii p ul a_ endi noku zi tsh int sh isa_ nge ey en _ ezi l i- 6 7 0 ._
+Zingaphi iiyuro endinokuzitshintshisa ngeeponti zasebhrithani ezili-2000.,exchange_rate,exchange_rate,Z i nga phi_ ii y ur o_ endi noku zi tsh int sh isa_ nge e p on ti_ za se bh ri th ani_ ezi l i- 2 0 0 0 ._
+Ungandixelela ukuba zingaphi iidola endinokuzifumana kwi-764 yeeyen.,exchange_rate,exchange_rate,Ungandi xel ela_ ukuba_ zi nga phi_ ii d ol a_ endi noku zi f uman a_ kwi- 7 6 4 _ ye ey en ._
+"Xa uthelekisa phakathi kwe dola kunye nedinar, ngeyiphi enamandla.",exchange_rate,exchange_rate,"X a_ uth el ek isa_ ph a ka th i_ kw e_ d ol a_ ku n ye_ n e di n ar ,_ ng ey i phi_ en am an dl a._"
+Zingaphi iiyen endinokuzitshintshisa ngeedola ezili-17.,exchange_rate,exchange_rate,Z i nga phi_ ii y en _ endi noku zi tsh int sh isa_ nge e d ol a_ ezi l i- 1 7 ._
+Ungandixelela ukuba zingaphi iidola endinokuzifumana kwi-876 yeerandi.,exchange_rate,exchange_rate,Ungandi xel ela_ ukuba_ zi nga phi_ ii d ol a_ endi noku zi f uman a_ kwi- 8 7 6 _ ye e r andi ._
+Zingaphi iidola endinokuzitshintshisa ngerandi ezili-1200.,exchange_rate,exchange_rate,Z i nga phi_ ii d ol a_ endi noku zi tsh int sh isa_ nge r and i_ ezi l i- 1 2 0 0 ._
+"Guqula iirandi ezingama-3000 kwiiyen,",exchange_rate,exchange_rate,"G u q ul a_ ii r and i_ ezi ng ama - 3 0 0 0_ kwi i y en ,_"
+Zingaphi iiyen endinokuzitshintshisa ngeedola ezili-35.,exchange_rate,exchange_rate,Z i nga phi_ ii y en _ endi noku zi tsh int sh isa_ nge e d ol a_ ezi l i- 3 5 ._
+"Xa uthelekisa phakathi kwe dinar kunye neyen, ngeyiphi enamandla.",exchange_rate,exchange_rate,"X a_ uth el ek isa_ ph a ka th i_ kw e_ di n ar _ ku n ye_ n ey en ,_ ng ey i phi_ en am an dl a._"
+Guqula iiswis franc ezingama-876 kwiidola..,exchange_rate,exchange_rate,G u q ul a_ i is w is _ f r an c _ ezi ng ama - 8 7 6 _ kwi i d ol a . ._
+Ungandixelela ukuba zingaphi iipula endinokuzifumana kw830 yeeswis franc.,exchange_rate,exchange_rate,Ungandi xel ela_ ukuba_ zi nga phi_ ii p ul a_ endi noku zi f uman a_ kw 8 3 0_ ye es w is _ f r an c ._
+"Xa uthelekisa phakathi kwe dola kunye neyen, ngeyiphi enamandla.",exchange_rate,exchange_rate,"X a_ uth el ek isa_ ph a ka th i_ kw e_ d ol a_ ku n ye_ n ey en ,_ ng ey i phi_ en am an dl a._"
+Ungahlala ixesha elingakanani umngqusho efrijini.,food_last,food_last,U nga hl ala_ ixesha_ elingakanani_ um ng q u sh o_ e fri j in i._
+Ingahlala ixesha elingakanani inyama yenkomo ephekiweyo efrijini.,food_last,food_last,Inga hl ala_ ixesha_ elingakanani_ in yama_ y enk om o_ e ph ek i w eyo_ e fri j in i._
+Singahlala ixesha elingakanani isonka samanzi efrijini.,food_last,food_last,S i nga hl ala_ ixesha_ elingakanani_ is on k a_ s am an zi_ e fri j in i._
+Ithatha ixesha elingakanani inyama yegusha ukumoshakala xa ehleli efrijini. ,food_last,food_last,I th atha_ ixesha_ elingakanani_ in yama_ ye gu sha_ uku m o sh ak ala_ xa_ e hl el i_ e fri j in i._
+Lithini ixesha lokuphelelwa kwalamasi. ,food_last,food_last,L ith ini_ ixesha_ loku ph el el wa_ kw al ama si ._
+Ingaba amasi asalungile emva kweentsuku ezintathu ehleli efrijini.,food_last,food_last,Ingaba_ ama s i_ a s al ung ile_ em va_ kw e ent s uku _ ez int ath u_ e hl el i_ e fri j in i._
+Umngqusho ophekiweyo ohleli efrijini uthatha ixesha elingakanani ukumoshakala.,food_last,food_last,U m ng q u sh o_ o ph ek i w eyo_ o hl el i_ e fri j ini_ uth atha_ ixesha_ elingakanani_ uku m o sh ak al a._
+Kusalungile ukuba nditye inyama yenkukhu ibihleli efrijini ukusukela ngoMngqibelo.,food_last,food_last,K us al ung ile_ ukuba_ ndi ty e_ in yama_ y en ku kh u_ ib i hl el i_ e fri j ini_ ukus uk ela_ ngo M ng q ib el o._
+Ingaba ubisi lusalungile emva kweentsuku ezintathu luhleli efrijini.,food_last,food_last,Ingaba_ ub is i_ l us al ung ile_ em va_ kw e ent s uku _ ez int ath u_ l uhl el i_ e fri j in i._
+Kusalungile ukuba nditye irayisi ibihleli efrijini ukusukela ngoLwesibini..,food_last,food_last,K us al ung ile_ ukuba_ ndi ty e_ ir ay is i_ ib i hl el i_ e fri j ini_ ukus uk ela_ ngo L we si b in i . ._
+Ingaba inyama yehagu ilungile emva kweentsuku ezintathu ihleli efrijini.,food_last,food_last,Ingaba_ in yama_ ye h a g u_ il ung ile_ em va_ kw e ent s uku _ ez int ath u_ i hl el i_ e fri j in i._
+Kusalungile ukuba nditye isonka sombhako bendisibhake kubeveki iphelileyo. ,food_last,food_last,K us al ung ile_ ukuba_ ndi ty e_ is on k a_ s om bh ako_ b endi si bh ak e_ ku b e v ek i_ i ph el il ey o._
+Ungahlala ixesha elingakanani umphokoqo efrijini.,food_last,food_last,U nga hl ala_ ixesha_ elingakanani_ um ph ok o q o_ e fri j in i._
+Singahlala ixesha elingakanani isonka sembiza efrijini.,food_last,food_last,S i nga hl ala_ ixesha_ elingakanani_ is on k a_ se m b i z a_ e fri j in i._
+Iphelelwa nini itywa.,food_last,food_last,I ph el el wa_ n ini_ i ty w a._
+Ndiligcina ixesha elingakanani ikhaphetshu efrijini phambi kokuba limoshakale. ,food_last,food_last,Ndi li g cin a_ ixesha_ elingakanani_ i kha ph e tsh u_ e fri j ini_ ph amb i_ k oku ba_ l im o sh ak al e._
+ndicela uvale ngoko nangoko iakhawunti yam yebhanki yakwa- Tymebank.,freeze_account,freeze_account,ndi cela_ u v al e_ ngo k o_ n a ngo k o_ i akhawunti_ yam_ ye bhanki_ yakwa- _ T y m e bank._
+Nceda unyanzele iakhawunti yam yakwa-Standardbank ukuba imiswe.,freeze_account,freeze_account,Nceda_ un y an z ele_ i akhawunti_ yam_ yakwa- S t and ar d bank _ ukuba_ im is we ._
+Nceda unyanzele iakhawunti yam yakwa-Absa ukuba imiswe.,freeze_account,freeze_account,Nceda_ un y an z ele_ i akhawunti_ yam_ yakwa- A b s a_ ukuba_ im is we ._
+Ndicela uncede umise zonke iitransekshini kwi-akhawunti yam yokonga yakwa-Absa.,freeze_account,freeze_account,Ndicela_ un ce d e_ um ise_ z on k e_ i it r an s ek sh ini_ kwi- akhawunti_ yam_ y ok o nga_ yakwa- A b s a._
+Nceda undimisele iakhawnti yam yakwa-FNB.,freeze_account,freeze_account,Nceda_ undi m is ele_ i akhaw n ti_ yam_ yakwa- F N B ._
+Ndingenza njani xa ndifuna ukumisa iakhawnti yam yakwa-Nedbank.,freeze_account,freeze_account,Ndi ng enza_ njani_ xa_ ndi fun a_ uku m isa_ i akhaw n ti_ yam_ yakwa- N e d bank._
+ndicela uvale ngoko nangoko iakhawunti yam yebhanki yakwa- Capitec.,freeze_account,freeze_account,ndi cela_ u v al e_ ngo k o_ n a ngo k o_ i akhawunti_ yam_ ye bhanki_ yakwa- _ C ap it ec ._
+Ungayimisa iakhawunti yam yakwa-Standardbank.,freeze_account,freeze_account,U nga y im isa_ i akhawunti_ yam_ yakwa- S t and ar d bank._
+Ndingenza njani xa ndifuna ukumisa iakhawnti yam yakwa-Standardbank.,freeze_account,freeze_account,Ndi ng enza_ njani_ xa_ ndi fun a_ uku m isa_ i akhaw n ti_ yam_ yakwa- S t and ar d bank._
+Ungayimisa iakhawunti yam yakwa-First Rand.,freeze_account,freeze_account,U nga y im isa_ i akhawunti_ yam_ yakwa- F ir s t _ R and ._
+Ndincede undimisele iakhawunti yam yebhanki yakwa-Tymebank.,freeze_account,freeze_account,Ndi n ce d e_ undi m is ele_ i akhawunti_ yam_ ye bhanki_ yakwa- T y m e bank._
+Ungayimisa iakhawunti yam yakwa-Africanbank.,freeze_account,freeze_account,U nga y im isa_ i akhawunti_ yam_ yakwa- A fri c an bank._
+Nceda unyanzele iakhawunti yam yakwa-Nedbank ukuba imiswe.,freeze_account,freeze_account,Nceda_ un y an z ele_ i akhawunti_ yam_ yakwa- N e d bank _ ukuba_ im is we ._
+Ndincede undimisele iakhawunti yam yebhanki yakwa-Discovery bank',freeze_account,freeze_account,Ndi n ce d e_ undi m is ele_ i akhawunti_ yam_ ye bhanki_ yakwa- D is c o v e r y _ bank ' _
+Ndingenza njani xa ndifuna ukumisa iakhawnti yam yakwa-FNB.,freeze_account,freeze_account,Ndi ng enza_ njani_ xa_ ndi fun a_ uku m isa_ i akhaw n ti_ yam_ yakwa- F N B ._
+ndicela uvale ngoko nangoko iakhawunti yam yebhanki yakwa-Nedbank.,freeze_account,freeze_account,ndi cela_ u v al e_ ngo k o_ n a ngo k o_ i akhawunti_ yam_ ye bhanki_ yakwa- N e d bank._
+Ndicela ukhangele izithako eziyimfuneko xa kuphekwa umngqusho.,ingredients_list,ingredients_list,Ndicela_ u kha ng ele_ i zi th ako_ ezi y im fun ek o_ xa_ ku ph e kwa_ um ng q u sh o._
+Ndicela ukhangele izithako eziyimfuneko xa kuphekwa ulusu.,ingredients_list,ingredients_list,Ndicela_ u kha ng ele_ i zi th ako_ ezi y im fun ek o_ xa_ ku ph e kwa_ ul us u ._
+Ndicela ukhangele izithako eziyimfuneko xa kuphekwa ithanga.,ingredients_list,ingredients_list,Ndicela_ u kha ng ele_ i zi th ako_ ezi y im fun ek o_ xa_ ku ph e kwa_ ith a nga ._
+Ndifuna ukupheka umthubi zeziphi izithako endizidingayo.,ingredients_list,ingredients_list,Ndi fun a_ uku ph eka_ um th ub i_ z ezi phi_ i zi th ako_ endi zi di nga y o._
+Ndifuna ukupheka umqombothi zeziphi izithako endizidingayo.,ingredients_list,ingredients_list,Ndi fun a_ uku ph eka_ um q om b o th i_ z ezi phi_ i zi th ako_ endi zi di nga y o._
+Ndidinga uluhlu lwezithako ezifunekayo ukwenza amanqina egusha.,ingredients_list,ingredients_list,Ndi dinga_ ul uhl u_ l w ezi th ako_ ezi fun ek ayo_ u kw enza_ am an qin a_ e gu sh a._
+Nceda udwelise izithako endizidingayo ukuze ndipheke isonka samanzi.,ingredients_list,ingredients_list,Nceda_ u d w el ise_ i zi th ako_ endi zi di nga y o_ uku z e_ ndi ph ek e_ is on k a_ s am an zi ._
+Zeziphi izithako ezifakwa kwintlamzi efrayiweyo.,ingredients_list,ingredients_list,Z ezi phi_ i zi th ako_ ezi f a kwa_ kw int l am zi_ e f r ay i w ey o._
+Ndidinga uluhlu lwezithako ezifunekayo ukwenza icala lentloko yenkomo.,ingredients_list,ingredients_list,Ndi dinga_ ul uhl u_ l w ezi th ako_ ezi fun ek ayo_ u kw enza_ i c ala_ l ent l ok o_ y enk om o._
+Zeziphi izithako ezifakwa kwinyama yegusha.,ingredients_list,ingredients_list,Z ezi phi_ i zi th ako_ ezi f a kwa_ kw in yama_ ye gu sh a._
+Ndicela ukhangele izithako eziyimfuneko xa kuphekwa ibhitruthi.,ingredients_list,ingredients_list,Ndicela_ u kha ng ele_ i zi th ako_ ezi y im fun ek o_ xa_ ku ph e kwa_ i bh it r uth i._
+Zeziphi izithako ezifakwa kwiphasta.,ingredients_list,ingredients_list,Z ezi phi_ i zi th ako_ ezi f a kwa_ kwi ph a s t a._
+Ndicela ukhangele izithako eziyimfuneko xa kuphekwa irayisi.,ingredients_list,ingredients_list,Ndicela_ u kha ng ele_ i zi th ako_ ezi y im fun ek o_ xa_ ku ph e kwa_ ir ay is i._
+Ndicela ukhangele izithako eziyimfuneko xa kuphekwa amanqina enkukhu.,ingredients_list,ingredients_list,Ndicela_ u kha ng ele_ i zi th ako_ ezi y im fun ek o_ xa_ ku ph e kwa_ am an qin a_ en ku kh u ._
+Ndidinga uluhlu lwezithako ezifunekayo ukwenza umphokoqo.,ingredients_list,ingredients_list,Ndi dinga_ ul uhl u_ l w ezi th ako_ ezi fun ek ayo_ u kw enza_ um ph ok o q o._
+Nceda udwelise izithako endizidingayo ukuze ndibhake isonka sombhako.,ingredients_list,ingredients_list,Nceda_ u d w el ise_ i zi th ako_ endi zi di nga y o_ uku z e_ ndi bh ak e_ is on k a_ s om bh ak o._
+Ngubani ongandicebisa ngenzala yogcinomali?,interest_rate,interest_rate,N gu ban i_ ong andi ce b isa_ ng enz ala_ y o g cin om al i?_
+Ndicela ukuboniswa inzala kwimalimboleko yomzali wam engazi.,interest_rate,interest_rate,Ndicela_ uku bon is wa_ in z ala_ kw im al im b ol ek o_ y om z ali_ w am_ e nga zi ._
+Ndingakwazi ukuboniswa inzala endinoyizuza eFNB ndiyimatanise neABSA?,interest_rate,interest_rate,Ndi ngakwazi_ uku bon is wa_ in z ala_ endi n o yi z u z a_ e F N B _ ndi y im at an ise_ n e A B S A ?_
+Ithini inzalamali yam kwityala lemoto?,interest_rate,interest_rate,I th ini_ in z al am ali_ yam_ kwi tyala_ l em ot o?_
+Yinyaniso ukuba iyayeka ukukhula inzala yemali yetyala emva kweminyaka eli-12 eCapitec?,interest_rate,interest_rate,Y in y an is o_ ukuba_ i ya y eka_ uku kh ul a_ in z ala_ y em ali_ ye tyala_ em va_ kw em in ya k a_ eli - 1 2 _ e C ap it ec ?_
+Ingaba yohlukile inzala yemali oyiboleke usenama20 kunaxa unama30,interest_rate,interest_rate,Ingaba_ y o hl uk ile_ in z ala_ y em ali_ o yi b ol ek e_ us en ama 2 0_ ku n a xa_ un ama 3 0_
+Ndinganako ukufumana ingxelo yenzala kwityala lemoto?,interest_rate,interest_rate,Ndi ng an ako_ uku f uman a_ i ng xel o_ y enz ala_ kwi tyala_ l em ot o?_
+Ndicela undicacisele umahluko wenzalamali kwimali ebolekiweyo netyaliweyo eABSA.,interest_rate,interest_rate,Ndicela_ undi c a c is ele_ um a hl uk o_ w enz al am ali_ kw imali_ eb ol ek i w eyo_ n e ty al i w eyo_ e A B S A ._
+"Xa ndityala imali apha, ndingakwazi ukufumana inzala?",interest_rate,interest_rate,"X a_ ndi tyala_ imali_ a ph a ,_ ndi ngakwazi_ uku f uman a_ in z al a?_"
+Yimalini inzalamali yeR50 000 ngonyaka eTyme Bank?,interest_rate,interest_rate,Y im alini_ in z al am ali_ ye R 5 0_ 0 0 0_ ng on ya k a_ e T y m e_ B ank ?_
+Nceda undikhuphele ingxelo kwiATM eveza inzala endiyifumanayo.,interest_rate,interest_rate,Nceda_ undi kh u ph ele_ i ng xel o_ kwi A T M _ e v ez a_ in z ala_ endi yi f uman ay o._
+Ingaba yohlukile inzala kwimali ebolekwayo netyalwayo?,interest_rate,interest_rate,Ingaba_ y o hl uk ile_ in z ala_ kw imali_ eb ol e kwa y o_ n e ty al w ay o?_
+Ingaba ndiyakwazi ukwazi ukuba imali eselugcinweni yomzali wam ikhule kangakanani yena engazi?,interest_rate,interest_rate,Ingaba_ ndi ya kwazi_ u kwazi_ ukuba_ imali_ es el u g cin w en i_ y om z ali_ w am_ i kh ul e_ ka ngakanani_ y en a_ e nga zi ?_
+Ndicela ukwazi ngezinye iinkonzo eziba neenzalamali ebhankini.,interest_rate,interest_rate,Ndicela_ u kwazi_ nge z in ye_ i in k on z o_ ezi ba_ n e enz al am ali_ e bhank in i._
+Ndicela ucacise ngomahluko phakathi kwenzala yeakhawunti yoshishino neyogcinomali.,interest_rate,interest_rate,Ndicela_ u c a c ise_ ngom a hl uk o_ ph a ka th i_ kw enz ala_ ye akhawunti_ y o sh ish in o_ n ey o g cin om al i._
+Ndicela ukwazi ngenzala esendiyibhatele kwityala lemoto yam.,interest_rate,interest_rate,Ndicela_ u kwazi_ ng enz ala_ es endi yi bhat ele_ kwi tyala_ l em ot o_ yam ._
+Ndicela undikhumbuze ndenze ivisa eya eMauritius.,international_visa,international_visa,Ndicela_ undi kh um b u z e_ n d enz e_ i v isa_ ey a_ eM a ur it i us ._
+Ukwazi njani ukufumana ivisa yaseUK?,international_visa,international_visa,U kwazi_ njani_ uku f uman a_ i v isa_ ya se U K ?_
+Ngawaphi amaxesha endingafumana ngawo ivisa yokuya eBudapest?,international_visa,international_visa,N g aw a phi_ ama xesha_ endi nga f uman a_ nga w o_ i v isa_ yoku ya_ e B u d ap es t ?_
+ivisa le yinto enjani?,international_visa,international_visa,i v isa_ l e_ y int o_ en j an i?_
+Leliphi iqumrhu elinceda ngeevisa zaseChina?,international_visa,international_visa,L eli phi_ i q um r h u_ el in ceda_ nge e v isa_ za se C h in a?_
+Ingaba ndidinga ivisa xa ndisiya eJamani ngomsebenzi?,international_visa,international_visa,Ingaba_ ndi dinga_ i v isa_ xa_ ndi si ya_ e J am ani_ ngom se b en zi ?_
+Ingaba ndidinga ivisa xa ndiyokusebenza eMelika?,international_visa,international_visa,Ingaba_ ndi dinga_ i v isa_ xa_ ndi yoku se b enza_ eM eli ka ?_
+Ngubani onelungelo lokwenza ivisa?,international_visa,international_visa,N gu ban i_ on el ung el o_ l o kw enza_ i v is a?_
+Kunyanzelekile ukuba abantu abandiqashileyo ibengabo abandifakela isicelo sevisa?,international_visa,international_visa,K un y an z el ek ile_ ukuba_ a bantu_ a ban di q a sh il eyo_ ib e nga b o_ a ban di fak ela_ isi c el o_ se v is a?_
+Ndicela undibhatalele ivisa yam yokuya eSomalia. ,international_visa,international_visa,Ndicela_ undi bhatal ele_ i v isa_ yam_ yoku ya_ e S om al i a._
+Uyayazi ukuba abakhenkethi bayakukhalala ukutyelela ilizwe elenza nzima ukufumana ivisa yakhona?,international_visa,international_visa,U ya ya zi_ ukuba_ ab akh enk eth i_ b a ya ku kh al ala_ uku ty el ela_ il i z w e_ el enza_ n zi m a_ uku f uman a_ i v isa_ ya kh on a?_
+Yenziwa phi ivisa eMzantsi Afrika?,international_visa,international_visa,Y en zi wa_ phi_ i v isa_ eM z an t s i_ A fri ka ?_
+Ndicela undibhatalele ivisa yokuya eCanada.,international_visa,international_visa,Ndicela_ undi bhatal ele_ i v isa_ yoku ya_ e C an a d a._
+Ingaba xa uphumelele olu khuphiswano lwaseJamaica uzokubhatalelwa ivisa?,international_visa,international_visa,Ingaba_ xa_ u ph um el ele_ ol u_ kh u ph is w an o_ l wa se J ama i c a_ u z oku bhatal el wa_ i v is a?_
+Yintoni efunekayo xa ndifaka isicelo sevisa.,international_visa,international_visa,Y int on i_ e fun ek ayo_ xa_ ndi fak a_ isi c el o_ se v is a._
+Ndicela undibhatalale iR3 000 yevisa yaseThailand.,international_visa,international_visa,Ndicela_ undi bhatal al e_ i R 3 _ 0 0 0_ ye v isa_ ya se T h a il and ._
+Ndicela ufowunele uLonwabo.,make_call,make_call,Ndicela_ u f ow un ele_ u L on w ab o._
+Ndicela ufowunele uLelethu.,make_call,make_call,Ndicela_ u f ow un ele_ u L el eth u ._
+Fowunela uMampehle.,make_call,make_call,F ow un ela_ u M am p e hl e._
+Fowunela uMlamli. ,make_call,make_call,F ow un ela_ u M l am l i._
+Fowunela uZoleka. ,make_call,make_call,F ow un ela_ u Z ol ek a._
+Ndicela ufowunele uDuduzile.,make_call,make_call,Ndicela_ u f ow un ele_ u D u d u zi l e._
+Fowunela uNthabiseng. ,make_call,make_call,F ow un ela_ u N th ab is e ng ._
+Ndicela ufowunele uZethu kwinombolo yakhe yesibini kaVodacom.,make_call,make_call,Ndicela_ u f ow un ele_ u Z eth u_ kw in om b ol o_ ya kh e_ ye si b ini_ ka V o d a c om ._
+Ndicela ufowunele emsebenzini wam.,make_call,make_call,Ndicela_ u f ow un ele_ em se b enz ini_ w am ._
+Ndicela ufowunele umyeni wam.,make_call,make_call,Ndicela_ u f ow un ele_ um y en i_ w am ._
+Ndicela ufowunele uLinamandla.,make_call,make_call,Ndicela_ u f ow un ele_ u L in am an dl a._
+Ithini inombolo yomnxeba yaseManzini Municipality?,make_call,pin_change,I th ini_ in om b ol o_ y om n xe ba_ ya se M an z ini_ M un i c i p al i ty ?_
+Ndicela ufowunele uNdolela.,make_call,make_call,Ndicela_ u f ow un ele_ u N d ol el a._
+Fowunela uJohn.,make_call,make_call,F ow un ela_ u J o h n ._
+Ndicela ufowunele uZiyanda.,make_call,make_call,Ndicela_ u f ow un ele_ u Z i y and a._
+Fownulela uXolisile.,make_call,make_call,F ow n ul ela_ u X ol is il e._
+Ndicela undikhethele okona kutya kumnandi eFishaways.,meal_suggestion,meal_suggestion,Ndicela_ undi kh eth ele_ ok ona_ ku tya_ ku m n and i_ e F ish aw ay s ._
+Ndicela undiphakele nantoni na odla ngocebisa abakhenkethi ukuba bayitye xa befika eBudapest.,meal_suggestion,meal_suggestion,Ndicela_ undi ph ak ele_ n an t on i_ n a_ o dl a_ ngo ce b isa_ ab akh enk eth i_ ukuba_ b ay i ty e_ xa_ b e f ik a_ e B u d ap es t ._
+Ndicela undicebise ngeresiphi endingayiphekela umyeni xa ebhiyoza. ,meal_suggestion,meal_suggestion,Ndicela_ undi ce b ise_ nge r e si phi_ endi nga yi ph ek ela_ um y en i_ xa_ e bh i y o z a._
+Ungakwazi ukundicebisa ngento endingayitya emnandi kwaWimpy.,meal_suggestion,meal_suggestion,Ungakwazi_ ukundi ce b isa_ ng ent o_ endi nga yi tya_ em n and i_ kwa W im p y ._
+Ndipheke ntoni ngesidlo sasemini?,meal_suggestion,meal_suggestion,Ndi ph ek e_ n t on i_ nge si dl o_ sa se m in i?_
+Yeyaphi isaladi yeetapile emnandi?,meal_suggestion,meal_suggestion,Y e ya phi_ is al a d i_ ye e t ap ile_ em n andi ?_
+Ungakwazi undixelela ukutya okuthandwa ngabantu abeza eSanook?,meal_suggestion,meal_suggestion,Ungakwazi_ undi xel ela_ uku tya_ oku th and wa_ nga bantu_ ab ez a_ e S an o ok ?_
+Ndicela undicebise ngokutya okutsha endingakupheka.,meal_suggestion,meal_suggestion,Ndicela_ undi ce b ise_ ngoku tya_ oku t sha_ endi nga ku ph ek a._
+Nceda undikhethise phakathi kokutya kwaseChina nokwaseIndia.,meal_suggestion,meal_suggestion,Nceda_ undi kh eth ise_ ph a ka th i_ k oku tya_ kwa se C h in a_ n o kwa se I ndi a._
+Uyayazi apho ndingathenga khona ulusu olumnandi?,meal_suggestion,meal_suggestion,U ya ya zi_ a ph o_ ndi nga the nga_ kh ona_ ul us u_ ol um n andi ?_
+Yintoni onocebisa ukuba ndingahambi ndingayityanga eStellenbosch?,meal_suggestion,meal_suggestion,Y int on i_ on o ce b isa_ ukuba_ ndi nga h amb i_ ndi nga y it ya nga_ e S t el len b o s ch ?_
+Yintoni endingayitya xa ndineR50?,meal_suggestion,meal_suggestion,Y int on i_ endi nga yi tya_ xa_ ndi n e R 5 0 ?_
+Yeyiphi eyona wrap imnandi eKauai?,meal_suggestion,meal_suggestion,Y ey i phi_ ey ona_ w r ap _ im n and i_ e K a u a i?_
+Ucebisa nditye ntoni phakathi kweburger nepizza?,meal_suggestion,meal_suggestion,U ce b isa_ ndi ty e_ n t on i_ ph a ka th i_ kw eb ur g e r _ n e p i z za ?_
+Ungakwazi ukundibonisa indawo ewupheka kamnandi umngqusho?,meal_suggestion,meal_suggestion,Ungakwazi_ ukundi bon isa_ indawo_ e w u ph eka_ k am n and i_ um ng q u sh o?_
+Ndicela undixelele ngokona kutya kuthandwa ngabantu abaza eSanook.,meal_suggestion,meal_suggestion,Ndicela_ undi xel ele_ ngo k ona_ ku tya_ ku th and wa_ nga bantu_ ab a z a_ e S an o ok ._
+Yimalini eyona mali incinci onokuyibhatala xa uthathe ifowuni ngetyala eMTN?,min_payment,min_payment,Y im alini_ ey ona_ m ali_ in cin c i_ on oku yi bhat ala_ xa_ uth ath e_ i f ow un i_ nge tyala_ eM T N ?_
+Ndicela ubhatale iR500.00 eyeyona mali incinci evumelekileyo ukubhatalwa kwicredit card yaseCapitec Bank.,min_payment,min_payment,Ndicela_ u bhatal e_ i R 5 0 0 . 0 0_ ey ey ona_ m ali_ in cin c i_ e v um el ek il eyo_ uku bhatal wa_ kwi c r e di t _ c ar d _ ya se C ap it ec _ B ank ._
+Yimalini owona mgalelo ubhatalisa imali encinci kwaFNB?,min_payment,min_payment,Y im alini_ ow ona_ m g al el o_ u bhatal isa_ imali_ en cin c i_ kwa F N B ?_
+Khangela ubuncinci obufunekayo kwityala lam lempahla yendlu kwinyanga kaFebhuwari.,min_payment,min_payment,K h a ng ela_ ub un cin c i_ o b u fun ek ayo_ kwi tyala_ lam_ l em p a hl a_ y en dl u_ kw in ya nga_ ka F e bh u wa r i._
+Ndicela undixelele ubuncinci endinokuthi ndibhatale kwityala lam lombane.,min_payment,min_payment,Ndicela_ undi xel ele_ ub un cin c i_ endi noku th i_ ndi bhatal e_ kwi tyala_ lam_ l om ban e._
+Ndicela ubhatale iR500 eFNB ukuze nizogcinelwa izitulo zekhonsathi kaBeyonce.,min_payment,min_payment,Ndicela_ u bhatal e_ i R 5 0 0_ e F N B _ uku z e_ n i z o g cin el wa_ i zi t ulo_ z e kh on s ath i_ ka B ey on ce ._
+Ngenyanga yimalini eyona mali incinci ekulindeleke uyibhatale xa uthenga iHyndai 120?,min_payment,min_payment,N g en ya nga_ y im alini_ ey ona_ m ali_ in cin c i_ e kul in d el ek e_ u yi bhatal e_ xa_ u the nga_ i H y n d a i_ 1 2 0 ?_
+Yimalini eyona mali encinci ekufuneka ndiyihlawule kwikhadi lam lakwaStandardbank.,min_payment,min_payment,Y im alini_ ey ona_ m ali_ en cin c i_ e ku fun eka_ ndi yi hl aw ul e_ kwi kha d i_ lam_ la kwa S t and ar d bank._
+Ndicela ubhatale iR50 kwiakhawunti yam yaseStandard Bank ukuze ingacinywa.  ,min_payment,min_payment,Ndicela_ u bhatal e_ i R 5 0_ kwi akhawunti_ yam_ ya se S t and ar d _ B ank _ uku z e_ i nga cin y w a._
+Ndicela undixelele ubuncinci endinokuthi ndibhatale kwityala lam lamanzi.,min_payment,min_payment,Ndicela_ undi xel ele_ ub un cin c i_ endi noku th i_ ndi bhatal e_ kwi tyala_ lam_ l am an zi ._
+Oyena mntu upeya kancinci apha eAbsa ubhatalwa malini?,min_payment,min_payment,O y en a_ m n tu_ u p ey a_ kan cin c i_ a ph a_ e A b s a_ u bhatal wa_ m al in i?_
+Yimalini eyona mali encinci ekufuneka ndiyihlawule kwikhadi lam lakwaTymebank.,min_payment,min_payment,Y im alini_ ey ona_ m ali_ en cin c i_ e ku fun eka_ ndi yi hl aw ul e_ kwi kha d i_ lam_ la kwa T y m e bank._
+Yimalini eyona mali incinci onokuyihlawula ukufaka abantu ababini kumasingcwabane waseFNB?,min_payment,min_payment,Y im alini_ ey ona_ m ali_ in cin c i_ on oku yi hl aw ul a_ uku fak a_ a bantu_ ab ab ini_ ku m a si ng c wa ban e_ wa se F N B ?_
+Ndicela ubhatale nokuba yiR50 le ifunwayo kwityala lam leR5 000 lakwaAckermans.   ,min_payment,min_payment,Ndicela_ u bhatal e_ noku ba_ yi R 5 0_ l e_ i fun w ayo_ kwi tyala_ lam_ l e R 5 _ 0 0 0_ la kwa A c k e r m an s ._
+Ndicela ubhatale oku kweR50 kwityala lam lakwaNedbank.,min_payment,min_payment,Ndicela_ u bhatal e_ oku _ kw e R 5 0_ kwi tyala_ lam_ la kwa N e d bank._
+Incinci kangakanani intlawulo endinokutibhatala kwityala lam lakwagqirha.,min_payment,min_payment,I n cin c i_ ka ngakanani_ int l aw ulo_ endi noku t i bhat ala_ kwi tyala_ lam_ la kwa g q ir h a._
+Nceda ubhatale ityala lam le inthanethi usebenzisa iakhawthi yam yakwa-Nedbank.,pay_bill,pay_bill,Nceda_ u bhatal e_ i tyala_ lam_ l e_ in th an eth i_ use b enz isa_ i akhaw th i_ yam_ yakwa- N e d bank._
+Nceda ubhatale ityala lam lendlu usebenzisa iakhawthi yam yakwa-Absa.,pay_bill,pay_bill,Nceda_ u bhatal e_ i tyala_ lam_ len dl u_ use b enz isa_ i akhaw th i_ yam_ yakwa- A b s a._
+"Ndidinga ukubhatala umbane,ungandinceda.",pay_bill,pay_bill,"Ndi dinga_ uku bhat ala_ um ban e , ung andi n ce d a._"
+Ndicela undincede ngokuhlawula ityala lefowni yam.,pay_bill,pay_bill,Ndicela_ undi n ce d e_ ngoku hl aw ul a_ i tyala_ l e f ow n i_ yam ._
+Ndicela uqhubeke wenze intlawulo yam yemali mboleko yakwa Tymebank.,pay_bill,pay_bill,Ndicela_ u q h ub ek e_ w enz e_ int l aw ulo_ yam_ y em ali_ m b ol ek o_ ya kwa_ T y m e bank._
+Ungakwazi ukundinceda undibhatalele ityala lam lamanzi.,pay_bill,pay_bill,Ungakwazi_ ukundi n ceda_ undi bhatal ele_ i tyala_ lam_ l am an zi ._
+Ungandinceda undibhatalele ityala lam lemboleko mali yakwa-FNB.,pay_bill,pay_bill,Ungandi n ceda_ undi bhatal ele_ i tyala_ lam_ l em b ol ek o_ m ali_ yakwa- F N B ._
+Ndicela uqhubeke wenze intlawulo yam yemali mboleko yakwa Capitec.,pay_bill,pay_bill,Ndicela_ u q h ub ek e_ w enz e_ int l aw ulo_ yam_ y em ali_ m b ol ek o_ ya kwa_ C ap it ec ._
+Ungakwazi ukundinceda undibhatalele ityala lam lepetroli kwa-Engen,pay_bill,pay_bill,Ungakwazi_ ukundi n ceda_ undi bhatal ele_ i tyala_ lam_ l e p e t r ol i_ kwa- E ng en _
+Ndicela uqhubeke wenze intlawulo yam yemali mboleko yakwa Absa.,pay_bill,pay_bill,Ndicela_ u q h ub ek e_ w enz e_ int l aw ulo_ yam_ y em ali_ m b ol ek o_ ya kwa_ A b s a._
+"Ndidinga ukubhatala iDStv,ungandinceda.",pay_bill,pay_bill,"Ndi dinga_ uku bhat ala_ i D S t v , ung andi n ce d a._"
+Ndicela uqhubeke wenze intlawulo yam yamanzi.,pay_bill,pay_bill,Ndicela_ u q h ub ek e_ w enz e_ int l aw ulo_ yam_ yam an zi ._
+Nceda ubhatale ityala lam lasesibhedlele usebenzisa iakhawthi yam yakwa-Capietc.,pay_bill,pay_bill,Nceda_ u bhatal e_ i tyala_ lam_ la se si bh e dl ele_ use b enz isa_ i akhaw th i_ yam_ yakwa- C ap i e t c ._
+"Ndidinga ukubhatala inthanethi,ungandinceda.",pay_bill,pay_bill,"Ndi dinga_ uku bhat ala_ in th an eth i , ung andi n ce d a._"
+Ungakwazi ukundinceda undibhatalele ityala lam likagqirha wamazinyo wam.,pay_bill,pay_bill,Ungakwazi_ ukundi n ceda_ undi bhatal ele_ i tyala_ lam_ li ka g q ir h a_ w ama z in y o_ w am ._
+Ungandinceda undibhatalele ityala le khadi lam lakwa-Nedbank.,pay_bill,pay_bill,Ungandi n ceda_ undi bhatal ele_ i tyala_ l e_ kha d i_ lam_ la kwa- N e d bank._
+Ndicela unditshintshele ipin ye-app yam yakwa Capietc.,pin_change,pin_change,Ndicela_ undi tsh int sh ele_ i p in _ ye - ap p _ yam_ ya kwa_ C ap i e t c ._
+Ndicela unditshintshele ipin ye-app yam yakwa Standard bank.,pin_change,pin_change,Ndicela_ undi tsh int sh ele_ i p in _ ye - ap p _ yam_ ya kwa_ S t and ar d _ bank._
+Ndiyihlaziya njani inombolo ye-pin kwiakhawunti yam yakwa Tymebank.,pin_change,pin_change,Ndi yi hl a zi ya_ njani_ in om b ol o_ ye - p in _ kwi akhawunti_ yam_ ya kwa_ T y m e bank._
+Tshintsha inombolo yam ye-pin kwi-akhawunti yam yakwa-FNB.,pin_change,pin_change,T sh int sha_ in om b ol o_ yam_ ye - p in _ kwi- akhawunti_ yam_ yakwa- F N B ._
+Ndiyitshintsha njani inombolo yam ye-pin kwiakhawunti yam yakwa-Nedbank.,pin_change,pin_change,Ndi y it sh int sha_ njani_ in om b ol o_ yam_ ye - p in _ kwi akhawunti_ yam_ yakwa- N e d bank._
+Ndicela undincede nditshintshe i-pin yeakhawunti yam yogcino mali yakwa Momentum ibe ngu-5844,pin_change,pin_change,Ndicela_ undi n ce d e_ ndi tsh int sh e_ i- p in _ ye akhawunti_ yam_ y o g cin o_ m ali_ ya kwa_ M om ent um _ ib e_ ng u - 5 8 4 4 _
+"Ndidinga ukutshintsha iinombolo zam zepin yakwa-Nedbank, nceda undiphe iinombolo endinokuzisebenzisa. ",pin_change,pin_change,"Ndi dinga_ uku tsh int sha_ i in om b ol o_ z am_ z e p in _ yakwa- N e d bank ,_ n ceda_ undi ph e_ i in om b ol o_ endi noku z is eb enz is a._"
+Ingakhona ingxaki xa ndinikisa ngepini yecard lasebhankini komnye umntu?,pin_change,meal_suggestion,Inga kh ona_ i ng x ak i_ xa_ ndi n ik isa_ nge p ini_ ye c ar d _ la se bhank ini_ k om n ye_ um n t u ?_
+Yenza iinombolo ezithi-1234 zibe yi-pin entsha ye-akhawunti yam yokonga yakwa Old Mutual.,pin_change,pin_change,Y enza_ i in om b ol o_ ezi th i- 1 2 3 4 _ zi b e_ yi - p in _ ent sha_ ye - akhawunti_ yam_ y ok o nga_ ya kwa_ O l d _ M u t u al ._
+Ihlala ixesha elingakanani ipini yokukhupha e-wallet waseFNB ngaphambi kokuba uyitshintshe?,pin_change,food_last,I hl ala_ ixesha_ elingakanani_ i p ini_ yoku kh u ph a_ e - w al l e t _ wa se F N B _ nga ph amb i_ k oku ba_ u y it sh int sh e ?_
+Ndicela undincede nditshintshe i-pin yeakhawunti yam yogcino mali yakwa Capitec ibe ngu-1111,pin_change,pin_change,Ndicela_ undi n ce d e_ ndi tsh int sh e_ i- p in _ ye akhawunti_ yam_ y o g cin o_ m ali_ ya kwa_ C ap it ec _ ib e_ ng u - 1 1 1 1 _
+Ndingakwazi ukutshitsha ipini yekhadi kwi-ATM?,pin_change,pin_change,Ndi ngakwazi_ uku tsh it sha_ i p ini_ ye kha d i_ kwi- A T M ?_
+Ndicela unditshintshele ipin ye-app yam yakwa Nedbank.,pin_change,pin_change,Ndicela_ undi tsh int sh ele_ i p in _ ye - ap p _ yam_ ya kwa_ N e d bank._
+Ndiyihlaziya njani inombolo ye-pin kwiakhawunti yam yakwa Absa.,pin_change,pin_change,Ndi yi hl a zi ya_ njani_ in om b ol o_ ye - p in _ kwi akhawunti_ yam_ ya kwa_ A b s a._
+Unako ukwenza u-1234 ipini yeakhawunti yam yokonga kakwa Tymebank.,pin_change,pin_change,U n ako_ u kw enza_ u - 1 2 3 4 _ i p ini_ ye akhawunti_ yam_ y ok o nga_ ka kwa_ T y m e bank._
+Nceda utshintshe ipini kwiakhawunti yam yebhanki yakwa-African bank ibe ngu-11899.,pin_change,pin_change,Nceda_ u tsh int sh e_ i p ini_ kwi akhawunti_ yam_ ye bhanki_ yakwa- A fri c an _ bank _ ib e_ ng u - 1 1 8 9 9 ._
+Singazidlala iingoma zikaCaiphus xa sisitya isidlo sasebusuku?,play_music,play_music,S i nga zi dl ala_ ii ngoma_ zi ka C a i ph us _ xa_ s isi tya_ isi dl o_ sa se b us uku ?_
+Ungakwazi ukudlala ingoma kaBrandy?,play_music,play_music,Ungakwazi_ uku dl ala_ i ngoma_ ka B r and y ?_
+Ndicela udlale iingoma zikaLira?,play_music,play_music,Ndicela_ u dl al e_ ii ngoma_ zi ka L ir a?_
+"Ubonile na ukuba umama uthenge iCD entsha, sakudlala iingoma ezimnandi zikaMariah Carey?",play_music,play_music,"U bon ile_ n a_ ukuba_ um am a_ u theng e_ i C D _ en tsh a ,_ sa ku dl ala_ ii ngoma_ ezi m n and i_ zi ka M a ri a h _ C ar ey ?_"
+Wawuthanda ukudlala eyiphi ingoma xa ucoca kwakho?,play_music,play_music,W aw uth an da_ uku dl ala_ ey i phi_ i ngoma_ xa_ u c o c a_ kwa kh o?_
+Ndicela udlale ingoma ethi Jerusalema ethandwayo.,play_music,play_music,Ndicela_ u dl al e_ i ngoma_ eth i_ J e r us al em a_ eth and w ay o._
+Ngubani ofuna ukudlala umculo kunomathotholo?,play_music,play_music,N gu ban i_ o fun a_ uku dl ala_ um c ulo_ ku n om ath o th ol o?_
+Uwazi kanjani ukuba umculo udibene phambi kokuba uyowudlalela abantu?,play_music,play_music,U wa zi_ kan j ani_ ukuba_ um c ulo_ u di b en e_ ph amb i_ k oku ba_ u y ow u dl al ela_ a ban t u ?_
+Ungakwazi ukudlala umculo wegospile othandwa ngabantu?,play_music,play_music,Ungakwazi_ uku dl ala_ um c ulo_ we g o s p ile_ o th and wa_ nga ban t u ?_
+Ndicela undixelele xa uzodlala ingoma ethi saduma kahle ndizokudanisa.,play_music,play_music,Ndicela_ undi xel ele_ xa_ u z o dl ala_ i ngoma_ eth i_ sa d um a_ ka hl e_ ndi z oku d an is a._
+Ndicela undidlalele iingoma zikaDrake,play_music,play_music,Ndicela_ undi dl al ele_ ii ngoma_ zi ka D r ak e_
+Uwudibanisa kanjani umculo phambi kokuba uwudlale?,play_music,play_music,U w u di ban isa_ kan j ani_ um c ulo_ ph amb i_ k oku ba_ u w u dl al e ?_
+Ingaba abantu abazotshata bayathanda ukumamela iingoma zikaBrenda?,play_music,play_music,Ingaba_ a bantu_ ab a z ot sh at a_ b a ya th an da_ uku m am ela_ ii ngoma_ zi ka B r en d a?_
+Ndicela undincedise ndiqokelele umculo omnandi kaKwesta ongadlala kumbhiyozo wam.,play_music,play_music,Ndicela_ undi n ce di s e_ ndi q ok el ele_ um c ulo_ om n and i_ ka K we s t a_ o nga dl ala_ ku m bh i y o z o_ w am ._
+"Umnandi umculo owudlalayo kaDr Tumi, ufumaneka phi?",play_music,play_music,"U m n and i_ um c ulo_ ow u dl al ayo_ ka D r _ T um i ,_ u f uman eka_ ph i?_"
+Khethani iingoma enizithandayo nizidlale ngoku.,play_music,play_music,K h eth ani_ ii ngoma_ en i zi th and ayo_ n i zi dl al e_ ngoku ._
+Ndizakudinga isiguquli sesokethi xa ndisiya eSpain.,plug_type,plug_type,Ndi za ku dinga_ isi gu q ul i_ se s ok eth i_ xa_ ndi si ya_ e S p a in ._
+Kusetyenziswa iiplagi ezinjani eBotswana.,plug_type,plug_type,K use ty enz is wa_ ii p la g i_ ez in j ani_ e B ot s w an a._
+Kusetyenziswa iiplagi ezinjani eChina,plug_type,plug_type,K use ty enz is wa_ ii p la g i_ ez in j ani_ e C h in a_
+Ndizakudinga isiguquli sesokethi xa ndisiya eZimbabwe.,plug_type,plug_type,Ndi za ku dinga_ isi gu q ul i_ se s ok eth i_ xa_ ndi si ya_ e Z im b ab we ._
+Luhlobo luni lweplagi olusetyenziswa eSouth Korea.,plug_type,plug_type,L uhl o b o_ l un i_ l we p la g i_ ol use ty enz is wa_ e S o uth _ K o r e a._
+Kusetyenziswa iiplagi ezinjani eBrazil.,plug_type,plug_type,K use ty enz is wa_ ii p la g i_ ez in j ani_ e B r a zi l ._
+Ndizakudinga isiguquli sesokethi xa ndisiya eIreland.,plug_type,plug_type,Ndi za ku dinga_ isi gu q ul i_ se s ok eth i_ xa_ ndi si ya_ e I r el and ._
+Luhlobo luni lweplagi olusetyenziswa eMalawi.,plug_type,plug_type,L uhl o b o_ l un i_ l we p la g i_ ol use ty enz is wa_ eM al aw i._
+Kusetyenziswa iiplagi ezinjani eEgypt.,plug_type,plug_type,K use ty enz is wa_ ii p la g i_ ez in j ani_ e E g y p t ._
+Luhlobo luni lweplagi olusetyenziswa eMorocco.,plug_type,plug_type,L uhl o b o_ l un i_ l we p la g i_ ol use ty enz is wa_ eM o r o c c o._
+Kusetyenziswa iiplagi ezinjani eDubai.,plug_type,plug_type,K use ty enz is wa_ ii p la g i_ ez in j ani_ e D ub a i._
+Luhlobo luni lweplagi olusetyenziswa eMali.,plug_type,plug_type,L uhl o b o_ l un i_ l we p la g i_ ol use ty enz is wa_ eM al i._
+Ndizakudinga isiguquli sesokethi xa ndisiya eFrance.,plug_type,plug_type,Ndi za ku dinga_ isi gu q ul i_ se s ok eth i_ xa_ ndi si ya_ e F r an ce ._
+Kusetyenziswa iiplagi ezinjani eIndia.,plug_type,plug_type,K use ty enz is wa_ ii p la g i_ ez in j ani_ e I ndi a._
+Kusetyenziswa iiplagi ezinjani eCofimvaba.,plug_type,plug_type,K use ty enz is wa_ ii p la g i_ ez in j ani_ e C o f im v ab a._
+Ndizakudinga isiguquli sesokethi xa ndisiya eKenya.,plug_type,plug_type,Ndi za ku dinga_ isi gu q ul i_ se s ok eth i_ xa_ ndi si ya_ e K en ya ._
+Ndidinga undikhangelele indlela elula yokupheka umphokooqo.,recipe,recipe,Ndi dinga_ undi kha ng el ele_ in dl ela_ el ul a_ yoku ph eka_ um ph ok o o q o._
+Ndicela imiyalelo yokubhaka isonka samanzi.,recipe,recipe,Ndicela_ im i y al el o_ yoku bh ak a_ is on k a_ s am an zi ._
+Ndidinga ntoni ukuze ndipheke umngqusho oneembotyi. ,recipe,recipe,Ndi dinga_ n t on i_ uku z e_ ndi ph ek e_ um ng q u sh o_ on e em b o ty i._
+Ndicela ukhangele indlela amaXhosa awupheka ngawo umngqusho omhlophe.,recipe,recipe,Ndicela_ u kha ng ele_ in dl ela_ ama X h o s a_ aw u ph eka_ nga w o_ um ng q u sh o_ om hl o ph e._
+Ngawaphi amanyathelo ekufuneka ndiwalandele ukupheka umngqusho oneembotyi.,recipe,recipe,N g aw a phi_ am an ya th el o_ e ku fun eka_ ndi w al and ele_ uku ph eka_ um ng q u sh o_ on e em b o ty i._
+Ndenza njani xa ndizakupheka isonka samanzi.,recipe,recipe,N d enza_ njani_ xa_ ndi za ku ph eka_ is on k a_ s am an zi ._
+Iphekwa njani inyama yebhokhwe.,recipe,recipe,I ph e kwa_ njani_ in yama_ ye bh o kh we ._
+Ndiyipheka njani isuphu yetumato. ,recipe,recipe,Ndi yi ph eka_ njani_ is u ph u_ ye t um at o._
+Ndiqala ndithini xa ndizakuxovula intlama yokubhaka amagwinya. ,recipe,recipe,Ndi q ala_ ndi th ini_ xa_ ndi za ku x o v ul a_ int l am a_ yoku bh ak a_ ama g w in ya ._
+Ndiyipheka njani inyama yehagu. ,recipe,recipe,Ndi yi ph eka_ njani_ in yama_ ye h a gu ._
+Ndidinga iresiphi yokubhaka isonka sombhako. ,recipe,recipe,Ndi dinga_ ir e si phi_ yoku bh ak a_ is on k a_ s om bh ak o._
+Ndiyipheka njani inkukhu yesiXhosa.,recipe,recipe,Ndi yi ph eka_ njani_ in ku kh u_ ye si X h o s a._
+Ndidinga indlela elula yokupheka umqa womilimili.,recipe,recipe,Ndi dinga_ in dl ela_ el ul a_ yoku ph eka_ um q a_ w om il im il i._
+Ndixelele ukuba siphekwa njani isidudu sokwenza amarhewu. ,recipe,recipe,Ndi xel ele_ ukuba_ si ph e kwa_ njani_ isi d u d u_ s o kw enza_ am ar h e w u ._
+Ndikhangelele iresiphi yomfino.,recipe,recipe,Ndi kha ng el ele_ ir e si phi_ y om f in o._
+Ndikhangelele eyona ndlela isempilweni yokupheka inyama ebomvu.,recipe,recipe,Ndi kha ng el ele_ ey ona_ n dl ela_ is em p il w en i_ yoku ph eka_ in yama_ eb om v u ._
+Ingaba ungabhukisha itafile yabantu abane eRoiz Eatings phantsi kwegama likaSisipho ngo7:00 PM?,restaurant_reservation,restaurant_reservation,Ingaba_ u nga bh uk ish a_ it af ile_ ya bantu_ a ban e_ e R o i z _ E at i ng s _ ph an t s i_ kw e g am a_ li ka S isi ph o_ ngo 7 : 0 0_ P M ?_
+Ndicinga ukubhukisha eMimosa ngenstsimbi yesibhozo ndibhukishele abantu abathathu,restaurant_reservation,restaurant_reservation,Ndi c i nga_ uku bh uk ish a_ eM im o s a_ ng en s t s im b i_ ye si bh o z o_ ndi bh uk ish ele_ a bantu_ ab ath ath u_
+Ndicela ubhukishe indawo yabantu ababini namhlanje ngo5 eLoftus Park Hotel,restaurant_reservation,restaurant_reservation,Ndicela_ u bh uk ish e_ indawo_ ya bantu_ ab ab ini_ n am hl an j e_ ngo 5 _ e L o f t us _ P ar k _ H ot el _
+Ungandifumanela itafile yabantu abathandathu eEastwoods ngecala emva kwentsimbi yesixhenxe?,restaurant_reservation,restaurant_reservation,Ungandi f uman ela_ it af ile_ ya bantu_ ab ath and ath u_ e E a s t w o o d s _ nge c ala_ em va_ kw ent s im b i_ ye si x h en xe ?_
+Ungandibhalisela igama labantu abahlanu phantsi kwegama likaNdalo kwaDorry's Braai and Chillas?,restaurant_reservation,restaurant_reservation,Ungandi bh al is ela_ i g am a_ la bantu_ ab a hl an u_ ph an t s i_ kw e g am a_ li ka N d al o_ kwa D o r r y ' s _ B r a a i_ and _ C h il la s ?_
+Yenza ugcino lwendawo yokutya ngentsimbi yesi3 nceda.,restaurant_reservation,travel_suggestion,Y enza_ u g cin o_ l w en dawo_ yoku tya_ ng ent s im b i_ ye si 3 _ n ce d a._
+Unganceda wenze ugcino lwetheko lababini eGrand West events nge22nd kaFebruwari ngo2:00 PM? Enkosi!,restaurant_reservation,restaurant_reservation,Ung an ceda_ w enz e_ u g cin o_ l we th ek o_ l ab ab ini_ e G r and _ W es t _ e v ent s _ nge 2 2 n d _ ka F eb r u wa r i_ ngo 2 : 0 0_ P M ?_ E n k o si ! _
+Ungandifumanela itafile yabantu abane kwaWillie Restaurant?,restaurant_reservation,restaurant_reservation,Ungandi f uman ela_ it af ile_ ya bantu_ a ban e_ kwa W il li e_ R es t a ur an t ?_
+Ndicela ndibhukishele itafile yabantu abathathu ngo7 eOlive Gardens,restaurant_reservation,restaurant_reservation,Ndicela_ ndi bh uk ish ele_ it af ile_ ya bantu_ ab ath ath u_ ngo 7 _ e O li v e_ G ar d en s _
+"Ndicela undibhalisele itafile yabantu abathathu kwaFire and Ice, phantsi kwegama likaMlamli ngo7 ebusuku",restaurant_reservation,restaurant_reservation,"Ndicela_ undi bh al is ele_ it af ile_ ya bantu_ ab ath ath u_ kwa F ir e_ and _ I ce ,_ ph an t s i_ kw e g am a_ li ka M l am l i_ ngo 7 _ eb us uku _"
+Unganceda undincedise ekugcineni itafile yabathathu kwaLucky phantsi kwegama likaZandi ngo8:00 PM? Enkosi!,restaurant_reservation,restaurant_reservation,Ung an ceda_ undi n ce di s e_ e ku g cin en i_ it af ile_ ya b ath ath u_ kwa L u c k y _ ph an t s i_ kw e g am a_ li ka Z and i_ ngo 8 : 0 0_ P M ?_ E n k o si ! _
+Ndicela undibhikishele itafile yabantu abasixhenxe.,restaurant_reservation,restaurant_reservation,Ndicela_ undi bh ik ish ele_ it af ile_ ya bantu_ ab a si x h en xe ._
+Ndicela ubhukishe itafile yabantu abane eMimosa phantsi kwegama likaThabiso ngentsimbi yesibhozo.,restaurant_reservation,restaurant_reservation,Ndicela_ u bh uk ish e_ it af ile_ ya bantu_ a ban e_ eM im o s a_ ph an t s i_ kw e g am a_ li ka T h ab is o_ ng ent s im b i_ ye si bh o z o._
+Ndicela ubhukishe itafile yabantu ababini namhlanje Loftus Park Hotel ngentsimbi yesibini,restaurant_reservation,restaurant_reservation,Ndicela_ u bh uk ish e_ it af ile_ ya bantu_ ab ab ini_ n am hl an j e_ L o f t us _ P ar k _ H ot el _ ng ent s im b i_ ye si b ini_
+Ndicela itafile yabantu abayi9 eHonchos ngo2.,restaurant_reservation,restaurant_reservation,Ndicela_ it af ile_ ya bantu_ ab ay i 9 _ e H on ch o s _ ngo 2 ._
+Ingaba unokunceda ekulungiseleleni ugcino lomntu omnye kwaMandisi Guesthouse nge3 kaMatshi ngo4:00 PM?,restaurant_reservation,calendar_update,Ingaba_ un oku n ceda_ e kul ung is el el en i_ u g cin o_ l om n tu_ om n ye_ kwa M andi s i_ G u es th o us e_ nge 3 _ ka M at sh i_ ngo 4 : 0 0_ P M ?_
+Kunjani ukutya kwakwa-Pizza hut.,restaurant_reviews,restaurant_reviews,K un j ani_ uku tya_ kwa kwa- P i z z a_ h u t ._
+Kunjani ukutya kwakwa-Tashas.,restaurant_reviews,restaurant_reviews,K un j ani_ uku tya_ kwa kwa- T a sh a s ._
+Abantu baziva njani ngenyama yakwa-Chicken licken ,restaurant_reviews,restaurant_reviews,A bantu_ b a zi va_ njani_ ng en yama_ yakwa- C h i c k en _ li c k en _
+Ingaba u-McDonalds unezimvo zabantu ezintlle malunga nokutha abakuthengisayo.,restaurant_reviews,restaurant_reviews,Ingaba_ u - M c D on al d s _ un ezi m v o_ za bantu_ ez int l l e_ m al u nga_ noku th a_ ab a ku theng is ay o._
+Ndixelele ngezimvo zabantu malunga nokutya kwase-Kauai.,restaurant_reviews,restaurant_reviews,Ndi xel ele_ nge zi m v o_ za bantu_ m al u nga_ noku tya_ kwa se - K a u a i._
+Abantu baziva njani ngokutya kwakwa-Tashas.,restaurant_reviews,restaurant_reviews,A bantu_ b a zi va_ njani_ ngoku tya_ kwa kwa- T a sh a s ._
+Kunjani ukutya kwakwa-Debonairs.,restaurant_reviews,restaurant_reviews,K un j ani_ uku tya_ kwa kwa- D e bon a ir s ._
+Ndixelele ngezimvo zabantu malunga nokutya kwase-Wimpy.,restaurant_reviews,restaurant_reviews,Ndi xel ele_ nge zi m v o_ za bantu_ m al u nga_ noku tya_ kwa se - W im p y ._
+Abantu baziva njani ngokutya kwakwa-Simply Asia.,restaurant_reviews,restaurant_reviews,A bantu_ b a zi va_ njani_ ngoku tya_ kwa kwa- S im p l y _ A si a._
+Ndixelele ngezimvo zabantu malunga nokutya kwase-McDonalds.,restaurant_reviews,restaurant_reviews,Ndi xel ele_ nge zi m v o_ za bantu_ m al u nga_ noku tya_ kwa se - M c D on al d s ._
+Abantu baziva njani ngentlanzi yakwa-Fishaways.,restaurant_reviews,restaurant_reviews,A bantu_ b a zi va_ njani_ ng ent l an zi_ yakwa- F ish aw ay s ._
+Ndixelele ngezimvo zabantu malunga nokutya kwase-Nandos.,restaurant_reviews,restaurant_reviews,Ndi xel ele_ nge zi m v o_ za bantu_ m al u nga_ noku tya_ kwa se - N and o s ._
+Kunjani ukutya kwakwa-Simply Asia. ,restaurant_reviews,restaurant_reviews,K un j ani_ uku tya_ kwa kwa- S im p l y _ A si a._
+Abantu baziva njani ngepitsa yakwa- Romans.,restaurant_reviews,restaurant_reviews,A bantu_ b a zi va_ njani_ nge p it s a_ yakwa- _ R om an s ._
+Abantu baziva njani ngeetabile ezifrayiweyo zakwa-Fishaways.,restaurant_reviews,restaurant_reviews,A bantu_ b a zi va_ njani_ nge e t ab ile_ ezi f r ay i w eyo_ za kwa- F ish aw ay s ._
+Kunjani ukutya kwakwa-Steers,restaurant_reviews,restaurant_reviews,K un j ani_ uku tya_ kwa kwa- S t e e r s _
+Ndibonise ezona ndawo zokutyela ezikwizinga eliphezulu eNtabankulu.,restaurant_suggestion,restaurant_suggestion,Ndi bon ise_ ez ona_ n dawo_ z oku ty ela_ ezi kwi zi nga_ eli ph ez ul u_ e N t a ban kul u ._
+Ndibonise ezona ndawo zokutyela ezikwizinga eliphezulu eQonce.,restaurant_suggestion,restaurant_suggestion,Ndi bon ise_ ez ona_ n dawo_ z oku ty ela_ ezi kwi zi nga_ eli ph ez ul u_ e Q on ce ._
+"Xa ndihambele eKapa, ngeziphi indawo zokutyela endingazindwendwela.",restaurant_suggestion,restaurant_suggestion,"X a_ ndi h amb ele_ e K ap a ,_ nge zi phi_ indawo_ z oku ty ela_ endi nga z in d w en d w el a._"
+Ungandicebisa indawo efanelekileyo eBhayi yokufumana ipitsa.,restaurant_suggestion,restaurant_suggestion,Ungandi ce b isa_ indawo_ e f an el ek il eyo_ e B h ay i_ yoku f uman a_ i p it s a._
+Ngeyiphi irestyurenti enerayisi emnandi.,restaurant_suggestion,restaurant_suggestion,N g ey i phi_ ir es ty ur en ti_ en e r ay is i_ em n andi ._
+"Xa ndihambele eBotswana, ngeziphi indawo zokutyela endingazindwendwela.",restaurant_suggestion,restaurant_suggestion,"X a_ ndi h amb ele_ e B ot s w an a ,_ nge zi phi_ indawo_ z oku ty ela_ endi nga z in d w en d w el a._"
+Ungandicebisa indawo efanelekileyo eGugulethu yokufumana ulusu.,restaurant_suggestion,restaurant_suggestion,Ungandi ce b isa_ indawo_ e f an el ek il eyo_ e G u g ul eth u_ yoku f uman a_ ul us u ._
+Ndingasityelaphi isidlo sangokuhlwa ndihamba nabahlobo bam.,restaurant_suggestion,restaurant_suggestion,Ndi nga si ty el a phi_ isi dl o_ sa ngoku hl wa_ ndi h am ba_ n ab a hl o b o_ b am ._
+"Xa ndihambele eLesotho, ngeziphi indawo zokutyela endingazindwendwela.",restaurant_suggestion,restaurant_suggestion,"X a_ ndi h amb ele_ e L es o th o ,_ nge zi phi_ indawo_ z oku ty ela_ endi nga z in d w en d w el a._"
+Ngeyiphi irestyurenti enenyama yenkukhu emnandi.,restaurant_suggestion,restaurant_suggestion,N g ey i phi_ ir es ty ur en ti_ en en yama_ y en ku kh u_ em n andi ._
+"Xa ndihambele eMorocco, ngeziphi indawo zokutyela endingazindwendwela.",restaurant_suggestion,restaurant_suggestion,"X a_ ndi h amb ele_ eM o r o c c o ,_ nge zi phi_ indawo_ z oku ty ela_ endi nga z in d w en d w el a._"
+Ndingasityelaphi isidlo sakusasa ndihamba nomntwana umncinci.,restaurant_suggestion,restaurant_suggestion,Ndi nga si ty el a phi_ isi dl o_ sa ku sa s a_ ndi h am ba_ n om n t w an a_ um n cin c i._
+Ndibonise ezona ndawo zokutyela ezikwizinga eliphezulu eMakhanda.,restaurant_suggestion,restaurant_suggestion,Ndi bon ise_ ez ona_ n dawo_ z oku ty ela_ ezi kwi zi nga_ eli ph ez ul u_ eM akh and a._
+"Xa ndihambele eMali, ngeziphi indawo zokutyela endingazindwendwela.",restaurant_suggestion,restaurant_suggestion,"X a_ ndi h amb ele_ eM al i ,_ nge zi phi_ indawo_ z oku ty ela_ endi nga z in d w en d w el a._"
+Ingaba ePeddie zikhona iindawo ezilungileyo ezithengisa inyama yenkomo emnandi.,restaurant_suggestion,restaurant_suggestion,Ingaba_ e P e d di e_ zi kh ona_ i indawo_ ezi l ung il eyo_ ezi theng isa_ in yama_ y enk om o_ em n andi ._
+Ungandicebisa indawo efanelekileyo eSoweto yokufumana amanqina.,restaurant_suggestion,restaurant_suggestion,Ungandi ce b isa_ indawo_ e f an el ek il eyo_ e S o we t o_ yoku f uman a_ am an qin a._
+Ungakwazi undibonisa indlela esuka kwamakazi eScenery Park iye kwamalume eMdantsane?,share_location,share_location,Ungakwazi_ undi bon isa_ in dl ela_ es uka_ kw ama ka zi_ e S c en e r y _ P ar k _ i ye_ kw am al um e_ eM d an t s an e ?_
+"Xelela uJane indawo endihlala kuyo, usendleleni eza apha eQonce.",share_location,share_location,"X el ela_ u J an e_ indawo_ endi hl ala_ ku y o ,_ us en dl el en i_ ez a_ a ph a_ e Q on ce ._"
+Ndicela usinike indlela yokuya eGoli?,share_location,share_location,Ndicela_ us in ik e_ in dl ela_ yoku ya_ e G ol i?_
+Ungakwazi ukundivezela indlela eya emagqwetheni akwaSakhela?,share_location,share_location,Ungakwazi_ ukundi v ez ela_ in dl ela_ ey a_ em a g q we th en i_ a kwa S akh el a?_
+Uyakwazi ukuxelela abakhenkethi ngendlela eya ePSJ?,share_location,share_location,U ya kwazi_ uku xel ela_ ab akh enk eth i_ ng en dl ela_ ey a_ e P S J ?_
+Ungakwazi ukundinika indawo abakhenkethi abafikele kuyo?,share_location,share_location,Ungakwazi_ ukundi n ik a_ indawo_ ab akh enk eth i_ ab af ik ele_ ku y o?_
+Nceda ubonise uIra indlela eza eFourways endlini yam.,share_location,share_location,Nceda_ ub on ise_ u I r a_ in dl ela_ ez a_ e F o ur w ay s _ en dl ini_ yam ._
+Ungakwazi unika uMike iinkcukacha zendlela eya eMakhanda?,share_location,share_location,Ungakwazi_ un ik a_ u M ik e_ i in k c u ka ch a_ z en dl ela_ ey a_ eM akh and a?_
+Ndicela wazise uSam ukuba ndiphi.,share_location,travel_notification,Ndicela_ wa z ise_ u S am_ ukuba_ ndi ph i._
+Ndicela unike uCarl iinkcukacha zendlela yokuya esikolweni saseZizamele.,share_location,share_location,Ndicela_ un ik e_ u C ar l _ i in k c u ka ch a_ z en dl ela_ yoku ya_ e si k ol w en i_ sa se Z i z am el e._
+Ungakwazi ukundibonisa indlela eya esikolweni saseSelborne ukusuka emapoliseni aseGonubie?,share_location,share_location,Ungakwazi_ ukundi bon isa_ in dl ela_ ey a_ e si k ol w en i_ sa se S el b o r n e_ ukus uka_ em ap ol is en i_ a se G on ub i e ?_
+Ndicela unike uMike iinkcukacha zendlela eya eQonce.,share_location,share_location,Ndicela_ un ik e_ u M ik e_ i in k c u ka ch a_ z en dl ela_ ey a_ e Q on ce ._
+Ndicela iundibonise indlela esuka kwamakazi eScenery Park iya kwamalume eMdantsane.,share_location,share_location,Ndicela_ i undi bon ise_ in dl ela_ es uka_ kw ama ka zi_ e S c en e r y _ P ar k _ i ya_ kw am al um e_ eM d an t s an e._
+Nika uJane iinkcukacha zendawo ezikuyo iinkundla zamatyala.  ,share_location,share_location,N ik a_ u J an e_ i in k c u ka ch a_ z en dawo_ ezi ku y o_ i in ku n dl a_ z ama ty al a._
+Sele umazisile uKamva ngendawo esikuyo ukwenzela ukuba angalahleki. ,share_location,share_location,S ele_ um a z is ile_ u K am va_ ng en dawo_ e si ku y o_ u kw enz ela_ ukuba_ a ng al a hl ek i._
+Nceda uxelele uKate ukuba iphi iO.R Tambo Hall. ,share_location,time,Nceda_ u xel ele_ u K at e_ ukuba_ i phi_ i O . R _ T amb o_ H al l ._
+Zingaphi izinto zokuthambisa nokukhusela ubuso esizibhalileyo kuluhlu.,shopping_list_update,shopping_list_update,Z i nga phi_ i z int o_ z oku th amb isa_ noku kh us ela_ ub us o_ e si zi bh al il eyo_ kul uhl u ._
+Ndicela undibhalele ingxowa yeetapile kuluhlu lwezinto zomgidi.,shopping_list_update,shopping_list_update,Ndicela_ undi bh al ele_ i ng x o wa_ ye e t ap ile_ kul uhl u_ l w ez int o_ z om g i di ._
+Ndicela ubhale iitapile kwangoku koluya luhlu lakwaSpar.,shopping_list_update,shopping_list_update,Ndicela_ u bh al e_ i it ap ile_ kwa ngoku _ k ol u ya_ l uhl u_ la kwa S p ar ._
+Ndicela ufake ijusi kwibhaskiti yam lokuthenga.,shopping_list_update,shopping_list_update,Ndicela_ u fak e_ i j us i_ kwi bh a s k i ti_ yam_ loku the nga ._
+Ndicela undikhumbuze kwityeli elilandelayo ndithenge ioyile.,shopping_list_update,book_flight,Ndicela_ undi kh um b u z e_ kwi ty el i_ el il and el ayo_ ndi theng e_ i o y il e._
+Uyabhalile isepha yokuhlamba umzimba?,shopping_list_update,shopping_list_update,U ya bh al ile_ is e ph a_ yoku hl am ba_ um zi m b a?_
+Ndicela wongeze ubusi kuluhlu lwegrorari.,shopping_list_update,shopping_list_update,Ndicela_ w o nge z e_ ub us i_ kul uhl u_ l we g r o r ar i._
+"Ingaba ndinazo iinkuni zokubasa kuluhlu lwam lwegrosa, ukuba azikho, ndicela uzifake.",shopping_list_update,shopping_list_update,"Ingaba_ ndi n a z o_ i in ku n i_ z oku b a s a_ kul uhl u_ l w am_ l we g r o sa ,_ ukuba_ a zi kh o ,_ ndi cela_ u zi fak e._"
+Nceda uqinisekise ukuba amasi akhona koluya luhle,shopping_list_update,shopping_list_update,Nceda_ u qin is ek ise_ ukuba_ ama s i_ akh ona_ k ol u ya_ l uhl e_
+"Ingaba zikhona iziqhamo kuluhlu lwam lwegrosa, ukuba azikho ndicela uzifake.",shopping_list_update,shopping_list_update,"Ingaba_ zi kh ona_ i zi q h am o_ kul uhl u_ l w am_ l we g r o sa ,_ ukuba_ a zi kh o_ ndi cela_ u zi fak e._"
+Nceda wongeze itswele kuluhlu.,shopping_list_update,shopping_list_update,Nceda_ w o nge z e_ it s w ele_ kul uhl u ._
+"Zikhona iinkuni kuluhlu lwam lwegrosa, ukuba azikho ndicela uzifake.",shopping_list_update,shopping_list_update,"Z i kh ona_ i in ku n i_ kul uhl u_ l w am_ l we g r o sa ,_ ukuba_ a zi kh o_ ndi cela_ u zi fak e._"
+Ingaba kuthengiswa isinto zokwakha kuphela kwaCashbuild?,shopping_list_update,shopping_list_update,Ingaba_ ku theng is wa_ is int o_ z o kwa kh a_ ku ph ela_ kwa C a sh b u il d ?_
+Ndicela uluhlu lwam lokutya luhlale lunazo iitapile.,shopping_list_update,shopping_list_update,Ndicela_ ul uhl u_ l w am_ loku tya_ l uhl al e_ l un a z o_ i it ap il e._
+Akhona amaqanda koluyaa luhlu lwezinto zokutya?,shopping_list_update,shopping_list_update,A kh ona_ ama q an da_ k ol u ya a_ l uhl u_ l w ez int o_ z oku t ya ?_
+Ude wabe uyayifaka inyama kuluhlu lwegrosari.,shopping_list_update,shopping_list_update,U d e_ w ab e_ u ya yi fak a_ in yama_ kul uhl u_ l we g r o sa r i._
+Yimalini endiyichithe kwindawo zentselo kule nyanga,spending_history,spending_history,Y im alini_ endi yi ch ith e_ kw indawo_ z ent s el o_ kul e_ n ya nga_
+Ingaba ndisebenzise malini kulonyaka ndithenga impahla yokunxiba. ,spending_history,spending_history,Ingaba_ ndi se b enz ise_ m alini_ kul on ya k a_ ndi the nga_ im p a hl a_ yoku n x ib a._
+Ndihlawule malini kwiindleko zemoto kutshanje.,spending_history,spending_history,Ndi hl aw ul e_ m alini_ kwi in dl ek o_ z em ot o_ ku tsh an j e._
+Yimalini endiyihlawulele kwityala lemali mboleko yam kuleminyaka mi-5 endlulileyo.,spending_history,spending_history,Y im alini_ endi yi hl aw ul ele_ kwi tyala_ l em ali_ m b ol ek o_ yam_ kul em in ya k a_ m i- 5 _ en dl ul il ey o._
+Ndichithe malini kwigrosari kulenyanga.,spending_history,spending_history,Ndi ch ith e_ m alini_ kwi g r o sa r i_ kul en ya nga ._
+Ndixelele ukuba yimalini endiyichithe ngokutya okukhawulezayo kuleveki.,spending_history,spending_history,Ndi xel ele_ ukuba_ y im alini_ endi yi ch ith e_ ngoku tya_ oku kh aw ul ez ayo_ kul e v ek i._
+Ndinike iinkcukacha zokuba ndichithe malini ndizonwabisa mva nje,spending_history,spending_history,Ndi n ik e_ i in k c u ka ch a_ z oku ba_ ndi ch ith e_ m alini_ ndi z on w ab isa_ m va_ nj e_
+Ingaba bendichitha imali eninzi kwipetroli yemoto.,spending_history,spending_history,Ingaba_ b endi ch ith a_ imali_ en in zi_ kwi p e t r ol i_ y em ot o._
+Ndixelele ukuba yimalini endiyichithe ndikhwela ibhasi kuleveki.,spending_history,spending_history,Ndi xel ele_ ukuba_ y im alini_ endi yi ch ith e_ ndi kh w ela_ i bh a s i_ kul e v ek i._
+Ingaba bendichitha imali eninzi kwimveliso yobuhle.,spending_history,spending_history,Ingaba_ b endi ch ith a_ imali_ en in zi_ kw im v el is o_ y o b uhl e._
+Ndihlawule malini kwiindleko zamanzi kutshanje.,spending_history,spending_history,Ndi hl aw ul e_ m alini_ kwi in dl ek o_ z am an zi_ ku tsh an j e._
+Ingaba bendichitha imali eninzi kwimpahla yendlu.,spending_history,spending_history,Ingaba_ b endi ch ith a_ imali_ en in zi_ kw im p a hl a_ y en dl u ._
+Yimalini endiyichithe kwindawo zokuzilolonga kulo nyaka.,spending_history,spending_history,Y im alini_ endi yi ch ith e_ kw indawo_ z oku zi l ol o nga_ kul o_ n ya ka ._
+Ndihlawule malini kwiindleko zempahla yesinxibo kutshanje.,spending_history,spending_history,Ndi hl aw ul e_ m alini_ kwi in dl ek o_ z em p a hl a_ ye s in x ib o_ ku tsh an j e._
+Ndixelele ukuba yimalini endiyichithe embaneni kuleveki.,spending_history,spending_history,Ndi xel ele_ ukuba_ y im alini_ endi yi ch ith e_ em ban en i_ kul e v ek i._
+Ndinike iinkcukacha zokuba ndichithe malini ndilungisa izinto ezimoshakeleyo endlini mva nje,spending_history,spending_history,Ndi n ik e_ i in k c u ka ch a_ z oku ba_ ndi ch ith e_ m alini_ ndi l ung isa_ i z int o_ ezi m o sh ak el eyo_ en dl ini_ m va_ nj e_
+Nceda ubhalele oogqirha umyalezo wokubaxelele ngezikhalazo zempatho yabo.,text,text,Nceda_ u bh al ele_ o o g q ir h a_ um y al ez o_ w oku b a xel ele_ nge zi kh al a z o_ z em p ath o_ ya b o._
+Khuphani iifowuni zenu nibabhalele lo myalezo.,text,text,K h u ph ani_ ii f ow un i_ z en u_ n ib a bh al ele_ l o_ m y al ez o._
+"Le nto uyithetha kum yibhale phantsi ibe ngumyalezo, uyithumelele umam'akho.",text,text,"L e_ n t o_ u yi the th a_ ku m _ yi bh al e_ ph an t s i_ ib e_ ng um y al ez o ,_ u yi th um el ele_ um am ' akh o._"
+Nceda ubhalele umama umyalezo osuka kum.,text,text,Nceda_ u bh al ele_ um am a_ um y al ez o_ o s uka_ ku m ._
+Ndicela undincedise ndibhalele umfundisi umyalezo.,text,text,Ndicela_ undi n ce di s e_ ndi bh al ele_ um f undi s i_ um y al ez o._
+Ndicela ubhalele uSam umyalezo uthi angayivali igeythi ndingafikanga.,text,text,Ndicela_ u bh al ele_ u S am_ um y al ez o_ uth i_ a nga yi v ali_ i g ey th i_ ndi nga f i ka nga ._
+"Ndibhalele umyalezo, ndakuwuphendula emnxebeni.",text,text,"Ndi bh al ele_ um y al ez o ,_ n d a ku w u ph en d ul a_ em n xe b en i._"
+Ungakwazi ukubhalela abantu umyalezo wokubabulela ngokukuquma?,text,text,Ungakwazi_ uku bh al ela_ a bantu_ um y al ez o_ w oku b ab ul ela_ ngoku ku q um a?_
+Nifundiswe ngubani ukubhala umyalezo efownini?,text,text,N i f undi s w e_ ng u ban i_ uku bh ala_ um y al ez o_ e f ow n in i?_
+Ndingakwazi ukuthumelela umakazi umyalezo wombulelo apha kunomyayi?,text,text,Ndi ngakwazi_ uku th um el ela_ um a ka zi_ um y al ez o_ w om b ul el o_ a ph a_ ku n om ya yi ?_
+Awukagqibi ukubhalela uJoe umyalezo?,text,text,A w u ka g q ib i_ uku bh al ela_ u J o e_ um y al ez o?_
+Ndicela ubhalele abantu abafowunelana nam umyalezo wokubabulela ngokundiquma.,text,text,Ndicela_ u bh al ele_ a bantu_ ab af ow un el an a_ n am_ um y al ez o_ w oku b ab ul ela_ ngoku ndi q um a._
+Ungakwazi ukubhalela oogqirha ubazisa ngezikhalazo zempatho yabo?,text,text,Ungakwazi_ uku bh al ela_ o o g q ir h a_ ub a z isa_ nge zi kh al a z o_ z em p ath o_ ya b o?_
+Bhalela uSheryl umyalezo othi awuzukuwugqiba ngexesha umsebenzi wakho.,text,text,B h al ela_ u S h e r y l _ um y al ez o_ o th i_ aw u z uku w u g q i ba_ nge xesha_ um se b en zi_ w akh o._
+Ndicela ukubhalela umyalezo emalanga,text,text,Ndicela_ uku bh al ela_ um y al ez o_ em al a nga_
+Ungakwazi ukubhalela ugqirha wam umyalezo?,text,text,Ungakwazi_ uku bh al ela_ u g q ir h a_ w am_ um y al ez o?_
+Ngubani ixesha ngoku eCanada?,time,time,N gu ban i_ ixesha_ ngoku _ e C an a d a?_
+Ngoku ngubani ixesha eMali?,time,time,N g oku _ ng u ban i_ ixesha_ eM al i?_
+Ngubani ixesha ngoku eBrazil?,time,time,N gu ban i_ ixesha_ ngoku _ e B r a zi l ?_
+Lithini ixesha ngoku?,time,time,L ith ini_ ixesha_ ngoku ?_
+Ngubani ixehs angoku eMalawi.,time,time,N gu ban i_ i xe h s _ a ngoku _ eM al aw i._
+Ndicela undixelele ukuba ngubani ixesha ngoku eJapan.,time,time,Ndicela_ undi xel ele_ ukuba_ ng u ban i_ ixesha_ ngoku _ e J ap an ._
+"Xa uthelekisa nelam ixesha, inokuba ngubani elaseMelika?",time,time,"X a_ uth el ek isa_ n el am_ i xe sh a ,_ in oku ba_ ng u ban i_ el a se M eli ka ?_"
+Ngubabi ixesha eGhana.,time,time,N g ub ab i_ ixesha_ e G h an a._
+Ngubani ixesha ngoku eNigeria ngawo lo mzuzu?,time,time,N gu ban i_ ixesha_ ngoku _ e N i g e ri a_ nga w o_ l o_ m z u z u ?_
+Ndicela undijongele ixesha.,time,time,Ndicela_ undi j ong ele_ i xe sh a._
+Yeyiphi iyure ngoku eSudan?,time,time,Y ey i phi_ i y ur e_ ngoku _ e S u d an ?_
+Ngubani ixesha eMzantsi Afrika?,time,time,N gu ban i_ ixesha_ eM z an t s i_ A fri ka ?_
+"Ngoku, ngubani ixesha eNigeria?",time,time,"N g oku ,_ ng u ban i_ ixesha_ e N i g e ri a?_"
+EBotswana ngubani ixesha?,time,time,E B ot s w an a_ ng u ban i_ i xe sh a?_
+Ungandixelela ukuba ngubani ixesha eAtlanta?,time,time,Ungandi xel ela_ ukuba_ ng u ban i_ ixesha_ e A t l an t a?_
+NgaseJapa ngubani ixesha ngoku?,time,time,N g a se J ap a_ ng u ban i_ ixesha_ ngoku ?_
+Ingaba uyalazi ixesha lendawo lase Austria.,timezone,timezone,Ingaba_ u y al a zi_ ixesha_ len dawo_ la s e_ A us t ri a._
+Ingaba uyalazi ixesha lendawo lase Belarus.,timezone,timezone,Ingaba_ u y al a zi_ ixesha_ len dawo_ la s e_ B el ar us ._
+Ingaba uyalazi ixesha lendawo lase Dominica.,timezone,timezone,Ingaba_ u y al a zi_ ixesha_ len dawo_ la s e_ D om in i c a._
+Ungandixelela ukuba ukweliphi ixesha lendawo iCameroon.,timezone,timezone,Ungandi xel ela_ ukuba_ u kw eli phi_ ixesha_ len dawo_ i C am e r o on ._
+Lithini ixesha lendawo eSwatini.,timezone,timezone,L ith ini_ ixesha_ len dawo_ e S w at in i._
+Ndeca undixelele ixesha lendawo lase Italy,timezone,timezone,N d ec a_ undi xel ele_ ixesha_ len dawo_ la s e_ I t al y _
+Ungandixelela ukuba ukweliphi ixesha lendawo iQatar.,timezone,timezone,Ungandi xel ela_ ukuba_ u kw eli phi_ ixesha_ len dawo_ i Q at ar ._
+Lithini ixesha lendawo eChina.,timezone,timezone,L ith ini_ ixesha_ len dawo_ e C h in a._
+Ndeca undixelele ixesha lendawo lase Jordan.,timezone,timezone,N d ec a_ undi xel ele_ ixesha_ len dawo_ la s e_ J o r d an ._
+Lithini ixesha lendawo eKigali.,timezone,timezone,L ith ini_ ixesha_ len dawo_ e K i g al i._
+Ingaba uyalazi ixesha lendawo lase Iran.,timezone,timezone,Ingaba_ u y al a zi_ ixesha_ len dawo_ la s e_ I r an ._
+Lithini ixesha lendawo eMalawi.,timezone,timezone,L ith ini_ ixesha_ len dawo_ eM al aw i._
+Ingaba uyalazi ixesha lendawo lase Baden.,timezone,timezone,Ingaba_ u y al a zi_ ixesha_ len dawo_ la s e_ B a d en ._
+Ingaba uyalazi ixesha lendawo lase Iceland.,timezone,timezone,Ingaba_ u y al a zi_ ixesha_ len dawo_ la s e_ I c el and ._
+Ndeca undixelele ixesha lendawo lase Turkey.,timezone,timezone,N d ec a_ undi xel ele_ ixesha_ len dawo_ la s e_ T ur k ey ._
+Ungandixelela ukuba ukweliphi ixesha lendawo iNiger.,timezone,timezone,Ungandi xel ela_ ukuba_ u kw eli phi_ ixesha_ len dawo_ i N i g e r ._
+Yintoni into endiyithenge kakhulu kulenyanga ngekhadi lam lakwa-Tymebank.,transactions,transactions,Y int on i_ int o_ endi yi theng e_ ka kh ul u_ kul en ya nga_ nge kha d i_ lam_ la kwa- T y m e bank._
+Ndibonise iitransekshini ezinentokwenza nohambo bendiluthathile lwaseBhayi.,transactions,transactions,Ndi bon ise_ i it r an s ek sh ini_ ez in ent o kw enza_ n o h amb o_ b endi l uth ath ile_ l wa se B h ay i._
+Ndibonise iitransekshini ezinentokwenza nohambo bendiluthathile lwaseNgqushwa.,transactions,transactions,Ndi bon ise_ i it r an s ek sh ini_ ez in ent o kw enza_ n o h amb o_ b endi l uth ath ile_ l wa se N g q u sh w a._
+Ungandibonisa intengiselwano endiyenze ngoLwesihlanu kwindawo yokutyela yakwa-Rocomamas.,transactions,transactions,Ungandi bon isa_ int e ng is elw an o_ endi y enz e_ ngo L we si hl an u_ kw indawo_ yoku ty ela_ yakwa- R o c om ama s ._
+Ungandibonisa intengiselwano endiyenze kusasa kwindawo yokutyela yakwa-McDonalds.,transactions,transactions,Ungandi bon isa_ int e ng is elw an o_ endi y enz e_ ku sa s a_ kw indawo_ yoku ty ela_ yakwa- M c D on al d s ._
+Vula i-app yebhanki yama yakwa-Absa kwaye ubonise iintengiselwano zam zamva nje.,transactions,transactions,V ul a_ i- ap p _ ye bhanki_ yama_ yakwa- A b s a_ kwa ye_ ub on ise_ i int e ng is elw an o_ z am_ z am va_ nj e._
+Nceda undibonise zonke izinto endizithengileyo kweziveki zimbini zidlulileyo indlulileyo kwikadi lam lekhredithi.,transactions,transactions,Nceda_ undi bon ise_ z on k e_ i z int o_ endi zi theng il eyo_ kw ezi v ek i_ zi m b ini_ zi dl ul il eyo_ in dl ul il eyo_ kwi ka d i_ lam_ l e kh r e di th i._
+Ungandazisa ngentengiselwano zam zakutsha nje kwiakhawnti yam yakwa-Standardbank.,transactions,transactions,Ung and a z isa_ ng ent e ng is elw an o_ z am_ za ku t sha_ nj e_ kwi akhaw n ti_ yam_ yakwa- S t and ar d bank._
+Vula i-app yebhanki yama yakwa-Standardbank kwaye ubonise iintengiselwano zam zamva nje.,transactions,transactions,V ul a_ i- ap p _ ye bhanki_ yama_ yakwa- S t and ar d bank _ kwa ye_ ub on ise_ i int e ng is elw an o_ z am_ z am va_ nj e._
+Ungandazisa ngentengiselwano zam zakutsha nje kwiakhawnti yam yakwa-Tymebank.,transactions,transactions,Ung and a z isa_ ng ent e ng is elw an o_ z am_ za ku t sha_ nj e_ kwi akhaw n ti_ yam_ yakwa- T y m e bank._
+Dwelisa zonke izinto endizithengileyo kulenyanga ezinento yokwenza neevenkile zokutya.,transactions,transactions,D w el isa_ z on k e_ i z int o_ endi zi theng il eyo_ kul en ya nga_ ez in ent o_ y o kw enza_ n e e v enk ile_ z oku t ya ._
+Ungandazisa ngentengiselwano zam zakutsha nje kwiakhawnti yam yakwa-Discovery bank.,transactions,transactions,Ung and a z isa_ ng ent e ng is elw an o_ z am_ za ku t sha_ nj e_ kwi akhaw n ti_ yam_ yakwa- D is c o v e r y _ bank._
+Yintoni into endiyithenge kakhulu kulenyanga ngekhadi lam lakwa-Africanbank.,transactions,transactions,Y int on i_ int o_ endi yi theng e_ ka kh ul u_ kul en ya nga_ nge kha d i_ lam_ la kwa- A fri c an bank._
+Ndibonise iitransekshini ezinentokwenza nohambo bendiluthathile lwaseTinarha.,transactions,transactions,Ndi bon ise_ i it r an s ek sh ini_ ez in ent o kw enza_ n o h amb o_ b endi l uth ath ile_ l wa se T in ar h a._
+Ndibonise zonke itransekhsini zam zakwa-Absa.,transactions,transactions,Ndi bon ise_ z on k e_ it r an se kh s ini_ z am_ za kwa- A b s a._
+Nceda undibonise zonke izinto endizithengileyo kulenyanga indlulileyo kwikadi lam lakwa-Nedbank.,transactions,transactions,Nceda_ undi bon ise_ z on k e_ i z int o_ endi zi theng il eyo_ kul en ya nga_ in dl ul il eyo_ kwi ka d i_ lam_ la kwa- N e d bank._
+Ndicela uthumele yonke imali yam uyifake kwi-akhawnti enye yakwa Standardbank.,transfer,transfer,Ndicela_ uth um ele_ y on k e_ imali_ yam_ u yi fak e_ kwi- akhaw n ti_ en ye_ ya kwa_ S t and ar d bank._
+Nceda uthumele iR430 esuka kwi akhawnti yam yakwa Capitec uyifake kwi akhawnti yam yakwa Nedbank.,transfer,transfer,Nceda_ uth um ele_ i R 4 3 0_ es uka_ kw i_ akhaw n ti_ yam_ ya kwa_ C ap it ec _ u yi fak e_ kw i_ akhaw n ti_ yam_ ya kwa_ N e d bank._
+Nceda uthumele iR7500 esuka kwi akhawnti yam yakwa Africanbank uyifake kwi akhawnti yam yakwa Capitec.,transfer,transfer,Nceda_ uth um ele_ i R 7 5 0 0_ es uka_ kw i_ akhaw n ti_ yam_ ya kwa_ A fri c an bank _ u yi fak e_ kw i_ akhaw n ti_ yam_ ya kwa_ C ap it ec ._
+Yenza utshintshiselwano lwe-R2000 ukusuka kwi-akhawunti yam yokonga ukuya kwenye i-akhawnti yam yokonga yakwa Capitec.,transfer,transfer,Y enza_ u tsh int sh is elw an o_ l we - R 2 0 0 0_ ukus uka_ kwi- akhawunti_ yam_ y ok o nga_ uku ya_ kw en ye_ i- akhaw n ti_ yam_ y ok o nga_ ya kwa_ C ap it ec ._
+Thumela iR9500 kwi akhawunti kaXolisa yakwa FNB.,transfer,transfer,T h um ela_ i R 9 5 0 0_ kw i_ akhawunti_ ka X ol isa_ ya kwa_ F N B ._
+Thabatha iR150 kwi akhawnti yam yakwa Tymebank uyithumelele kwi-akhawnti ebhalwe mama. ,transfer,transfer,T h ab atha_ i R 1 5 0_ kw i_ akhaw n ti_ yam_ ya kwa_ T y m e bank _ u yi th um el ele_ kwi- akhaw n ti_ e bh al w e_ m am a._
+Ndicela uthumele imali  engange-R700 kwi-akhawnti yam yakwa-DStv kwimali ekwi-akhawnti yam yakwa-Absa.,transfer,transfer,Ndicela_ uth um ele_ imali_ e nga nge - R 7 0 0_ kwi- akhaw n ti_ yam_ yakwa- D S t v _ kw imali_ e kwi- akhaw n ti_ yam_ yakwa- A b s a._
+Thatha iR1000 kuCapitec uyithumele kuAfricanbank wam.,transfer,transfer,T h atha_ i R 1 0 0 0_ ku C ap it ec _ u yi th um ele_ ku A fri c an bank _ w am ._
+Thabatha iR1300 kwi akhawnti yam yakwa Standardbak uyithumelele kwi-akhanti ka-Nobuhle.,transfer,transfer,T h ab atha_ i R 1 3 0 0_ kw i_ akhaw n ti_ yam_ ya kwa_ S t and ar d b ak _ u yi th um el ele_ kwi- akh an ti_ ka - N o b uhl e._
+Thatha iR200 kwi-akhawunti  yam yakwa-Nedbank uyithumele kwi-akhawunti yam yakwa-FNB. ,transfer,transfer,T h atha_ i R 2 0 0_ kwi- akhawunti_ yam_ yakwa- N e d bank _ u yi th um ele_ kwi- akhawunti_ yam_ yakwa- F N B ._
+Nceda uthumele iR700 esuka kwi akhawnti yam yakwa Tymebak uyifake kwi akhawnti yam yakwa Standardbank.,transfer,transfer,Nceda_ uth um ele_ i R 7 0 0_ es uka_ kw i_ akhaw n ti_ yam_ ya kwa_ T y m eb ak _ u yi fak e_ kw i_ akhaw n ti_ yam_ ya kwa_ S t and ar d bank._
+Thatha iR95 kuCapitec uyithumele kuAbsa wam.,transfer,transfer,T h atha_ i R 9 5 _ ku C ap it ec _ u yi th um ele_ ku A b s a_ w am ._
+Ndicela uthumele yonke imali yam uyifake kwi-akhawnti enye yakwa Tymebank.,transfer,transfer,Ndicela_ uth um ele_ y on k e_ imali_ yam_ u yi fak e_ kwi- akhaw n ti_ en ye_ ya kwa_ T y m e bank._
+Nceda uthumele iR330 esuka kwi akhawnti yam yakwa Absa uyifake kwi akhawnti yam yakwa FNB.,transfer,transfer,Nceda_ uth um ele_ i R 3 3 0_ es uka_ kw i_ akhaw n ti_ yam_ ya kwa_ A b s a_ u yi fak e_ kw i_ akhaw n ti_ yam_ ya kwa_ F N B ._
+Ndinako ukuthumela imali kumntu osebenzisa ibhanki yakwa-Absa mna ndisebenzisa uNedbank.,transfer,transfer,Ndi n ako_ uku th um ela_ imali_ ku m n tu_ o se b enz isa_ i bhanki_ yakwa- A b s a_ m n a_ ndi se b enz isa_ u N e d bank._
+Ndicela uthumele imali  engange-R550 kwi-akhawnti yam yakwa-DStv kwimali ekwi-akhawnti yam yakwa-FNB.,transfer,transfer,Ndicela_ uth um ele_ imali_ e nga nge - R 5 5 0_ kwi- akhaw n ti_ yam_ yakwa- D S t v _ kw imali_ e kwi- akhaw n ti_ yam_ yakwa- F N B ._
+Bavalelisa njani xa uhambele eMorocco.,translate,translate,B a v al el isa_ njani_ xa_ u h amb ele_ eM o r o c c o._
+Bavalelisa njani xa uhambele eChina.,translate,translate,B a v al el isa_ njani_ xa_ u h amb ele_ e C h in a._
+Bavalelisa njani xa uhambele eLesotho.,translate,translate,B a v al el isa_ njani_ xa_ u h amb ele_ e L es o th o._
+Kubuliswa njani kwaZulu.,translate,translate,K ub ul is wa_ njani_ kwa Z ul u ._
+Xa ndihambele eSenegal ndikuncoma njani ukutya ndithi kumnandi. ,translate,translate,X a_ ndi h amb ele_ e S en e g al _ ndi ku n c om a_ njani_ uku tya_ ndi th i_ ku m n andi ._
+"""Utsho njani """"ewe"""" ngesiVenda.""",translate,translate,""" U tsh o_ njani_ "" "" e we "" "" _ nge si V en d a . "" _"
+"""uthi """"mholo"""" njani xa uhambele emaSwatini.""",translate,translate,""" uth i_ "" "" m h ol o "" "" _ njani_ xa_ u h amb ele_ em a S w at in i . "" _"
+"""Xa ndihambele eNigeria ndithi """"ewe"""" njani. """,translate,translate,""" X a_ ndi h amb ele_ e N i g e ri a_ ndi th i_ "" "" e we "" "" _ nj an i._ "" _"
+"""Utsho njani """"hayi"""" ngesiVenda.""",translate,translate,""" U tsh o_ njani_ "" "" h ay i "" "" _ nge si V en d a . "" _"
+"""Xa ndihambele eBotswana ndithi """"kumnandi"""" njani. """,translate,translate,""" X a_ ndi h amb ele_ e B ot s w an a_ ndi th i_ "" "" ku m n andi "" "" _ nj an i._ "" _"
+"""Utsho njani """"hayi"""" ngesiNgesi.""",translate,translate,""" U tsh o_ njani_ "" "" h ay i "" "" _ nge si N g e si . "" _"
+"""Xa ndihambele eMalawi ndithi """"hay""""i njani. """,translate,translate,""" X a_ ndi h amb ele_ eM al aw i_ ndi th i_ "" "" h ay "" "" i_ nj an i._ "" _"
+Bavalelisa njani xa uhambele eMali.,translate,translate,B a v al el isa_ njani_ xa_ u h amb ele_ eM al i._
+"""Utsho njani """"nceda"""" ngesiNgesi.""",translate,translate,""" U tsh o_ njani_ "" "" n ce d a "" "" _ nge si N g e si . "" _"
+"""Utsho njani """"hayi"""" ngesiNdebele.""",translate,translate,""" U tsh o_ njani_ "" "" h ay i "" "" _ nge si N d eb el e . "" _"
+"""uthi """"mholo"""" njani xa uhambele kwaNdebele.""",translate,translate,""" uth i_ "" "" m h ol o "" "" _ njani_ xa_ u h amb ele_ kwa N d eb el e . "" _"
+Nceda uxelele ibhanki yam ukuba ndizakube ndise-Botwana ukusuka nge-1 kaJanuwari ukuya kwi-10 kaJanuwari,travel_notification,travel_notification,Nceda_ u xel ele_ i bhanki_ yam_ ukuba_ ndi za ku b e_ ndi se - B ot w an a_ ukus uka_ nge - 1 _ ka J an u wa r i_ uku ya_ kwi- 1 0_ ka J an u wa r i_
+"Ndiya eCameroon kungekudala kwaye ndifuna ukwazisa ibhanki yam, ndenze njani.",travel_notification,travel_notification,"Ndi ya_ e C am e r o on _ ku nge ku d ala_ kwa ye_ ndi fun a_ u kwa z isa_ i bhanki_ yam ,_ n d enz e_ nj an i._"
+"Ndiya eChina kungekudala kwaye ndifuna ukwazisa ibhanki yam, ndenze njani.",travel_notification,travel_notification,"Ndi ya_ e C h in a_ ku nge ku d ala_ kwa ye_ ndi fun a_ u kwa z isa_ i bhanki_ yam ,_ n d enz e_ nj an i._"
+Ndicela wazise uAfrican bank ukuba ndiya e-Cameroon.,travel_notification,travel_notification,Ndicela_ wa z ise_ u A fri c an _ bank _ ukuba_ ndi ya_ e - C am e r o on ._
+Ndicela wazise uTymebank ukuba ndiya e-Mali.,travel_notification,travel_notification,Ndicela_ wa z ise_ u T y m e bank _ ukuba_ ndi ya_ e - M al i._
+"Ndiya eIndia kungekudala kwaye ndifuna ukwazisa ibhanki yam, ndenze njani.",travel_notification,travel_notification,"Ndi ya_ e I ndi a_ ku nge ku d ala_ kwa ye_ ndi fun a_ u kwa z isa_ i bhanki_ yam ,_ n d enz e_ nj an i._"
+Nceda uxelele ibhanki yam ukuba ndizakube ndise-Kenya ukusuka nge-17 kaJanuwari ukuya kwi-25 kaJanuwari.,travel_notification,travel_notification,Nceda_ u xel ele_ i bhanki_ yam_ ukuba_ ndi za ku b e_ ndi se - K en ya_ ukus uka_ nge - 1 7 _ ka J an u wa r i_ uku ya_ kwi- 2 5 _ ka J an u wa r i._
+Ndicela wazise uStandardbank ukuba ndiya e-Kenya.,travel_notification,travel_notification,Ndicela_ wa z ise_ u S t and ar d bank _ ukuba_ ndi ya_ e - K en ya ._
+"Ndiya eZambia kungekudala kwaye ndifuna ukwazisa ibhanki yam, ndenze njani.",travel_notification,travel_notification,"Ndi ya_ e Z amb i a_ ku nge ku d ala_ kwa ye_ ndi fun a_ u kwa z isa_ i bhanki_ yam ,_ n d enz e_ nj an i._"
+Ndicela wazise uAfrican bank ukuba ndiya e-Botswana.,travel_notification,travel_notification,Ndicela_ wa z ise_ u A fri c an _ bank _ ukuba_ ndi ya_ e - B ot s w an a._
+"Ndiya eNamibia kungekudala kwaye ndifuna ukwazisa ibhanki yam, ndenze njani.",travel_notification,travel_notification,"Ndi ya_ e N am ib i a_ ku nge ku d ala_ kwa ye_ ndi fun a_ u kwa z isa_ i bhanki_ yam ,_ n d enz e_ nj an i._"
+Ndicela wazise uFNB ukuba ndiya e-Lesotho.,travel_notification,travel_notification,Ndicela_ wa z ise_ u F N B _ ukuba_ ndi ya_ e - L es o th o._
+Nceda uxelele ibhanki yam ukuba ndizakube ndise-Ethiopia ukusuka nge- k7a-Agasti ukuya kwi-12 ka-Agasti.,travel_notification,travel_notification,Nceda_ u xel ele_ i bhanki_ yam_ ukuba_ ndi za ku b e_ ndi se - E th i o p i a_ ukus uka_ nge - _ k 7 a - A g a s ti_ uku ya_ kwi- 1 2 _ ka - A g a s t i._
+"Ndiya eCongo kungekudala kwaye ndifuna ukwazisa ibhanki yam, ndenze njani.",travel_notification,travel_notification,"Ndi ya_ e C ong o_ ku nge ku d ala_ kwa ye_ ndi fun a_ u kwa z isa_ i bhanki_ yam ,_ n d enz e_ nj an i._"
+"Ndiya eEritria kungekudala kwaye ndifuna ukwazisa ibhanki yam, ndenze njani.",travel_notification,travel_notification,"Ndi ya_ e E r it ri a_ ku nge ku d ala_ kwa ye_ ndi fun a_ u kwa z isa_ i bhanki_ yam ,_ n d enz e_ nj an i._"
+Nceda uxelele ibhanki yam ukuba ndizakube ndise-Sudan ukusuka nge-1 ka-Agasti ukuya kwi-5 ka-Agasti.,travel_notification,travel_notification,Nceda_ u xel ele_ i bhanki_ yam_ ukuba_ ndi za ku b e_ ndi se - S u d an _ ukus uka_ nge - 1 _ ka - A g a s ti_ uku ya_ kwi- 5 _ ka - A g a s t i._
+Zintoni ezikhoyo ezinika umdla ezingenziwa ngabatyeleli eBizana?,travel_suggestion,travel_suggestion,Z int on i_ ezi kh o y o_ ez in ik a_ um dl a_ ezi ng en zi wa_ nga b a ty el el i_ e B i z an a?_
+Ngeziphi iibhasi ezinamaxabiso afikelelekayo xa usuka ePitoli usiya eMpumalanga?,travel_suggestion,travel_suggestion,N g ezi phi_ ii bh a s i_ ez in ama x ab is o_ af ik el el ek ayo_ xa_ us uka_ e P it ol i_ u si ya_ eM p um al a nga ?_
+Ungayaphi xa ufuna indawoyokuqubha eGoli nangona ulwandle lungekho?,travel_suggestion,travel_suggestion,U nga ya phi_ xa_ u fun a_ in daw o yoku q u bh a_ e G ol i_ n a ng ona_ ul w an dl e_ l u nge kh o?_
+Zeziphi ezinye zezinto ezinomtsalane umntu anozenza eNgqushwa.,travel_suggestion,travel_suggestion,Z ezi phi_ ez in ye_ z ez int o_ ez in om t s al an e_ um n tu_ an o z enza_ e N g q u sh w a._
+Yintoni eyonwabisayo endinokuyenza eUganda.,travel_suggestion,travel_suggestion,Y int on i_ ey on w ab is ayo_ endi noku y enza_ e U g and a._
+Ungandinceda ndikhethe izinto ezimnandi endinokuzenza eMonti ngexesha lohambo lwam.,travel_suggestion,travel_suggestion,Ungandi n ceda_ ndi kh eth e_ i z int o_ ezi m n and i_ endi noku z enza_ eM on ti_ nge xesha_ l o h amb o_ l w am ._
+Ingaba zikhona iindlela zemoto ezithutha abakhenkethi ukuya kwincopho yeNtaba yeTafile?,travel_suggestion,travel_suggestion,Ingaba_ zi kh ona_ i in dl ela_ z em ot o_ ezi th uth a_ ab akh enk eth i_ uku ya_ kw in c o ph o_ ye N t a ba_ ye T af il e ?_
+Yintoni eyonwabisayo endinokuyenza eNigeria.,travel_suggestion,travel_suggestion,Y int on i_ ey on w ab is ayo_ endi noku y enza_ e N i g e ri a._
+"Ndincede ndicwangcise indlela yam yokuhamba yohambo lwam oluya eTinarha, ndifuna ukubona iindawo ezininzi.",travel_suggestion,share_location,"Ndi n ce d e_ ndi c wa ng c ise_ in dl ela_ yam_ yoku h am ba_ y o h amb o_ l w am_ ol u ya_ e T in ar h a ,_ ndi fun a_ uku bon a_ i indawo_ ez in in zi ._"
+Yintoni eyonwabisayo endinokuyenza eEgypt.,travel_suggestion,travel_suggestion,Y int on i_ ey on w ab is ayo_ endi noku y enza_ e E g y p t ._
+Zeziphi izilwanyana ezikhoyo eKruger National Park?,travel_suggestion,travel_suggestion,Z ezi phi_ i zi l w an y an a_ ezi kh o y o_ e K r u g e r _ N at i on al _ P ar k ?_
+Yintoni eyonwabisayo endinokuyenza eZimbabwe.,travel_suggestion,travel_suggestion,Y int on i_ ey on w ab is ayo_ endi noku y enza_ e Z im b ab we ._
+Zeziphi ihotele okwaziyo kuzo ukuziphekela nezikufutshane nolwandle eKapa?,travel_suggestion,travel_suggestion,Z ezi phi_ i h ot ele_ o kwa zi y o_ ku z o_ uku zi ph ek ela_ n ezi ku f u tsh an e_ n ol w an dl e_ e K ap a?_
+Yimalini itaxi eya eMonti xa usuka ePitori?,travel_suggestion,travel_suggestion,Y im alini_ it a x i_ ey a_ eM on ti_ xa_ us uka_ e P it o ri ?_
+Zeziphi ezinye izinto ezinomtsalane zalapha ePretoria.,travel_suggestion,travel_suggestion,Z ezi phi_ ez in ye_ i z int o_ ez in om t s al an e_ z al a ph a_ e P r e t o ri a._
+Ndicela undijongele izinto endinokuzenza eGqeberha.,travel_suggestion,travel_suggestion,Ndicela_ undi j ong ele_ i z int o_ endi noku z enza_ e G q eb e r h a._
+Ndicela undifakele leRNB kumculo endiwumamela xa ndizilolonga.,update_playlist,update_playlist,Ndicela_ undi fak ele_ l e R N B _ ku m c ulo_ endi w um am ela_ xa_ ndi zi l ol o nga ._
+Ungakwazi ukundifakela iRNB kumculo endiwumamela xa ndizilolonga?,update_playlist,update_playlist,Ungakwazi_ ukundi fak ela_ i R N B _ ku m c ulo_ endi w um am ela_ xa_ ndi zi l ol o nga ?_
+Ndicela undithengele iingoma zikaAmi Faku kuApple music wefowuni yam.,update_playlist,update_playlist,Ndicela_ undi theng ele_ ii ngoma_ zi ka A m i_ F a ku _ ku A p p l e_ m u si c _ we f ow un i_ yam ._
+Ndicela sifake umbhaqanga kumculo wam.,update_playlist,update_playlist,Ndicela_ si fak e_ um bh a q a nga_ ku m c ulo_ w am ._
+"Nceda undifundise, ndidinga ukongeza ingoma ethi something inside so strong kuluhlu lweengoma endizithandayo.",update_playlist,update_playlist,"Nceda_ undi f undi se ,_ ndi dinga_ uk o nge z a_ i ngoma_ eth i_ s om eth i ng _ in si d e_ s o_ s t r ong _ kul uhl u_ l we e ngoma_ endi zi th and ay o._"
+Ndicela undithengele iingoma zekwaito ezintsha kuSpotify.,update_playlist,update_playlist,Ndicela_ undi theng ele_ ii ngoma_ z e kwa it o_ ez int sha_ ku S p ot i f y ._
+Ungakwazi ukundifakela umculo weafro soul kumculo wam?,update_playlist,update_playlist,Ungakwazi_ ukundi fak ela_ um c ulo_ we af r o_ s o ul _ ku m c ulo_ w am ?_
+Nceda nifake ingoma ethi hlala nami kaSbuNoah kwezi ngoma uzakuzidlala ngomso.,update_playlist,update_playlist,Nceda_ n i fak e_ i ngoma_ eth i_ hl ala_ n am i_ ka S b u N o a h _ kw e zi_ ngoma_ u za ku zi dl ala_ ngom s o._
+Ungakwazi ukundithengela iingoma zekwaito ezintsha kuSpotify?,update_playlist,update_playlist,Ungakwazi_ ukundi theng ela_ ii ngoma_ z e kwa it o_ ez int sha_ ku S p ot i f y ?_
+Ndicela wongeze iingoma zikaEnimen kwezi uzidlalayo.,update_playlist,update_playlist,Ndicela_ w o nge z e_ ii ngoma_ zi ka E n im en _ kw e zi_ u zi dl al ay o._
+Nceda undifakele ingoma kaNomfundo Xaluva ethi oxam.,update_playlist,update_playlist,Nceda_ undi fak ele_ i ngoma_ ka N om fun d o_ X al u va_ eth i_ o x am ._
+Niyakwazi ukongeza ingoma kaMandisi Dyantyis ethi molo sisi kwezi ngoma niza kuzidlala?,update_playlist,update_playlist,N i ya kwazi_ uk o nge z a_ i ngoma_ ka M andi s i_ D y an ty is _ eth i_ m ol o_ s is i_ kw e zi_ ngoma_ n i z a_ ku zi dl al a?_
+Ndicela undifakele le ngoma kaRihanna kwiingoma endizimamela xa ndisiya emsebenzini.,update_playlist,update_playlist,Ndicela_ undi fak ele_ l e_ ngoma_ ka R i h an n a_ kwi i ngoma_ endi zi m am ela_ xa_ ndi si ya_ em se b enz in i._
+Nceda undifakele iingoma zikaNomfundo Xaluva kuluhlu lweengoma zam.,update_playlist,update_playlist,Nceda_ undi fak ele_ ii ngoma_ zi ka N om fun d o_ X al u va_ kul uhl u_ l we e ngoma_ z am ._
+Nceda undifakele iingoma zeafro pop kule fowuni yam intsha.,update_playlist,update_playlist,Nceda_ undi fak ele_ ii ngoma_ z e af r o_ p o p _ kul e_ f ow un i_ yam_ int sh a._
+Ndicela undongezele umculo weafro soul kumculo wam.,update_playlist,update_playlist,Ndicela_ un d o nge z ele_ um c ulo_ we af r o_ s o ul _ ku m c ulo_ w am ._
+Ithini imo yezulu ngoMvulo.,weather,weather,I th ini_ im o_ y ez ul u_ ngo M v ul o._
+IBhayi inemo yezulu enjani.,weather,weather,I B h ay i_ in em o_ y ez ul u_ en j an i._
+Ungandixelela ntoni malunga nesimo sezulu saseTinarha.,weather,weather,Ungandi xel ela_ n t on i_ m al u nga_ n es im o_ se z ul u_ sa se T in ar h a._
+Injani imozulu eWelkom.,weather,weather,I njani_ im o z ul u_ e W el k om ._
+Injani imozulu eNgqushwa.,weather,weather,I njani_ im o z ul u_ e N g q u sh w a._
+Ndibonise ukuba injani imozulu eBhayi.,weather,weather,Ndi bon ise_ ukuba_ in j ani_ im o z ul u_ e B h ay i._
+Athini amaqondo obushushu ePolokwane.,weather,weather,A th ini_ ama q on d o_ o b u sh u sh u_ e P ol o kw an e._
+Injani imozulu ePretoria.,weather,weather,I njani_ im o z ul u_ e P r e t o ri a._
+Ndibonise ukuba injani imozulu eKapa.,weather,weather,Ndi bon ise_ ukuba_ in j ani_ im o z ul u_ e K ap a._
+Injani imozulu ePolokwane.,weather,weather,I njani_ im o z ul u_ e P ol o kw an e._
+Ungandixelela ntoni malunga nesimo sezulu saseTshwane.,weather,weather,Ungandi xel ela_ n t on i_ m al u nga_ n es im o_ se z ul u_ sa se T sh w an e._
+Injani imozulu eMthatha.,weather,weather,I njani_ im o z ul u_ eM th ath a._
+Ithini imo yezulu ngoLwesine.,weather,weather,I th ini_ im o_ y ez ul u_ ngo L we s in e._
+Ungandixelela ntoni malunga nesimo sezulu saseMakhanda.,weather,weather,Ungandi xel ela_ n t on i_ m al u nga_ n es im o_ se z ul u_ sa se M akh and a._
+Ingaba imo yezulu ijongeka njani kwindawo yakuGatyana.,weather,weather,Ingaba_ im o_ y ez ul u_ i j ong eka_ njani_ kw indawo_ ya ku G a ty an a._
+Athini amaqondo obushushu eDurban.,weather,weather,A th ini_ ama q on d o_ o b u sh u sh u_ e D ur ban ._

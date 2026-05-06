@@ -1,0 +1,321 @@
+text,true,pred,tokens
+Ganama mana barumsaa waanin deemuuf na dammaksi saatii 12:00 dammaksituu kootiiin,alarm,alarm,Ganama mana barumsaa waanin deemuuf na dammaksi saatii 12:00 dammaksituu kootiiin
+Dammaksituun koo boru saatii 12tti irratti akka iyyuuf naaf guuti,alarm,alarm,Dammaksituun koo boru saatii 12tti irratti akka iyyuuf naaf guuti
+Maaloo saatii 8tti guyyaa keessaa na yaadachiisi,alarm,alarm,Maaloo saatii 8tti guyyaa keessaa na yaadachiisi
+Adaraa dammaksituu boru saatii 6tti guutuun walgayii koo na yaadachiisi,alarm,alarm,Adaraa dammaksituu boru saatii 6tti guutuun walgayii koo na yaadachiisi
+Ganama ciree maatii koo waliin akkan nyaadhuuf saatii 3tti hirriba irraa na dammaksi,alarm,alarm,Ganama ciree maatii koo waliin akkan nyaadhuuf saatii 3tti hirriba irraa na dammaksi
+Galgala kana walgayii karaa online waanin qabuuf na yaadachiisi,alarm,alarm,Galgala kana walgayii karaa online waanin qabuuf na yaadachiisi
+Akkan hin jeeqamneef dammaksituu koof faarfannaa addisuu filadhu,alarm,alarm,Akkan hin jeeqamneef dammaksituu koof faarfannaa addisuu filadhu
+Har'a waaree booda naannoo 9tti na yaadachiisi walgayii akkan seenuuf,alarm,alarm,Har'a waaree booda naannoo 9tti na yaadachiisi walgayii akkan seenuuf
+Maaloo haftee herrega baankii Awaash koo naf ilaali,balance,balance,Maaloo haftee herrega baankii Awaash koo naf ilaali
+Herrega qusannoo koo iirraa mallaqni meeqa akka jiru beeku nan danda'aa,balance,balance,Herrega qusannoo koo iirraa mallaqni meeqa akka jiru beeku nan danda'aa
+Maallaqa ani herrega baankii Sinqee koo irraa qabu boorsa bittuf gahadha naf ilaaluu dandeessa,balance,balance,Maallaqa ani herrega baankii Sinqee koo irraa qabu boorsa bittuf gahadha naf ilaaluu dandeessa
+Herrega kuufamaa koo keessaa  jirun mana akka kireeffadhuuf na gargarii,balance,balance,Herrega kuufamaa koo keessaa jirun mana akka kireeffadhuuf na gargarii
+Kitaaba haara kana bitachuuf maallaqni herrega baankii Oromiyaa irraa ni gaha ta'aa,balance,balance,Kitaaba haara kana bitachuuf maallaqni herrega baankii Oromiyaa irraa ni gaha ta'aa
+Herrega baankii koo irraatti maallaqni meeqa akka hafee akkan beekuf na gargarii,balance,balance,Herrega baankii koo irraatti maallaqni meeqa akka hafee akkan beekuf na gargarii
+Maaloo haftee maaster kaardii liqii Awaash baankii koo irraa naaf ilaaluu dandeessa,balance,balance,Maaloo haftee maaster kaardii liqii Awaash baankii koo irraa naaf ilaaluu dandeessa
+"Herrega baankii Gadaa koo keessatti maallaqa hangamtu argamaa, akkan beekuuf na gargari",balance,balance,"Herrega baankii Gadaa koo keessatti maallaqa hangamtu argamaa, akkan beekuuf na gargari"
+Tajaajila moobaayil baankiif hammamtu narraa cita laata baatitti,bill_balance,bill_balance,Tajaajila moobaayil baankiif hammamtu narraa cita laata baatitti
+Tajaajila interneetaa safaariikoomiif baatiitti meeqan kanfaluu qaba,bill_balance,bill_balance,Tajaajila interneetaa safaariikoomiif baatiitti meeqan kanfaluu qaba
+Yeroo darbe hangam akkan kanfale na yaadachiisimee,bill_balance,bill_balance,Yeroo darbe hangam akkan kanfale na yaadachiisimee
+Walumaagalatti baatii shanan darbaniif humna ibsaaf meeqan baase,bill_balance,bill_balance,Walumaagalatti baatii shanan darbaniif humna ibsaaf meeqan baase
+Kuufama sagelee safaariikoom ji'a darbee meeqaanin bite turee,bill_balance,bill_balance,Kuufama sagelee safaariikoom ji'a darbee meeqaanin bite turee
+Baatii kana yoon raawwachuu dhiise baatii dhufutti meeqan kanfala ibsaafi,bill_balance,bill_balance,Baatii kana yoon raawwachuu dhiise baatii dhufutti meeqan kanfala ibsaafi
+Tajaajila humna ibsaaf meeqatu narratti hafee laata,bill_balance,bill_balance,Tajaajila humna ibsaaf meeqatu narratti hafee laata
+Kanfaltii mana kiraa kan ji'a darbeef amma walirratti meeqa,bill_balance,bill_balance,Kanfaltii mana kiraa kan ji'a darbeef amma walirratti meeqa
+Gaafa Amajjii 22tti Dambi doolloo irraa boorana kana galu Qr.3343 qoofaan naaf barbaadi,book_flight,book_flight,Gaafa Amajjii 22tti Dambi doolloo irraa boorana kana galu Qr.3343 qoofaan naaf barbaadi
+balallii garlamee Itoopiyaa irraa gara dubaayi gaafa sadaasa 2 ka'ee sadaasa 10 galu barbaadi,book_flight,book_flight,balallii garlamee Itoopiyaa irraa gara dubaayi gaafa sadaasa 2 ka'ee sadaasa 10 galu barbaadi
+Karaa somaalii laandiin gara Yemen kan imalu xiyyaara itoopiyaa torbee kanaaf naaf qabi,book_flight,book_flight,Karaa somaalii laandiin gara Yemen kan imalu xiyyaara itoopiyaa torbee kanaaf naaf qabi
+Gaafa Mudde 5 fi Amajjii 6tti tikkeeta dhaqaa galaa Dirree dawaa gara Jimmaa argachuu nan danda'aa,book_flight,book_flight,Gaafa Mudde 5 fi Amajjii 6tti tikkeeta dhaqaa galaa Dirree dawaa gara Jimmaa argachuu nan danda'aa
+Balallii gaafa mudde 5 finfinnee irraa imaluun gaafa amajjii 5 kan deebi'u naaf gaafadhu,book_flight,book_flight,Balallii gaafa mudde 5 finfinnee irraa imaluun gaafa amajjii 5 kan deebi'u naaf gaafadhu
+Gaafa Wiiixata dhufutti Qr.4000 fi isaa gaditti xiyyaara gara Finfinneeti imalu naaf qabi,book_flight,book_flight,Gaafa Wiiixata dhufutti Qr.4000 fi isaa gaditti xiyyaara gara Finfinneeti imalu naaf qabi
+balalliin koo Dirree dawaa gara Finfinnee ganama saatii 2 irratti akka ta'e naaf  mirkaneessi ,book_flight,book_flight,balalliin koo Dirree dawaa gara Finfinnee ganama saatii 2 irratti akka ta'e naaf mirkaneessi
+Gaafa guyyaa 6tti Xiyyaara Itoopiyaa 6000 gadii naaf barbaadi,book_flight,book_flight,Gaafa guyyaa 6tti Xiyyaara Itoopiyaa 6000 gadii naaf barbaadi
+Masaraa Kumsaa morodaatti dhihoo kan ta'e Hoteela gaarii naaf himi maaloo,book_hotel,book_hotel,Masaraa Kumsaa morodaatti dhihoo kan ta'e Hoteela gaarii naaf himi maaloo
+Turtii koo guyyaa lamaaf Hoteela Naafileet adaamaa naaf kuti mee,book_hotel,book_hotel,Turtii koo guyyaa lamaaf Hoteela Naafileet adaamaa naaf kuti mee
+Gaafa waxabajjii 5 hanga 20 maatii koo waliin hoteela naaf mijatu Adaamaa naaf qabi,book_hotel,book_hotel,Gaafa waxabajjii 5 hanga 20 maatii koo waliin hoteela naaf mijatu Adaamaa naaf qabi
+Hoteela kutaa cisichaa mijataa akkasumas tajaajila biroo laatu Adaamaa irraa naaf eeri,book_hotel,book_hotel,Hoteela kutaa cisichaa mijataa akkasumas tajaajila biroo laatu Adaamaa irraa naaf eeri
+Maaloo Magaala Dambi doolloo hoteelli kutaa tokko dhiira 2 f eeyyamu gaafa kamisaatti jiraa,book_hotel,book_hotel,Maaloo Magaala Dambi doolloo hoteelli kutaa tokko dhiira 2 f eeyyamu gaafa kamisaatti jiraa
+Hoteelot sadarkaa urjii 5 irra jiran naaf eerimi,book_hotel,book_hotel,Hoteelot sadarkaa urjii 5 irra jiran naaf eerimi
+Gaafa fulbaana 2 hanga 6tti turtii koo magaala Bulee horaaf hoteela Urjii 4 naaf qabi,book_hotel,book_hotel,Gaafa fulbaana 2 hanga 6tti turtii koo magaala Bulee horaaf hoteela Urjii 4 naaf qabi
+Maaloo Imalan gara jimmaatti godhu akkan xumureen hoteela gaarii naaf qabimee,book_hotel,book_hotel,Maaloo Imalan gara jimmaatti godhu akkan xumureen hoteela gaarii naaf qabimee
+Kalandari koo bori irraa fiigicha haquun utaalcha bakka buusu dandeessa,calendar_update,calendar_update,Kalandari koo bori irraa fiigicha haquun utaalcha bakka buusu dandeessa
+"""Kalaandarii koo irraa """" Guyyaa eebbaa Boontuu"""" kan jedhu haqu dandeessa""",calendar_update,calendar_update,"""Kalaandarii koo irraa """" Guyyaa eebbaa Boontuu"""" kan jedhu haqu dandeessa"""
+Gurrandhalaa 21 uffaata bitachuufi yaadachiisa kaalaandarii irraa na kaa'u dandeessa,calendar_update,calendar_update,Gurrandhalaa 21 uffaata bitachuufi yaadachiisa kaalaandarii irraa na kaa'u dandeessa
+Affeerraa nyaata kan dilbaata dhufu akka kalandarii koo irraa balleessituun barbada maaloo,calendar_update,calendar_update,Affeerraa nyaata kan dilbaata dhufu akka kalandarii koo irraa balleessituun barbada maaloo
+Maaloo bellaama hiriyyaa koo kalandari kooti dabaluun na gargari.,calendar_update,calendar_update,Maaloo bellaama hiriyyaa koo kalandari kooti dabaluun na gargari.
+Beellama hardhaa ganamatti qabame hundaa isaa kalandarii irraa balleessi,calendar_update,calendar_update,Beellama hardhaa ganamatti qabame hundaa isaa kalandarii irraa balleessi
+Maaloo guyyaa ciidha kalandarii koo irraa naf haqi.,calendar_update,calendar_update,Maaloo guyyaa ciidha kalandarii koo irraa naf haqi.
+"Imala barnootaa Adoolessa 24, 2024tti beellamame, kalaandarii koo irraa haquu dandeessu",calendar_update,calendar_update,"Imala barnootaa Adoolessa 24, 2024tti beellamame, kalaandarii koo irraa haquu dandeessu"
+Bakka ani akka naf qabamu godhe kana booda hin barbaachisu haqii,cancel_reservation,cancel_reservation,Bakka ani akka naf qabamu godhe kana booda hin barbaachisu haqii
+Maaloo maana nyaata Michuudha sa'aati 5WDttii kanan ajaajadhe ture haqi,cancel_reservation,cancel_reservation,Maaloo maana nyaata Michuudha sa'aati 5WDttii kanan ajaajadhe ture haqi
+Bakka qabanan laaqana akka haqamuuf na gargaari,cancel_reservation,cancel_reservation,Bakka qabanan laaqana akka haqamuuf na gargaari
+Nyaatan laaqanaf mana nyaata Michuuti qabadhe dhiisu dandeessa ,cancel_reservation,cancel_reservation,Nyaatan laaqanaf mana nyaata Michuuti qabadhe dhiisu dandeessa
+Maaloo bakkan Seenaaf sa'aatti 4;30tti qabe haquf na gargarii,cancel_reservation,cancel_reservation,Maaloo bakkan Seenaaf sa'aatti 4;30tti qabe haquf na gargarii
+Obsaaf bakkan hoteela Haacaaluuti qabe ture haqun danda'aa,cancel_reservation,cancel_reservation,Obsaaf bakkan hoteela Haacaaluuti qabe ture haqun danda'aa
+Cumboon guyyaa eebbaf man nyaata Iliillitti ajaajee ture dhiseera maaloo akka haqamu godhi,cancel_reservation,cancel_reservation,Cumboon guyyaa eebbaf man nyaata Iliillitti ajaajee ture dhiseera maaloo akka haqamu godhi
+Maaloo bakka Eebbaaf Hoteela Milkoomiti qabe haquf akkati na gargartuun barbada,cancel_reservation,cancel_reservation,Maaloo bakka Eebbaaf Hoteela Milkoomiti qabe haquf akkati na gargartuun barbada
+Konkolaatan Kamisaa hanga jimaatatti kireeffaman jira,car_rental,car_rental,Konkolaatan Kamisaa hanga jimaatatti kireeffaman jira
+Konkolaata kireeffamu argaachun danda'aa imala koo gara Finfinnee ji'a dhufuf,car_rental,car_rental,Konkolaata kireeffamu argaachun danda'aa imala koo gara Finfinnee ji'a dhufuf
+Shaashamannee keessaa iddoon konkolaata Laandikirooserii kireeffatan eessaa,car_rental,car_rental,Shaashamannee keessaa iddoon konkolaata Laandikirooserii kireeffatan eessaa
+Konkolaata Pikapii kan Bitootessa 22  hanga 28tti kireeffamu magalaa Naqaamte nan argadha,car_rental,car_rental,Konkolaata Pikapii kan Bitootessa 22 hanga 28tti kireeffamu magalaa Naqaamte nan argadha
+Naqamtee keessatti kireeffannaa konkolaataa qopheessuu irratti deeggarsa kennuu dandeessa,car_rental,car_rental,Naqamtee keessatti kireeffannaa konkolaataa qopheessuu irratti deeggarsa kennuu dandeessa
+Naqamteedha bakkan konkolaata kireeffatan jira,car_rental,car_rental,Naqamteedha bakkan konkolaata kireeffatan jira
+"Oromiyaa, finfinneedha Bitootessa 6 hanga 9 gidduutti konkolaata kireeffamu Piikappi akka naf qabamu godhi",car_rental,car_rental,"Oromiyaa, finfinneedha Bitootessa 6 hanga 9 gidduutti konkolaata kireeffamu Piikappi akka naf qabamu godhi"
+"Magaala Gimbii keessa, Ebla 10 hanga 15ttif konkolaata Suzukii kan kireefamu jira",car_rental,car_rental,"Magaala Gimbii keessa, Ebla 10 hanga 15ttif konkolaata Suzukii kan kireefamu jira"
+Maaloo mana nyaata Kaakuutti Daraartuuf kan ajaaje mirkanaa'era,confirm_reservation,confirm_reservation,Maaloo mana nyaata Kaakuutti Daraartuuf kan ajaaje mirkanaa'era
+Maaloo ajaajakoo mana nyaata aadaa Kaakuu sa'aatti 9 WBttii naf mirkanessuu dandeessa,confirm_reservation,confirm_reservation,Maaloo ajaajakoo mana nyaata aadaa Kaakuu sa'aatti 9 WBttii naf mirkanessuu dandeessa
+Maaloo maqaa Roobatin mana nyaata Iliili keessa ajaajni koo jiraachuu isaa mirkaneessuu dandeessaa,confirm_reservation,confirm_reservation,Maaloo maqaa Roobatin mana nyaata Iliili keessa ajaajni koo jiraachuu isaa mirkaneessuu dandeessaa
+Maqaa Keenna jalatti Hoteela Gadaa keessatti bakka qabachuu koo mirkaneessuuf na gargaaruu dandeessa?,confirm_reservation,confirm_reservation,Maqaa Keenna jalatti Hoteela Gadaa keessatti bakka qabachuu koo mirkaneessuuf na gargaaruu dandeessa?
+Maaloo Bitootessaa 26 sa'aatti 11WBtti nyaata akkan ajaajadhe naf ilaalii,confirm_reservation,confirm_reservation,Maaloo Bitootessaa 26 sa'aatti 11WBtti nyaata akkan ajaajadhe naf ilaalii
+Bakka mana nyaata Harmeetti Gurmuuf akka qabamu ajaajee akka na mirkannessitun barbada,confirm_reservation,confirm_reservation,Bakka mana nyaata Harmeetti Gurmuuf akka qabamu ajaajee akka na mirkannessitun barbada
+Maaloo ajaaja koo Caaltuuf hoteela kaakuutti naf mirkaneessu dandeessa,confirm_reservation,confirm_reservation,Maaloo ajaaja koo Caaltuuf hoteela kaakuutti naf mirkaneessu dandeessa
+Maaloo ajaaja koo mana mana nyaata Kaakuu torbaan dhufutti akka beellamame mirkaneessi,confirm_reservation,confirm_reservation,Maaloo ajaaja koo mana mana nyaata Kaakuu torbaan dhufutti akka beellamame mirkaneessi
+Marqaan daqiiqaa meeqa yoo ibbidda irra ture gubata,cook_time,cook_time,Marqaan daqiiqaa meeqa yoo ibbidda irra ture gubata
+Shoorbaa qopheessuun saatii 1 ol natti fudhataa,cook_time,cook_time,Shoorbaa qopheessuun saatii 1 ol natti fudhataa
+Qiixxaa bilcheessuuf saatii meeqan eega,cook_time,cook_time,Qiixxaa bilcheessuuf saatii meeqan eega
+Maaloo cuumboon daqiiqaa meeqa keessatti bilchaata,cook_time,cook_time,Maaloo cuumboon daqiiqaa meeqa keessatti bilchaata
+Maxinoon sirriitti bilcheessuuf hangam eegu,cook_time,cook_time,Maxinoon sirriitti bilcheessuuf hangam eegu
+Maaloo buqquri dhugaatii Oromoo yeroo hangamiittin qopheessa,cook_time,cook_time,Maaloo buqquri dhugaatii Oromoo yeroo hangamiittin qopheessa
+Saatii meeqa na barbaachisa buna danfisuuf,cook_time,cook_time,Saatii meeqa na barbaachisa buna danfisuuf
+Aannan saatii meeqa keessatti ititiuu danda'a,cook_time,cook_time,Aannan saatii meeqa keessatti ititiuu danda'a
+Naakfaan Eertiriyaa Qarshii Itoopiyaa meeqaan caala,exchange_rate,exchange_rate,Naakfaan Eertiriyaa Qarshii Itoopiyaa meeqaan caala
+Baankileen Itoopiyaa har'a Yuuroo 1 meeqaan bitaa oolan,exchange_rate,exchange_rate,Baankileen Itoopiyaa har'a Yuuroo 1 meeqaan bitaa oolan
+Miindaan doolaara 800 yoo ta'e qarshii itoopiyaatti meeqan naaf kanfalama,exchange_rate,exchange_rate,Miindaan doolaara 800 yoo ta'e qarshii itoopiyaatti meeqan naaf kanfalama
+Baankiin Siinqee Doolaara Ameerikaa tokko Qarshii meeqatti gurguraa oole,exchange_rate,exchange_rate,Baankiin Siinqee Doolaara Ameerikaa tokko Qarshii meeqatti gurguraa oole
+maaloo garaagarumma Qarshii Itoopiyaa fi Eeritiraa gidduu jiru naaf ibsi,exchange_rate,exchange_rate,maaloo garaagarumma Qarshii Itoopiyaa fi Eeritiraa gidduu jiru naaf ibsi
+Baankileen Itoopiyaa doolaara Ameerikaa meeqaan bitaa oolan,exchange_rate,exchange_rate,Baankileen Itoopiyaa doolaara Ameerikaa meeqaan bitaa oolan
+Maaloo kanfaltii barnootaa 500$ ta'e kanfaluuf qarshii meeqa na barbaachisa,exchange_rate,exchange_rate,Maaloo kanfaltii barnootaa 500$ ta'e kanfaluuf qarshii meeqa na barbaachisa
+Qr.66 doolaara kanaadaa meeqa ta'a,exchange_rate,exchange_rate,Qr.66 doolaara kanaadaa meeqa ta'a
+Ancooteen guyyaa meeqa booda qabiyyee isaa gadi dhiisa,food_last,food_last,Ancooteen guyyaa meeqa booda qabiyyee isaa gadi dhiisa
+Ittoo diimaan guyyaa meeqaaf tursiistuu keessa turuu danda'a,food_last,food_last,Ittoo diimaan guyyaa meeqaaf tursiistuu keessa turuu danda'a
+Baaduun tursiistuu keessaa Torban tokko dura kaa'e haala gaariirra moo badaa irratti argama,food_last,food_last,Baaduun tursiistuu keessaa Torban tokko dura kaa'e haala gaariirra moo badaa irratti argama
+Baaduun osoon hin alaa'iin guyyaa meeqaaf tura,food_last,food_last,Baaduun osoon hin alaa'iin guyyaa meeqaaf tura
+Cuumboo haati koo baatii darbe naaf ergite fayyadamuu nan danda'aa,food_last,food_last,Cuumboo haati koo baatii darbe naaf ergite fayyadamuu nan danda'aa
+Dhadhaan akka hin baqneef guyyaa meeqaaf tursiistuu keessa turuu qaba,food_last,food_last,Dhadhaan akka hin baqneef guyyaa meeqaaf tursiistuu keessa turuu qaba
+Miidhaa cuukkoo waggaa lamaaf ture nyaachuun geessisu naaf eeri,food_last,food_last,Miidhaa cuukkoo waggaa lamaaf ture nyaachuun geessisu naaf eeri
+Ittoo diimaa baatii tokkoo qorrisiistuu keessa tursiisee fayyadamuu nan danda'aa,food_last,food_last,Ittoo diimaa baatii tokkoo qorrisiistuu keessa tursiisee fayyadamuu nan danda'aa
+Herrega baankii Sinqee koo daftee ugguru dandeessaa,freeze_account,freeze_account,Herrega baankii Sinqee koo daftee ugguru dandeessaa
+Herrega baankii koo akka cufaamu gochuu nan danada'aa,freeze_account,freeze_account,Herrega baankii koo akka cufaamu gochuu nan danada'aa
+Guyyaa muraasaf herrega baankii koo cufuu dandeessaa,freeze_account,freeze_account,Guyyaa muraasaf herrega baankii koo cufuu dandeessaa
+Herrega baankii Sinqee koo dafee akka qabamuu gochuu dandeessa,freeze_account,freeze_account,Herrega baankii Sinqee koo dafee akka qabamuu gochuu dandeessa
+Yeroo barbadameetti herrega baankii Gadaa koo Ugurruu dandeessaa,freeze_account,freeze_account,Yeroo barbadameetti herrega baankii Gadaa koo Ugurruu dandeessaa
+Herrega baankii koo irraa dhorka ka'uun na gargarii,freeze_account,freeze_account,Herrega baankii koo irraa dhorka ka'uun na gargarii
+Yoo danda'ame yeroodhaaf herrega baankii koo addaan kutuun na barbaachisa,freeze_account,freeze_account,Yoo danda'ame yeroodhaaf herrega baankii koo addaan kutuun na barbaachisa
+Akkamitti herrega baankii koo akka cqabamu gochuu dandeenyaa,freeze_account,freeze_account,Akkamitti herrega baankii koo akka cqabamu gochuu dandeenyaa
+Qamadiin ala maaltu nu barbaachisa maaloo daabbo qopheessuuf,ingredients_list,ingredients_list,Qamadiin ala maaltu nu barbaachisa maaloo daabbo qopheessuuf
+Waaddii qurxummiitti maal dabaluun qaba,ingredients_list,ingredients_list,Waaddii qurxummiitti maal dabaluun qaba
+Maaloo wantoota Qorii keessatti argaman naaf eeri,ingredients_list,ingredients_list,Maaloo wantoota Qorii keessatti argaman naaf eeri
+Maaloo qabiyyee Marqaan of keessaa qabu qofa naaf tarreessi,ingredients_list,ingredients_list,Maaloo qabiyyee Marqaan of keessaa qabu qofa naaf tarreessi
+Dhadhaan cuumbboo keessaa hafuu ni danda'aa,ingredients_list,ingredients_list,Dhadhaan cuumbboo keessaa hafuu ni danda'aa
+Nyaanni gosa gosaa maal of keessaa qabaa maaloo,ingredients_list,ingredients_list,Nyaanni gosa gosaa maal of keessaa qabaa maaloo
+Qullibbii adiimoo diimaatu waxii mi'eessuuf filatama,ingredients_list,ingredients_list,Qullibbii adiimoo diimaatu waxii mi'eessuuf filatama
+Buddeen waantoota irraa qopheessuu dandeenyu naaf eeri,ingredients_list,ingredients_list,Buddeen waantoota irraa qopheessuu dandeenyu naaf eeri
+Maaliif dhalli baankii koo Awwaash hanga kana gadi bu'e,interest_rate,interest_rate,Maaliif dhalli baankii koo Awwaash hanga kana gadi bu'e
+Dhalli herreega qusannaa baankii siinqee koo kan bara kanaa hangami,interest_rate,interest_rate,Dhalli herreega qusannaa baankii siinqee koo kan bara kanaa hangami
+Dhala gaarii argachuuf Baankii gamtaa oromiyaa fayyadamuun qabaa,interest_rate,interest_rate,Dhala gaarii argachuuf Baankii gamtaa oromiyaa fayyadamuun qabaa
+Baankii Oromiyaa irraa dhala gaarii argachuuf ji'atti hammam qusachuun qabaa,interest_rate,interest_rate,Baankii Oromiyaa irraa dhala gaarii argachuuf ji'atti hammam qusachuun qabaa
+Liqaan baankii Awwaash baatiitti dhalli isaa dhibeentaa meeqa ta'a,interest_rate,interest_rate,Liqaan baankii Awwaash baatiitti dhalli isaa dhibeentaa meeqa ta'a
+Gibira baatii kana waanin hin rawwanneef dhala waliin meeqa narra ta'ee jiraa,interest_rate,interest_rate,Gibira baatii kana waanin hin rawwanneef dhala waliin meeqa narra ta'ee jiraa
+Baatii muddee irraa kaasee dhalli baankii koo waliigalatti meeqa,interest_rate,interest_rate,Baatii muddee irraa kaasee dhalli baankii koo waliigalatti meeqa
+Dhalli akkawuntii dargagootaa baankii awwash baatitti dhibeentaa meeqaa,interest_rate,interest_rate,Dhalli akkawuntii dargagootaa baankii awwash baatitti dhibeentaa meeqaa
+Biyya Sudaan deemuuf dookumentii akkamii na barbaachisaa,international_visa,international_visa,Biyya Sudaan deemuuf dookumentii akkamii na barbaachisaa
+Imalakoo gara Kanaadaa Piroosesii eegaluuf eenyuun dubbisuun qaba,international_visa,international_visa,Imalakoo gara Kanaadaa Piroosesii eegaluuf eenyuun dubbisuun qaba
+Konsertii dubaayi irratti hirmaachuuf eeyyama seensaa qabachuun dirqamaa,international_visa,international_visa,Konsertii dubaayi irratti hirmaachuuf eeyyama seensaa qabachuun dirqamaa
+Itoopiyaan biyyoota akkamii viizaa malee galchuu dandeessi,international_visa,international_visa,Itoopiyaan biyyoota akkamii viizaa malee galchuu dandeessi
+Jimmatti imaluuf Paaspoortii qabaachuun dirqamaa,international_visa,international_visa,Jimmatti imaluuf Paaspoortii qabaachuun dirqamaa
+Gara Taanzaaniyaatti imaluuf hayyama idil addunyaa qabaachuun qabaa,international_visa,international_visa,Gara Taanzaaniyaatti imaluuf hayyama idil addunyaa qabaachuun qabaa
+Jibuutitti daldaluuf dokumentiiwwaan akkamii qabaachuun qaba,international_visa,international_visa,Jibuutitti daldaluuf dokumentiiwwaan akkamii qabaachuun qaba
+Seerri keeniyaan imaltoota idil addunyaaf qabdu maali,international_visa,international_visa,Seerri keeniyaan imaltoota idil addunyaaf qabdu maali
+Caaltuuttiiti bilbillii koottu jedhiin,make_call,make_call,Caaltuuttiiti bilbillii koottu jedhiin
+Akkan wal arginuuf Beekaaf bilbili,make_call,make_call,Akkan wal arginuuf Beekaaf bilbili
+Maaloo Caalaaf bilbilii naaf beeksisi bakkan jiru,make_call,make_call,Maaloo Caalaaf bilbilii naaf beeksisi bakkan jiru
+Obelleessa koof bilbiluu dandeessaa,make_call,make_call,Obelleessa koof bilbiluu dandeessaa
+Maaloo Dammeen eessa jirti laata bilbiliif ,make_call,make_call,Maaloo Dammeen eessa jirti laata bilbiliif
+Maaloo Galaanaatti biblilimee ,make_call,make_call,Maaloo Galaanaatti biblilimee
+Akkan ishee jaalladhuu bilbilaan harmee koof himi,make_call,make_call,Akkan ishee jaalladhuu bilbilaan harmee koof himi
+Maaloo bilbila abbaa koo irratti waamsisi mee,make_call,make_call,Maaloo bilbila abbaa koo irratti waamsisi mee
+Nyaatni gaarii ta'e kan Oroomiyaa keessatti qopha'uu kami,meal_suggestion,meal_suggestion,Nyaatni gaarii ta'e kan Oroomiyaa keessatti qopha'uu kami
+Nyaata shiroo gaariidha jeettu na gorsuu dandeessaa,meal_suggestion,meal_suggestion,Nyaata shiroo gaariidha jeettu na gorsuu dandeessaa
+Nyaata Oromoo kamtuu mi'aawa akka ta'e natti himu dandeessa,meal_suggestion,meal_suggestion,Nyaata Oromoo kamtuu mi'aawa akka ta'e natti himu dandeessa
+Nyaata aadaa Oromoo keessa irbaata koof mal ajaajachu danda'aa,meal_suggestion,meal_suggestion,Nyaata aadaa Oromoo keessa irbaata koof mal ajaajachu danda'aa
+Nyaata Oromoo keessaa isaa kamtu baay'ee jaalatamadha,meal_suggestion,meal_suggestion,Nyaata Oromoo keessaa isaa kamtu baay'ee jaalatamadha
+Maaloo nana mana bakkan nyaata Oromoo argadhe nyaadhu natti himu dandeessa,meal_suggestion,meal_suggestion,Maaloo nana mana bakkan nyaata Oromoo argadhe nyaadhu natti himu dandeessa
+Nyaata Oromoo laaqanaf ta'an irrattii akka yaada na kennitun barbaada,meal_suggestion,meal_suggestion,Nyaata Oromoo laaqanaf ta'an irrattii akka yaada na kennitun barbaada
+Nyaatoota akkamituu oromiyaa keessaatti baay'inan sooratama,meal_suggestion,meal_suggestion,Nyaatoota akkamituu oromiyaa keessaatti baay'inan sooratama
+Kuufama hin sagalee daangeffamne kan guyyaa tokko bitachuuf yoo xiqqaate meeqa na barbaachisa,min_payment,min_payment,Kuufama hin sagalee daangeffamne kan guyyaa tokko bitachuuf yoo xiqqaate meeqa na barbaachisa
+Maaloo baasii gadi aanaa ani bishaaniif baatitti raawwachuu qabu natti himi,min_payment,min_payment,Maaloo baasii gadi aanaa ani bishaaniif baatitti raawwachuu qabu natti himi
+Maaloo liqaa argachuuf yoo xiqqaate Awaashitti meeqa akkan qusachuu qabu naaf eeri,min_payment,min_payment,Maaloo liqaa argachuuf yoo xiqqaate Awaashitti meeqa akkan qusachuu qabu naaf eeri
+Uffata aadaa shawaa kireeffachuuf yoo xiqqaate qarshii meeqa na barbaachisa,min_payment,min_payment,Uffata aadaa shawaa kireeffachuuf yoo xiqqaate qarshii meeqa na barbaachisa
+Tajaajila deestiivii argachuuf yoo xiqqaate meeqan baasuu qaba,min_payment,min_payment,Tajaajila deestiivii argachuuf yoo xiqqaate meeqan baasuu qaba
+Gatiin kaardii hospitaala mootummaa inni gadi aanaan meeqa,min_payment,min_payment,Gatiin kaardii hospitaala mootummaa inni gadi aanaan meeqa
+Maaloo tajaajila bishaanii argachuuf yoo xiqqaate meeqan baasuu qaba,min_payment,min_payment,Maaloo tajaajila bishaanii argachuuf yoo xiqqaate meeqan baasuu qaba
+Kaardiin moobaayilaa Teelee inni gadi aanaan meeqa,min_payment,min_payment,Kaardiin moobaayilaa Teelee inni gadi aanaan meeqa
+Akkamitti kaffaltii koo raawwachuu akkan danda'u qajeelfama naf kennii,pay_bill,pay_bill,Akkamitti kaffaltii koo raawwachuu akkan danda'u qajeelfama naf kennii
+Herrega mindaa koo irraa hirdhisuun gatii bishaani kaffali maaloo,pay_bill,pay_bill,Herrega mindaa koo irraa hirdhisuun gatii bishaani kaffali maaloo
+Baasii kaffaltii bishaani koo uwwisuuf karaan ani deeggarsa argadhu jiraa,pay_bill,pay_bill,Baasii kaffaltii bishaani koo uwwisuuf karaan ani deeggarsa argadhu jiraa
+Kaffaltii irratti gargaarsa argachuu nan danda'aa,pay_bill,pay_bill,Kaffaltii irratti gargaarsa argachuu nan danda'aa
+Maaloo kaffaltii qorichaa koo baankii moobayilaan akkan kaffalu naaf hayyami,pay_bill,pay_bill,Maaloo kaffaltii qorichaa koo baankii moobayilaan akkan kaffalu naaf hayyami
+Maaloo karaa ittiin baasii ofirraa kaffala natti himi,pay_bill,pay_bill,Maaloo karaa ittiin baasii ofirraa kaffala natti himi
+Kaffaltii ishuuraansii faayya koo eessatti akkan kaffalu natti himuu dandeessaa,pay_bill,pay_bill,Kaffaltii ishuuraansii faayya koo eessatti akkan kaffalu natti himuu dandeessaa
+Kaffaltii tajaajila manaa koo uwwisuuf karaan itti maallaqa argadhu jiraa,pay_bill,pay_bill,Kaffaltii tajaajila manaa koo uwwisuuf karaan itti maallaqa argadhu jiraa
+Maaloo herreega sochootuu koof lakkoofsa icciitii koo naaf jijjiiri,pin_change,pin_change,Maaloo herreega sochootuu koof lakkoofsa icciitii koo naaf jijjiiri
+Lakkoofsa dabarsituu koo jijjiiruuf eenyuun gaafachuun qaba,pin_change,pin_change,Lakkoofsa dabarsituu koo jijjiiruuf eenyuun gaafachuun qaba
+Lakkoofsa dabarsituu koo jijjiiruuf maal gochuun qaba maaloo,pin_change,pin_change,Lakkoofsa dabarsituu koo jijjiiruuf maal gochuun qaba maaloo
+Lakkoofsa icciitii koo kan herreega daa'immanii naaf jijjiirimee,pin_change,pin_change,Lakkoofsa icciitii koo kan herreega daa'immanii naaf jijjiirimee
+Maaloo herreega sochootuu koof akkamittan lakkoofsa icciitii haaraa fayyadama,pin_change,pin_change,Maaloo herreega sochootuu koof akkamittan lakkoofsa icciitii haaraa fayyadama
+Maaloo lakkoofsa dabarsituu koo akkaawuntii Awaash Moobaayil baankii gara 33534tti jijjiiri,pin_change,pin_change,Maaloo lakkoofsa dabarsituu koo akkaawuntii Awaash Moobaayil baankii gara 33534tti jijjiiri
+lakkoofsa icciitii herreega qusannaa baankii oromiyaa koo gara 8778tti naaf jijjiiri,pin_change,pin_change,lakkoofsa icciitii herreega qusannaa baankii oromiyaa koo gara 8778tti naaf jijjiiri
+Maaloo lakkoofsa icciitii koo kan moobaayil baankii Awwaash natti himimee,pin_change,pin_change,Maaloo lakkoofsa icciitii koo kan moobaayil baankii Awwaash natti himimee
+Sirba Haacaaluu Hundessaa naf taphachisii,play_music,play_music,Sirba Haacaaluu Hundessaa naf taphachisii
+Faaruu afuuraa kan jaalalleekoo ani maqaakee galataan olin kakaasa jedhu naaf barbaadi,play_music,play_music,Faaruu afuuraa kan jaalalleekoo ani maqaakee galataan olin kakaasa jedhu naaf barbaadi
+Nyaatan mana nyaata Harmeeda sa'aati 12:25f ,play_music,play_music,Nyaatan mana nyaata Harmeeda sa'aati 12:25f
+"""Sirba aadaa Arsii 'Tirrii"""" jeedhu naf taphaachisi.""",play_music,play_music,"""Sirba aadaa Arsii 'Tirrii"""" jeedhu naf taphaachisi."""
+Maaloo amma muuziqaa taphachuu jalqabi,play_music,play_music,Maaloo amma muuziqaa taphachuu jalqabi
+"""Farfaanna deemtu """"galataa koo"""" jeedhu sana na taphadhu.""",play_music,play_music,"""Farfaanna deemtu """"galataa koo"""" jeedhu sana na taphadhu."""
+Sirba qabsoo Oromoof nama kaakaasu kamtu gaariidha,play_music,play_music,Sirba qabsoo Oromoof nama kaakaasu kamtu gaariidha
+Maaloo sirba '3 Obsa' jedhu barbaadi na taphadhu.,play_music,play_music,Maaloo sirba '3 Obsa' jedhu barbaadi na taphadhu.
+Jijjirtuu sokkeetti moobaayilaa na barbaachisaa Eertiraatti,plug_type,plug_type,Jijjirtuu sokkeetti moobaayilaa na barbaachisaa Eertiraatti
+Sokkeeta Televijiniif ta'u gabaa Itoopiyaa keessaa nan argadhaa,plug_type,plug_type,Sokkeeta Televijiniif ta'u gabaa Itoopiyaa keessaa nan argadhaa
+Imala koo gara jimmaaf sokkeeta akkamii qabadhee deemu,plug_type,plug_type,Imala koo gara jimmaaf sokkeeta akkamii qabadhee deemu
+Namoonni yeroo gara Itoopiyaa dhufan maaliif silkii isaanii chaarjii godhuun rakkisaan,plug_type,plug_type,Namoonni yeroo gara Itoopiyaa dhufan maaliif silkii isaanii chaarjii godhuun rakkisaan
+Maaloo Qorrisiituu nyaataa chaarjessuuf jijjiirtuu sokkeettii na barbaachisaa Zimbaabuweetti,plug_type,plug_type,Maaloo Qorrisiituu nyaataa chaarjessuuf jijjiirtuu sokkeettii na barbaachisaa Zimbaabuweetti
+Maaloo gosoota sokkeetti Firiijii ykn qorrisiistuu jiran naaf eeri biyya zimbaabuweetti,plug_type,plug_type,Maaloo gosoota sokkeetti Firiijii ykn qorrisiistuu jiran naaf eeri biyya zimbaabuweetti
+Sokkeeta keenyaa akkamittii Itoopiyaa keessatti argama,plug_type,plug_type,Sokkeeta keenyaa akkamittii Itoopiyaa keessatti argama
+Ameerikaatti jijjiirtuun sokkeettii elektirikaa akka na barbaachisun baruu fedha,plug_type,plug_type,Ameerikaatti jijjiirtuun sokkeettii elektirikaa akka na barbaachisun baruu fedha
+Dhugaati Faarsoo mal irraa fi akkamitti qophaa'a,recipe,recipe,Dhugaati Faarsoo mal irraa fi akkamitti qophaa'a
+Akkaataa Coroorsaa itti hojjetan irratti qajeelfama tokko tokko naaf kennuu dandeessaa,recipe,recipe,Akkaataa Coroorsaa itti hojjetan irratti qajeelfama tokko tokko naaf kennuu dandeessaa
+Maarsarattiin irraa akkata qophii nyaata Cororsaa argadhu jiraa,recipe,recipe,Maarsarattiin irraa akkata qophii nyaata Cororsaa argadhu jiraa
+Itiittuu qopheesuuf maltuu na barbachisaa,recipe,recipe,Itiittuu qopheesuuf maltuu na barbachisaa
+Ittoo misiraa qopheesuf na qajeelchu dandeessa,recipe,recipe,Ittoo misiraa qopheesuf na qajeelchu dandeessa
+Qajeelfamoota Ittoo diimaa ittin hojjetamu natti himu dandeessa,recipe,recipe,Qajeelfamoota Ittoo diimaa ittin hojjetamu natti himu dandeessa
+Keekii Firuutti toolchuf  tarkaanfin barbaachisan hordofu qabu mal fa'ii,recipe,recipe,Keekii Firuutti toolchuf tarkaanfin barbaachisan hordofu qabu mal fa'ii
+Qoorii hojjeechuf qajjelfamoota akkamitu barbaachisa,recipe,recipe,Qoorii hojjeechuf qajjelfamoota akkamitu barbaachisa
+Akkam ooltan! Maaloo Fulbaana 20 galgala sa'aatii 10tti mana nyaataa Mijuudha namoota kudhaniif bakka na  qabu dandeessa,restaurant_reservation,restaurant_reservation,Akkam ooltan! Maaloo Fulbaana 20 galgala sa'aatii 10tti mana nyaataa Mijuudha namoota kudhaniif bakka na qabu dandeessa
+Maaloo teessoo nama 6f  Ilillii kaaffeedha sa'aatii 2:00 WDtti naf qabsisii,restaurant_reservation,restaurant_reservation,Maaloo teessoo nama 6f Ilillii kaaffeedha sa'aatii 2:00 WDtti naf qabsisii
+Mana nyaata aadaadha sa'aatii 6tti cumboo na ajajuu dandeessa,restaurant_reservation,restaurant_reservation,Mana nyaata aadaadha sa'aatii 6tti cumboo na ajajuu dandeessa
+Bor waaree booda manni nyaata ajaaja akka fuudhatan mirkanneessi maaloo,restaurant_reservation,restaurant_reservation,Bor waaree booda manni nyaata ajaaja akka fuudhatan mirkanneessi maaloo
+Bor ganama cireef sa'aati 1ttii maqaa Gaaddiseen teessoo 8n na qabu dandeessa,restaurant_reservation,restaurant_reservation,Bor ganama cireef sa'aati 1ttii maqaa Gaaddiseen teessoo 8n na qabu dandeessa
+Maqaa Seenaadhan tessoo 6 mana nyaata Feeneti sa'aat 5tti qabachuu nan danda'aa,restaurant_reservation,restaurant_reservation,Maqaa Seenaadhan tessoo 6 mana nyaata Feeneti sa'aat 5tti qabachuu nan danda'aa
+Waaree duraa laqaanaf sa'aati 5:30 WDtti mana nyaata Hiriyyaadha bakka nama 4f ta'uu nu qabsiisi maaloo,restaurant_reservation,restaurant_reservation,Waaree duraa laqaanaf sa'aati 5:30 WDtti mana nyaata Hiriyyaadha bakka nama 4f ta'uu nu qabsiisi maaloo
+Maaloo bor sa'aatii 3:30WDtti maqaa Simeera jedhuun mana nyaata Harmeedha ajaaja 2 akka fuudhatanif beellama na qabu dandeessa,restaurant_reservation,restaurant_reservation,Maaloo bor sa'aatii 3:30WDtti maqaa Simeera jedhuun mana nyaata Harmeedha ajaaja 2 akka fuudhatanif beellama na qabu dandeessa
+Maaliif namaoonni cuukkoo caalaa cuumboo filatu,restaurant_reviews,restaurant_reviews,Maaliif namaoonni cuukkoo caalaa cuumboo filatu
+Nyaanni aadaa Oromoo naannoo kanatti filatamu maal jedhama,restaurant_reviews,restaurant_reviews,Nyaanni aadaa Oromoo naannoo kanatti filatamu maal jedhama
+Nyaanni Aadaa dubartii ulfaaf filatamu kami maaloo,restaurant_reviews,restaurant_reviews,Nyaanni Aadaa dubartii ulfaaf filatamu kami maaloo
+Sadarkaa meeqaffaa akka kennameef naaf himi buna qalaaf,restaurant_reviews,restaurant_reviews,Sadarkaa meeqaffaa akka kennameef naaf himi buna qalaaf
+Maamiltoonni buna qalaa baay'ee filatuu ,restaurant_reviews,restaurant_reviews,Maamiltoonni buna qalaa baay'ee filatuu
+Maaloo jimmatti buna qalaaf namoonni sadarkaa akkamii kennu,restaurant_reviews,restaurant_reviews,Maaloo jimmatti buna qalaaf namoonni sadarkaa akkamii kennu
+Bunaqalaa moo Qoriitu irra filatama maaloo,restaurant_reviews,restaurant_reviews,Bunaqalaa moo Qoriitu irra filatama maaloo
+Maaloo buna wallaggaaf namoonnii sadarkaa akkamii akka kenna naaf eeri,restaurant_reviews,restaurant_reviews,Maaloo buna wallaggaaf namoonnii sadarkaa akkamii akka kenna naaf eeri
+Hiriyyaa koo mana nyaata kamii afeeruu akkan danda'uu natti himii maaloo,restaurant_suggestion,restaurant_suggestion,Hiriyyaa koo mana nyaata kamii afeeruu akkan danda'uu natti himii maaloo
+Bakka gaarii naannoo kanaa nyaata nyaachuuf ta'u natti himu dandeessa,restaurant_suggestion,restaurant_suggestion,Bakka gaarii naannoo kanaa nyaata nyaachuuf ta'u natti himu dandeessa
+"Manneen nyaataa Oromoo, Naqamtee keessatti nyaata mi'aawaa fi haala keessumessun adda ta'an jiruu",restaurant_suggestion,restaurant_suggestion,"Manneen nyaataa Oromoo, Naqamtee keessatti nyaata mi'aawaa fi haala keessumessun adda ta'an jiruu"
+Manni nyaata Piizaa magaala kana keessa eessa jiraa,restaurant_suggestion,restaurant_suggestion,Manni nyaata Piizaa magaala kana keessa eessa jiraa
+Adaama keessa manni nyaata aadaa bareedan kami,restaurant_suggestion,restaurant_suggestion,Adaama keessa manni nyaata aadaa bareedan kami
+Mana nyaata Oromoo kamin baaduu argadha maaloo,restaurant_suggestion,restaurant_suggestion,Mana nyaata Oromoo kamin baaduu argadha maaloo
+Ancoote mana nyaata kamin argadhaa,restaurant_suggestion,restaurant_suggestion,Ancoote mana nyaata kamin argadhaa
+Maaloo laaqana eessaa argachuu akka dandeenyu natti himi,restaurant_suggestion,restaurant_suggestion,Maaloo laaqana eessaa argachuu akka dandeenyu natti himi
+Hoteela ilillii akkan jiru Beekumaaf himi,share_location,share_location,Hoteela ilillii akkan jiru Beekumaaf himi
+Iddoon amma jiru gaarii akka ta'e maatii koof himimee,share_location,share_location,Iddoon amma jiru gaarii akka ta'e maatii koof himimee
+Eessarraan darbaa akkan jiru haadha kootti himi bilbilii,share_location,share_location,Eessarraan darbaa akkan jiru haadha kootti himi bilbilii
+Bakka argama koo dafii Dameetti himi,share_location,share_location,Bakka argama koo dafii Dameetti himi
+Mana barumsaa keenya karaa bahaatiin akkan argamu itti himi oboolaa kootti,share_location,share_location,Mana barumsaa keenya karaa bahaatiin akkan argamu itti himi oboolaa kootti
+Odeeffaannoo bakka jireenya koo amma natti himuu dandessaa,share_location,share_location,Odeeffaannoo bakka jireenya koo amma natti himuu dandessaa
+Itti gaafatamaan koo daandii irra akkan jiru itti naaf himi,share_location,share_location,Itti gaafatamaan koo daandii irra akkan jiru itti naaf himi
+Eessa akkan jiru jaalallee koo Biraaneetti himi,share_location,share_location,Eessa akkan jiru jaalallee koo Biraaneetti himi
+Tarree bittaa koo keessaa Timaatimii baasee raafuu itti dabaluu nan danda'aa,shopping_list_update,shopping_list_update,Tarree bittaa koo keessaa Timaatimii baasee raafuu itti dabaluu nan danda'aa
+"Maaloo loomiin tarree bittaa koo keessatti akka hammatame mirkaneessi,yoo hin taane itti dabaluu hin dagatinaa.",shopping_list_update,shopping_list_update,"Maaloo loomiin tarree bittaa koo keessatti akka hammatame mirkaneessi,yoo hin taane itti dabaluu hin dagatinaa."
+Maaloo hatattamanin barbaada tarree bittaa kootti goora dabaluu dandeessa,shopping_list_update,shopping_list_update,Maaloo hatattamanin barbaada tarree bittaa kootti goora dabaluu dandeessa
+Maaloo tarree bitta koo irratti meeshaalee mana akkan bitu na yaadachiisi ,shopping_list_update,shopping_list_update,Maaloo tarree bitta koo irratti meeshaalee mana akkan bitu na yaadachiisi
+Tarree bittaa kootti koopheen akka dabalamuuf yaada kennun ni danda'ama,shopping_list_update,shopping_list_update,Tarree bittaa kootti koopheen akka dabalamuuf yaada kennun ni danda'ama
+Yoo hanga ammatti xaafiin tarre bitta koo keessa hin galchine itti dabaluu dandeessa,shopping_list_update,shopping_list_update,Yoo hanga ammatti xaafiin tarre bitta koo keessa hin galchine itti dabaluu dandeessa
+Maaloo filmii tarree bittaa kootti na dabali,shopping_list_update,shopping_list_update,Maaloo filmii tarree bittaa kootti na dabali
+Burtuukani tarre bitta koo hardha keessa hin jiru yoo ta'e itti na dabalii maaloo,shopping_list_update,shopping_list_update,Burtuukani tarre bitta koo hardha keessa hin jiru yoo ta'e itti na dabalii maaloo
+Baasii nyaata dhiheenya kana baase ilaalchisee ibsa naaf kennuu dandeessa,spending_history,spending_history,Baasii nyaata dhiheenya kana baase ilaalchisee ibsa naaf kennuu dandeessa
+Yeroo dhiyoo asitti nyaata irratti garmalee waanan baase sitti fakkaataa,spending_history,spending_history,Yeroo dhiyoo asitti nyaata irratti garmalee waanan baase sitti fakkaataa
+Torbaanitti yeroo afur bashannanuf hangaman balleesse,spending_history,spending_history,Torbaanitti yeroo afur bashannanuf hangaman balleesse
+Waggaa darbee kaffaltii ibsaaf hangamin fixe,spending_history,spending_history,Waggaa darbee kaffaltii ibsaaf hangamin fixe
+Hangaa ammatti telle birr irraa maallaqa hangamin balleesse,spending_history,spending_history,Hangaa ammatti telle birr irraa maallaqa hangamin balleesse
+Maallaqan torbaan kana keessa balleesse meeqa,spending_history,spending_history,Maallaqan torbaan kana keessa balleesse meeqa
+Maallaqan torbaan kana keessaa nyaata irratti fixe meeqa ta'a,spending_history,spending_history,Maallaqan torbaan kana keessaa nyaata irratti fixe meeqa ta'a
+Maallaqa meeqa dhiheenya kana obbolleetti koof jeedhe baaseera,spending_history,spending_history,Maallaqa meeqa dhiheenya kana obbolleetti koof jeedhe baaseera
+Haadha koon buna danfisii na eegii dhufaan jiraa jedhii barreessiif,text,text,Haadha koon buna danfisii na eegii dhufaan jiraa jedhii barreessiif
+Konkolaachisaan koo dhufee akka na fuudhuuf saatii isaa yaadachiisi,text,text,Konkolaachisaan koo dhufee akka na fuudhuuf saatii isaa yaadachiisi
+Gara Ameerikaa deemaa akkan jiru hiriyoota koon 'nagaatti' jedhii barreesiif,text,text,Gara Ameerikaa deemaa akkan jiru hiriyoota koon 'nagaatti' jedhii barreesiif
+Maalbitee akkan galuuf abbaa koo barreessii gaafadhu,text,text,Maalbitee akkan galuuf abbaa koo barreessii gaafadhu
+Nan eegiin jedhii barreessiif haadha koon,text,text,Nan eegiin jedhii barreessiif haadha koon
+Hi jedhiin Bariisoodhaan,text,text,Hi jedhiin Bariisoodhaan
+Gara finfinnee deemuuf saatii meeqa akka natti fudhatu naaf gaafadhu konkolaachisaa koo,text,text,Gara finfinnee deemuuf saatii meeqa akka natti fudhatu naaf gaafadhu konkolaachisaa koo
+Maaliif akka hafe caalaa ergaa gabaabaan gaafadhu,text,text,Maaliif akka hafe caalaa ergaa gabaabaan gaafadhu
+Ammaa kana magaala birootti yeroon meeqa ta'a,time,time,Ammaa kana magaala birootti yeroon meeqa ta'a
+Oromiyaatti ganama keessa yeroon meeqa,time,time,Oromiyaatti ganama keessa yeroon meeqa
+Amma yeroon meeqa,time,time,Amma yeroon meeqa
+Yeroon meeqa akka ta'e akkamittin beeku danda'aa,time,time,Yeroon meeqa akka ta'e akkamittin beeku danda'aa
+Walteessa yeroo bahaa Afirikaatti yeroon meeqa ta'eera natti himu dandeessa,time,time,Walteessa yeroo bahaa Afirikaatti yeroon meeqa ta'eera natti himu dandeessa
+Akka walteessaa yeroo Baaha Afrikaatti yeroon meeqa akka ta'e beeku nan danda'a,time,time,Akka walteessaa yeroo Baaha Afrikaatti yeroon meeqa akka ta'e beeku nan danda'a
+Yeroon meeqa akka ta'e natt himu dandessa,time,time,Yeroon meeqa akka ta'e natt himu dandessa
+Yeroon meeqa ta'eera amma,time,time,Yeroon meeqa ta'eera amma
+Burundii keessaatti giddugala waalteessaa yeroo isaa kam fayyadamuu,timezone,timezone,Burundii keessaatti giddugala waalteessaa yeroo isaa kam fayyadamuu
+Namni Kaartuumtti imale giddugala waalteessa yeroo isaa kam fayyadama,timezone,timezone,Namni Kaartuumtti imale giddugala waalteessa yeroo isaa kam fayyadama
+Kaayiroon magaalota gurguddoo naannoo sana jiran kam waliin giddugala waalteessaa yeroo tokko keessa jirti,timezone,timezone,Kaayiroon magaalota gurguddoo naannoo sana jiran kam waliin giddugala waalteessaa yeroo tokko keessa jirti
+Taanzaniyaatti yeroon gara irbaata nyaachu deeman meqaa,timezone,timezone,Taanzaniyaatti yeroon gara irbaata nyaachu deeman meqaa
+Akiraa ganaman ga'uuf meeqaattin ka'uu qaba,timezone,timezone,Akiraa ganaman ga'uuf meeqaattin ka'uu qaba
+Akkaa giddugala waalteessa yeroo warra Keeniyatti yeroo akkamin rafuu qaba,timezone,timezone,Akkaa giddugala waalteessa yeroo warra Keeniyatti yeroo akkamin rafuu qaba
+Naqamtee akkamittan lafti bari'uu beekuu danda'aa,timezone,timezone,Naqamtee akkamittan lafti bari'uu beekuu danda'aa
+Geejibaa meeqattin argaachu danda'aa akka giddugala waalteessa yeroo paarisitti,timezone,timezone,Geejibaa meeqattin argaachu danda'aa akka giddugala waalteessa yeroo paarisitti
+Yeroo xumuraaf kaardii viizaa Hojii Gamtaa Oromiyaa koon mal akkan bitee natti himii,transactions,transactions,Yeroo xumuraaf kaardii viizaa Hojii Gamtaa Oromiyaa koon mal akkan bitee natti himii
+Maaloo bittaa koophee kanan torbaa darbaan rawwadhe hundaasa akkan beekuf na gargarii,transactions,transactions,Maaloo bittaa koophee kanan torbaa darbaan rawwadhe hundaasa akkan beekuf na gargarii
+Yeroo dhumaaf maalin bitee,transactions,transactions,Yeroo dhumaaf maalin bitee
+Afferraa kaleessa irraatti manna nyaatatti maallaqa hangamiin akkan baasee akkan beekuf na gargarii,transactions,transactions,Afferraa kaleessa irraatti manna nyaatatti maallaqa hangamiin akkan baasee akkan beekuf na gargarii
+Bittawwaan ani guyyaa 5n darban rawaadhe argachuun danda'aa,transactions,transactions,Bittawwaan ani guyyaa 5n darban rawaadhe argachuun danda'aa
+Odeeffannoo waa'ee daldala koo dhiheenya kanaa naaf kennuu dandeessa,transactions,transactions,Odeeffannoo waa'ee daldala koo dhiheenya kanaa naaf kennuu dandeessa
+Bittaa ani ji'a Caamsaa guutuu toora interneetii irratti raawwadhe hunda tarreeffaman naaf kennuu dandeessa,transactions,transactions,Bittaa ani ji'a Caamsaa guutuu toora interneetii irratti raawwadhe hunda tarreeffaman naaf kennuu dandeessa
+Bitta fi gurgurtaa haaran rawwadhee jiraa,transactions,transactions,Bitta fi gurgurtaa haaran rawwadhee jiraa
+Tarkaanfiiwwan maallaqa akkaawuntii gidduutti ittin sochoosu danda'u naf ibsuu dandeessa,transfer,transfer,Tarkaanfiiwwan maallaqa akkaawuntii gidduutti ittin sochoosu danda'u naf ibsuu dandeessa
+Akkamittin qarshii miliyoona lama herrega Investimanti koo irraa gara herrega Mindaa kootti  dabarsuu danda'aa,transfer,transfer,Akkamittin qarshii miliyoona lama herrega Investimanti koo irraa gara herrega Mindaa kootti dabarsuu danda'aa
+Akkaawuntii Miindaakoo irraa qarshii 1500 gara teele birritti  naf jijjiirtaa,transfer,transfer,Akkaawuntii Miindaakoo irraa qarshii 1500 gara teele birritti naf jijjiirtaa
+Maaloo qarshii herrega cheekii koo irraa gara qusannoo kootti akkan sochoosuf na gargaari,transfer,transfer,Maaloo qarshii herrega cheekii koo irraa gara qusannoo kootti akkan sochoosuf na gargaari
+Herrega cheekii koo irrraa Qr. 1000 gara herrega gaalii kootti dabarsu dandessa,transfer,transfer,Herrega cheekii koo irrraa Qr. 1000 gara herrega gaalii kootti dabarsu dandessa
+Maaloo herrega cheekii koo irraa gara herrega qusannaa kootti Qr. 500 dabarsi,transfer,transfer,Maaloo herrega cheekii koo irraa gara herrega qusannaa kootti Qr. 500 dabarsi
+"Qusannoof qarshii 1,000 herrega Baankii Awaash  irraa gara herrega Baankii Sinqeetti dabarsuu ni danda'ama",transfer,transfer,"Qusannoof qarshii 1,000 herrega Baankii Awaash irraa gara herrega Baankii Sinqeetti dabarsuu ni danda'ama"
+Maaloo  qarshii kuma tokko fi torbaatama herrega cheekii Awaash koo irraa gara herrega qusannaa Sinqee kootti dabarsi,transfer,transfer,Maaloo qarshii kuma tokko fi torbaatama herrega cheekii Awaash koo irraa gara herrega qusannaa Sinqee kootti dabarsi
+Oromiyaa keessa naannoo Booranaa yoon deeme akkamittin nagaa gafachuu danda'a,translate,translate,Oromiyaa keessa naannoo Booranaa yoon deeme akkamittin nagaa gafachuu danda'a
+Nagaan akkamittin gaafadha Afaan oromoon ,translate,translate,Nagaan akkamittin gaafadha Afaan oromoon
+Afaan Oromoon akkamittin turtii gaarii jedha,translate,translate,Afaan Oromoon akkamittin turtii gaarii jedha
+Afaan oromoon laqanaa akkamittin ajajaadha,translate,translate,Afaan oromoon laqanaa akkamittin ajajaadha
+Karaa Afaan Oromootin nagaa ittiin jedhu natti himuu dandeessa,translate,translate,Karaa Afaan Oromootin nagaa ittiin jedhu natti himuu dandeessa
+"Finfinnee keessatti, baga nagaan dhufte akkamittin jedha Afaan Oromoon",translate,translate,"Finfinnee keessatti, baga nagaan dhufte akkamittin jedha Afaan Oromoon"
+Finfinnee keessaatti Afaan Oromoon nyaataa akkamittin ajaajadha,translate,translate,Finfinnee keessaatti Afaan Oromoon nyaataa akkamittin ajaajadha
+Afaan Oromoon haala qilleensaa beeku nan danda'aa,translate,translate,Afaan Oromoon haala qilleensaa beeku nan danda'aa
+Osoo jaalalleen koo hin dhageenye Keeniyaa deemuu waanin hin dandeenyeef itti naaf himi,travel_notification,travel_notification,Osoo jaalalleen koo hin dhageenye Keeniyaa deemuu waanin hin dandeenyeef itti naaf himi
+Imalakoo gara Kanaadaa Maatii koo naaf beeksisi,travel_notification,travel_notification,Imalakoo gara Kanaadaa Maatii koo naaf beeksisi
+Ergaa barreeffamaan itti gaafatamaakoof  torbee kana guyyaa 4fiif Keeniyaa akkan deemu beeksisi,travel_notification,travel_notification,Ergaa barreeffamaan itti gaafatamaakoof torbee kana guyyaa 4fiif Keeniyaa akkan deemu beeksisi
+Imalaa koo gara Bedellee Eebla 5 hanga caamsaa 10 waajjira koof haala naaf mijeessaniif himi,travel_notification,travel_notification,Imalaa koo gara Bedellee Eebla 5 hanga caamsaa 10 waajjira koof haala naaf mijeessaniif himi
+Gara Sudaan waanin imaluuf waajirri koo dookumentii barbaachisu akka naaf kennu naaf beeksisi,travel_notification,travel_notification,Gara Sudaan waanin imaluuf waajirri koo dookumentii barbaachisu akka naaf kennu naaf beeksisi
+Torbee dhufu gara Bishooftuu akkan imalu manni hojii koo hoteela akka naaf qabu itti himi,travel_notification,travel_notification,Torbee dhufu gara Bishooftuu akkan imalu manni hojii koo hoteela akka naaf qabu itti himi
+"Daawwiif gara Finfinnee, Etoopiyaa akkan deemuuf eeyyaama mana hojii koo naaf gaafadhu",travel_notification,travel_notification,"Daawwiif gara Finfinnee, Etoopiyaa akkan deemuuf eeyyaama mana hojii koo naaf gaafadhu"
+Dhimma ariifachiisaaf gara South Afrikaa waanin deemuuf jaalallee koof ergaa barreeffamaa ergi,travel_notification,travel_notification,Dhimma ariifachiisaaf gara South Afrikaa waanin deemuuf jaalallee koof ergaa barreeffamaa ergi
+Ayyaanni guddaan Oromiyaatti tokkummaan kabajamu maal jedhama,travel_suggestion,travel_suggestion,Ayyaanni guddaan Oromiyaatti tokkummaan kabajamu maal jedhama
+Asallaa keessaatti sochiiwwan hojjetamuu qaban maal fa’a yaada na keenni,travel_suggestion,travel_suggestion,Asallaa keessaatti sochiiwwan hojjetamuu qaban maal fa’a yaada na keenni
+Tajaajilli farda gulufsiisuu wanciitti ni kennamaa,travel_suggestion,travel_suggestion,Tajaajilli farda gulufsiisuu wanciitti ni kennamaa
+Oromiyaatti baaroota darban bakkeewwan Haalaan daawwataman naaf eeri ,travel_suggestion,travel_suggestion,Oromiyaatti baaroota darban bakkeewwan Haalaan daawwataman naaf eeri
+Bakkeewwaan daawwannaa Baalee keessa hangamtu jiru,travel_suggestion,travel_suggestion,Bakkeewwaan daawwannaa Baalee keessa hangamtu jiru
+Finfinneen magaalota Afrikaa biroo irraa maaliin Adda taati ,travel_suggestion,travel_suggestion,Finfinneen magaalota Afrikaa biroo irraa maaliin Adda taati
+Yeroon boqonnaa koo eessatti akkan dabarsu akkan qabu yaada na kennuu dandeessa,travel_suggestion,travel_suggestion,Yeroon boqonnaa koo eessatti akkan dabarsu akkan qabu yaada na kennuu dandeessa
+Oromiyaan Bakkeewwan guluffii Fardaaf mijaawoo ta'an qabdi jettee yaaddaa,travel_suggestion,travel_suggestion,Oromiyaan Bakkeewwan guluffii Fardaaf mijaawoo ta'an qabdi jettee yaaddaa
+Farfaannan amma kun toora taphaachistu yeroo kaadhanna keessatti akka galu goodhi,update_playlist,update_playlist,Farfaannan amma kun toora taphaachistu yeroo kaadhanna keessatti akka galu goodhi
+Maaloo kololaani kan jeedhu kan Hacaaluu Hundeessa toora taphachistuu koo keessatti dabali,update_playlist,update_playlist,Maaloo kololaani kan jeedhu kan Hacaaluu Hundeessa toora taphachistuu koo keessatti dabali
+Farfaanna Bilisee 'Urgooftu gaarii' jeedhu toora taphachistu koo keessatti na dabalu dandeessa,update_playlist,update_playlist,Farfaanna Bilisee 'Urgooftu gaarii' jeedhu toora taphachistu koo keessatti na dabalu dandeessa
+Situ naf waaqa' jedhu toora taphachistu galateffana koo keessatti hammachuu dandeessa,update_playlist,update_playlist,Situ naf waaqa' jedhu toora taphachistu galateffana koo keessatti hammachuu dandeessa
+Sirba banamee jiru kana toora taphaachistu qabsoo keessatti na dabalta maaloo,update_playlist,update_playlist,Sirba banamee jiru kana toora taphaachistu qabsoo keessatti na dabalta maaloo
+Sirbaa kana toora tphaachistu qabsoo koo keessatti na dabalu dandeessa,update_playlist,update_playlist,Sirbaa kana toora tphaachistu qabsoo koo keessatti na dabalu dandeessa
+"Maaloo farfannoota farafatoota gartuu magaala Naqaamte, kan na jaallateera jeedhu toora taphaachistu koo keessatti dabali",update_playlist,update_playlist,"Maaloo farfannoota farafatoota gartuu magaala Naqaamte, kan na jaallateera jeedhu toora taphaachistu koo keessatti dabali"
+Maaloo sirbaa kana toora taphachistu aadaa keessatti hamachisii,update_playlist,update_playlist,Maaloo sirbaa kana toora taphachistu aadaa keessatti hamachisii
+Maaloo Hoo'inni olaanaan oromiyaatti eessatti akka galmaaye naaf eeri,weather,weather,Maaloo Hoo'inni olaanaan oromiyaatti eessatti akka galmaaye naaf eeri
+Har'a bakka hojii deemuuf dibaabeen na barbaachisaa,weather,weather,Har'a bakka hojii deemuuf dibaabeen na barbaachisaa
+Magaalli asallaa hoo'i ykn qorri ishee maal fakkaata,weather,weather,Magaalli asallaa hoo'i ykn qorri ishee maal fakkaata
+Maaloo raaga haala qilleensa magaala jimmaa kan guyyaa borii naaf himi,weather,weather,Maaloo raaga haala qilleensa magaala jimmaa kan guyyaa borii naaf himi
+Qilleensa jimmaamoo kan Ambootu jireenyaaf mijataadha,weather,weather,Qilleensa jimmaamoo kan Ambootu jireenyaaf mijataadha
+Har'i duumessaye waan ta'eef bor ni rooba jettee tilmaamtaa,weather,weather,Har'i duumessaye waan ta'eef bor ni rooba jettee tilmaamtaa
+Kaleessa qilleensi akkam ture,weather,weather,Kaleessa qilleensi akkam ture
+Raagni haala qilleensa bor magaala harar maal fakkaata,weather,weather,Raagni haala qilleensa bor magaala harar maal fakkaata

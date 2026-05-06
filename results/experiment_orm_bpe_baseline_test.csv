@@ -1,0 +1,641 @@
+text,true,pred,tokens
+Mee dammaksituu silkii kootiin galgala kana saatii 2tti irbaata akkan nyaadhuuf na yaadachiisi,alarm,alarm,M ee_ dammaksituu_ sil kii_ kootiin_ galgala_ kana_ saatii_ 2tti_ irbaata_ akkan_ nyaadh uuf_ na_ yaadachiisi_
+Yaadachiiftuu silkii kootiin na kaasi boru galgala saatii 8tti ,alarm,alarm,Y aad ach ii f tuu_ sil kii_ kootiin_ na_ kaas i_ boru_ galgala_ saatii_ 8 tti_
+Maaloo silkii koo akka na dammaksitu godhi boru galgala saatii 8tti,alarm,alarm,Maaloo_ sil kii_ koo_ akka_ na_ dammaks itu_ godhi_ boru_ galgala_ saatii_ 8 tti_
+Maaloo akkan hin jeeqamneef dammaksituu koo dhoorki ,alarm,alarm,Maaloo_ akkan_ hin_ jee q am neef_ dammaksituu_ koo_ dh oor k i_
+Maaloo dammaksituu koo bilbila koo fayyadamuun boru ganama saatii 12tti guuti,alarm,alarm,Maaloo_ dammaksituu_ koo_ bilbila_ koo_ fayyadamuun_ boru_ ganama_ saatii_ 1 2tti_ guuti_
+Walgayi boru saatii 7tti qabnu irra akkan hin hafneef dammaksituu koo naaf guuti,alarm,alarm,Wal g ay i_ boru_ saatii_ 7tti_ qab nu_ irra_ akkan_ hin_ haf neef_ dammaksituu_ koo_ naaf_ guuti_
+Maaloo yaadachiistuu silkii koo ganama saatii 1tti naaf guutuun na deeggari,alarm,alarm,Maaloo_ yaadach iistuu_ sil kii_ koo_ ganama_ saatii_ 1 tti_ naaf_ guu tuun_ na_ dee g gar i_
+Maaloo dammaksituu bilbilaakoo ganama yeroo hundumaatti naaf guuti,alarm,alarm,Maaloo_ dammaksituu_ bilbil aa koo_ ganama_ yeroo_ hund um aatti_ naaf_ guuti_
+Akkan ani hin daganneef maaloo dammaksituu koo naaf guuti saatii 6tti,alarm,alarm,Akkan_ ani_ hin_ d ag ann eef_ maaloo_ dammaksituu_ koo_ naaf_ guuti_ saatii_ 6tti_
+Boru ganama dafee ka'uu waanin hin feeneef dammaksituu koo cufi,alarm,alarm,Bor u_ ganama_ daf ee_ ka' uu_ waanin_ hin_ f een eef_ dammaksituu_ koo_ cuf i_
+Maaloo kamisa dhufu ganama saatii 4tti fi guyyaa saatii 7tti dammaksituu naaf guuti,alarm,alarm,Maaloo_ kam isa_ dhufu_ ganama_ saatii_ 4tti_ fi_ guyyaa_ saatii_ 7tti_ dammaksituu_ naaf_ guuti_
+Maaloo boru yeroon gara hojii akkan deemuuf na dammaksi,alarm,alarm,Maaloo_ boru_ yeroon_ gara_ hojii_ akkan_ deemuuf_ na_ dammaks i_
+Maaloo yaadachistuu silkiikoo naaf guuti ganama saatii 4 fi guyyaa saatii 10tti,alarm,alarm,Maaloo_ yaad achis tuu_ sil k ii koo_ naaf_ guuti_ ganama_ saatii_ 4_ fi_ guyyaa_ saatii_ 10tti_
+Boru ganama saatii 4tti dammaksituu naaf guuti,alarm,alarm,Bor u_ ganama_ saatii_ 4tti_ dammaksituu_ naaf_ guuti_
+Dammaksituu koo saatii 12tti guutuu dhaan na gargaari,alarm,alarm,D amm aks ituu_ koo_ saatii_ 1 2tti_ guu tuu_ dh aan_ na_ gargaari_
+Gaafa wiixata ganamatti saatii 4tti walgayii waanin qabuuf na dammaksi dammaksituu kootiin,alarm,alarm,Gaafa_ w ii x ata_ gan am atti_ saatii_ 4tti_ walgayii_ waanin_ qabuuf_ na_ dammaks i_ dammaksituu_ kootiin_
+Maallaqni anii herrega baankii Gadaa koo keessa jiru baasii guyyaa dhaloota koo ni uwwisaa,balance,balance,Maal laqni_ an ii_ herrega_ baankii_ Gadaa_ koo_ keessa_ jiru_ baasii_ guyyaa_ dhal oota_ koo_ ni_ uww isaa_
+Beekuu nan dada'aa haftee herrega qusannoo kooti,balance,balance,B eek uu_ nan_ d ad a'aa_ haftee_ herrega_ qusannoo_ kooti_
+Haftee herrega baankii koo beekuu nan danda'aa,balance,balance,H af tee_ herrega_ baankii_ koo_ beek uu_ nan_ danda'aa_
+Maallaqa hangamtu jira herrega qussannoo koo irraa,balance,balance,Maallaqa_ hangam tu_ jira_ herrega_ qu ss annoo_ koo_ irraa_
+Maaloo ammaa kana haftee herrega cheekii koo keessa na beeksisi,balance,balance,Maaloo_ ammaa_ kana_ haftee_ herrega_ cheekii_ koo_ keessa_ na_ beeksisi_
+Maaloo haftee herrega baankii koo amma jiru naaf beeksisu dandessa,balance,balance,Maaloo_ haftee_ herrega_ baankii_ koo_ amma_ jiru_ naaf_ beeksis u_ dandessa_
+Hafteenn herrega baankii koo keessa jiru na beeksisuu dandeessaa,balance,balance,H af t een n_ herrega_ baankii_ koo_ keessa_ jiru_ na_ beeksis uu_ dandeessaa_
+Haftee herrega cheekii koo naaf ilaaluu dandeessa,balance,balance,H af tee_ herrega_ cheekii_ koo_ naaf_ ilaaluu_ dandeessa_
+Waliigala herrega baankii koo ammaa maal akka ta'e beekuu nan danda'aa,balance,balance,Wal ii gala_ herrega_ baankii_ koo_ ammaa_ maal_ akka_ ta'e_ beek uu_ nan_ danda'aa_
+Herrega qusannoo koo keessa maallaqa meeqa jira,balance,balance,Herrega_ qusannoo_ koo_ keessa_ maallaqa_ meeqa_ jira_
+Haftee herrega baankii Oromiyaa koo naaf ilaalte na beeksisuu dandeessa,balance,freeze_account,H af tee_ herrega_ baankii_ Oromiyaa_ koo_ naaf_ il aalt e_ na_ beeksis uu_ dandeessa_
+Maaloo Haftee herrega cheekii koo natti himii,balance,balance,Maaloo_ H af tee_ herrega_ cheekii_ koo_ natti_ himii_
+Riffeensa koo hojjetachuuf kan na gahu herregaa baankii koo Sinqee irraa nan qaba na ilaaluu dandeessa,balance,balance,R i ff eensa_ koo_ hojjet achuuf_ kan_ na_ gah u_ h erre gaa_ baankii_ koo_ Sinqee_ irraa_ nan_ qaba_ na_ ilaaluu_ dandeessa_
+Maallaqa meeqa akkan herrega baankii koo keessa qabu beekuu nan danda'aa,balance,balance,Maallaqa_ meeqa_ akkan_ herrega_ baankii_ koo_ keessa_ qabu_ beek uu_ nan_ danda'aa_
+Maaloo hafteen herrega baankii koo meeqa akka ta'e na beeksisuu dandeessa,balance,balance,Maaloo_ haf t een_ herrega_ baankii_ koo_ meeqa_ akka_ ta'e_ na_ beeksis uu_ dandeessa_
+Maaloo herrega baankii koo keessa nan qaba,balance,balance,Maaloo_ herrega_ baankii_ koo_ keessa_ nan_ qaba_
+Gatii safaariikoo moo kan EthioTele tu hedduu narra jira,bill_balance,spending_history,G atii_ s af aar ii koo_ moo_ kan_ E t h i o T el e_ tu_ h e dd uu_ narra_ jira_
+Hanga interneeta koo teelee maaloo naaf himimee,bill_balance,bill_balance,H an ga_ in ternee ta_ koo_ teel ee_ maaloo_ naaf_ himimee_
+Maaloo adaraa baasiin humna ibsaa koo kan warra ollaa hammammiin caala mee,bill_balance,bill_balance,Maaloo_ ad araa_ baas iin_ humna_ ibsaa_ koo_ kan_ w arra_ ol l aa_ hamm amm iin_ caala_ mee_
+Tajaajila fayyaa koo ji'a kana meeqan kanfala laata,bill_balance,bill_balance,Tajaajila_ f a yyaa_ koo_ ji'a_ kana_ meeqan_ kanf ala_ laata_
+Mana kiraa kan ji'a ammaaf isa dhufuu meeqan kanfala,bill_balance,bill_balance,Mana_ kiraa_ kan_ ji'a_ amm aaf_ isa_ dhuf uu_ meeqan_ kanf ala_
+Paaspoortii koo haaromsuuf meeqan baasuu qaba,bill_balance,international_visa,P aas p oor tii_ koo_ haar om s uuf_ meeqan_ baas uu_ qaba_
+Gatiin kanfaltii bishaanii koo kan ji'a lamaan darbee bakka tokkotti meeqa,bill_balance,bill_balance,Gatiin_ kanfaltii_ bishaanii_ koo_ kan_ ji'a_ l amaan_ darbee_ bakka_ tokko tti_ meeqa_
+Kanfaltiin tajaajila bishaanii koo meeqatu narratti hafe laata,bill_balance,bill_balance,Kan f al tiin_ tajaajila_ bishaanii_ koo_ meeq atu_ n arr atti_ hafe_ laata_
+Manni kiraa koo ji'aan meeqa turee,bill_balance,bill_balance,Manni_ kiraa_ koo_ ji' aan_ meeqa_ turee_
+Ji'a darbee kaardii teelee qofaaf meeqan baasee,bill_balance,spending_history,Ji'a_ darbee_ kaardii_ teel ee_ qof aaf_ meeqan_ baasee_
+Gatiin tajaajila geejjibaa koo baatii kanaa meeqa turee,bill_balance,bill_balance,Gatiin_ tajaajila_ gee jji baa_ koo_ baatii_ kanaa_ meeqa_ turee_
+Baasiin ani tajaajilaaf hin raawwanne jiraa laata,bill_balance,bill_balance,Baasiin_ ani_ tajaajil aaf_ hin_ raaww anne_ jiraa_ laata_
+Walumaa galatti hanga ammaatti kanfaltii tajaajila ani Teeleef baase meeqa ,bill_balance,bill_balance,Wal um aa_ galatti_ hanga_ amm aatti_ kanfaltii_ tajaajila_ ani_ Teel eef_ baase_ meeqa_
+kanfaltiin bishaanii koo kan waggaa darbee meeqa turee,bill_balance,bill_balance,kanfal tiin_ bishaanii_ koo_ kan_ waggaa_ darbee_ meeqa_ turee_
+Kanfaltiin bishaanii kan yeroo darbee hamma akka narratti hafe adaraa naaf himi,bill_balance,bill_balance,Kan f al tiin_ bishaanii_ kan_ yeroo_ darbee_ h amma_ akka_ n arr atti_ hafe_ ad araa_ naaf_ himi_
+Tajaaajila interneeta EthioTeelee moo kan safaarikoom naaf wayyaa,bill_balance,travel_notification,T aj aa aj il a_ in ternee ta_ E t h i o Teel ee_ moo_ kan_ s af aar i koom _ naaf_ w a yyaa_
+Gaafa Bitootessa 6 Finfinnee irraa gara Jimmaa kan balali'u barbaaduun na gargaari,book_flight,book_flight,Gaafa_ Bitootessa_ 6_ Finfinnee_ irraa_ gara_ Jimmaa_ kan_ bal al i'u_ barbaad uun_ na_ gargaari_
+Dhuma waggaa kanaatti boqonnaaf gara USA xiyyaara Itoopiyaan imalee galuun barbaada nan argadhaa,book_flight,book_flight,Dh uma_ waggaa_ kan aatti_ boqo n naaf_ gara_ U S A _ xiyyaara_ Itoop iyaan_ imal ee_ gal uun_ barbaada_ nan_ argadhaa_
+Jimaata dubaayi irraa ka'uun keeniyaa bulee finfinnee kan galu adaraa naaf qabi,book_flight,book_flight,J im aata_ d ubaayi_ irraa_ ka'uun_ keeniyaa_ bu l ee_ finfinnee_ kan_ galu_ ad araa_ naaf_ qabi_
+Balallii Dubaayi irraa Booleetti gara kaaba bahaan imalu Qr.4000 gaditti naaf barbaadi,book_flight,book_flight,Bal allii_ D ubaayi_ irraa_ B ool eetti_ gara_ k aab a_ bah aan_ imalu_ Qr. 4 000_ gad itti_ naaf_ barbaadi_
+Maaloo saatii meeqatti gatiin balallii akka Qr.300n hir'atu naaf eeri,book_flight,book_flight,Maaloo_ saatii_ meeq atti_ g atiin_ bal allii_ akka_ Qr. 3 00 n_ hir ' atu_ naaf_ eeri_
+Maaloo xiyyaara Itoopiyaa kan biyya keessaa Jimmaa gara Mattuu imalu Naaf kuti,book_flight,book_flight,Maaloo_ xiyyaara_ Itoopiyaa_ kan_ biyya_ keessaa_ Jimmaa_ gara_ M att uu_ imalu_ N aaf_ kuti_
+Gara boolee Qr. 6665 qofaan kkan imaluuf tikkeeta koo gaafa Sadaasa 2tti naaf kuti,book_flight,book_flight,Gara_ b oolee_ Qr._ 6 6 6 5_ qof aan_ kk an_ imaluuf_ t ikkee ta_ koo_ gaafa_ S ad aasa_ 2tti_ naaf_ kuti_
+Balallii biyya keessaa Jimma irraa gara Dasee Qr. 4000 gaditti soo naaf barbaadde adaraa,book_flight,book_flight,Bal allii_ biyya_ keessaa_ Jimma_ irraa_ gara_ D as ee_ Qr._ 4 000_ gad itti_ soo_ naaf_ barbaa dd e_ ad araa_
+Maaloo tikkeeta balallii Jimma irraa gara Booraana naaf kutuu dandeessaa,book_flight,book_flight,Maaloo_ t ikkee ta_ bal allii_ Jimma_ irraa_ gara_ Boo r aana_ naaf_ ku tuu_ dandeessaa_
+Mee gaafa Eebla 3tti Jimmaa gara booranaa kan balali'u naaf kuti ,book_flight,book_flight,M ee_ gaafa_ Ee bla_ 3tti_ Jimmaa_ gara_ boo r anaa_ kan_ bal al i'u_ naaf_ kuti_
+Maaloo Mudde 29tti buufata boolee idil addunyaa irraa gara Buufata Dirree dawaa idila addunyaati naaf qabi,book_flight,book_flight,Maaloo_ Mudde_ 2 9tti_ buu f ata_ b oolee_ i dil _ add u ny aa_ irraa_ gara_ B uuf ata_ Dirree_ dawaa_ i dil a_ add u ny aati_ naaf_ qabi_
+Imalakoo waxabajjii kana gara Taanzaaniyaatti godhuuf xiyyaara Itoopiyaa naaf qabi,book_flight,book_flight,Imalakoo_ w ax ab ajjii_ kana_ gara_ Taanzaan iyaatti_ godhuuf_ xiyyaara_ Itoopiyaa_ naaf_ qabi_
+Imala kalattii tokkoo Finfinnee irraa gara Niyoorka balali'u naaf Barbaadi gaafa Sadaasa 7,book_flight,book_flight,Imala_ kal att ii_ tokkoo_ Finfinnee_ irraa_ gara_ N iy oor ka_ bal al i'u_ naaf_ Bar baa d i_ gaafa_ S ad aasa_ 7_
+Wiixata Boolee irraa ka'ee gaafa jimaataa kan booleetti deebi'u naaf barbaadi,book_flight,book_flight,W ii x ata_ B oolee_ irraa_ ka' ee_ gaafa_ jim aataa_ kan_ b ool eetti_ dee b i'u_ naaf_ barbaadi_
+Gaafa Fulbaana 10tti Qr.4500 nin Finfinnee irraa gara Dambi doolloo bararuun barbaada,book_flight,book_flight,Gaafa_ Fulbaana_ 10tti_ Qr. 4 5 00_ n in_ Finfinnee_ irraa_ gara_ D ambi_ dool l oo_ bar ar uun_ barbaada_
+Baha lixaan gara Ameerikaatti xiyyaara itoopiyaa balali'u naaf kuti,book_flight,book_flight,B ah a_ l ix aan_ gara_ Amee rikaatti_ xiyyaara_ it oo p iyaa_ bal al i'u_ naaf_ kuti_
+Walloo kamisee waanin deemuuf anaafi jaalallee koof hoteela mijatu naaf qabi Kamisa dhufutti,book_hotel,book_hotel,W all oo_ kam isee_ waanin_ deemuuf_ an aaf i_ jaalallee_ koof_ hoteela_ mij atu_ naaf_ qabi_ K am isa_ dhuf utti_
+Adaraa Hoteela Nyaata adaa oromoo dhiheessuun beekamu natti himi,book_hotel,meal_suggestion,Adaraa_ Hoteela_ Nyaata_ ad aa_ oromoo_ dhih eess uun_ beek amu_ natti_ himi_
+Haramayaatti hotteelli nyaata aadaa biyya biraa dhiheessu jiraa,book_hotel,weather,Har am ay aatti_ ho tt eel li_ nyaata_ aadaa_ biyya_ bir aa_ dhih eessu_ jiraa_
+Maaloo hoteela badhaafamee jiru gaafa 6tti naaf qabi shaashamanneedhaa,book_hotel,book_hotel,Maaloo_ hoteela_ b adh aaf amee_ jiru_ gaafa_ 6tti_ naaf_ qabi_ sh aashamann ee dhaa_
+Kilaasii gaarii kan dubbisuuf mijatu naaf qabi Magaala Jimaatii,book_hotel,book_hotel,K il aas ii_ gaarii_ kan_ dubbis uuf_ mij atu_ naaf_ qabi_ Magaala_ J im aatii_
+Turtiikoo Fulbaana 6 hanga 10 niif magaala shashamaneetti hoteela gaarii naaf qabi,book_hotel,book_hotel,Tur t ii koo_ Fulbaana_ 6_ hanga_ 10_ n iif_ magaala_ sh ash am an eetti_ hoteela_ gaarii_ naaf_ qabi_
+Maaloo magaala finfinneetii hoteela gatii gadi aanaa gaafa jimaataatti naaf qabi ,book_hotel,book_hotel,Maaloo_ magaala_ finfinn ee tii_ hoteela_ g atii_ gadi_ aanaa_ gaafa_ jim aat aatti_ naaf_ qabi_
+Mana ciisichaa gaarii kan ta'e gaafa Eebla 8tti magaala Yaabellootti naaf qabi,book_hotel,book_hotel,Mana_ c iis ichaa_ gaarii_ kan_ ta'e_ gaafa_ Ee bla_ 8 tti_ magaala_ Y aab ell ootti_ naaf_ qabi_
+Turtii koo magaala bishooftuuf hoteela tajaajila nyaata qurtimmii dhiheessan naaf eeri,book_hotel,book_hotel,Tur tii_ koo_ magaala_ bish oof tuuf_ hoteela_ tajaajila_ nyaata_ q ur t imm ii_ dhih eess an_ naaf_ eeri_
+Hoteela gatiin isaa gadi aanaa magaala Bishooftuutii naaf barbaadi gaafa Eebla 4tti,book_hotel,book_hotel,Hoteela_ g atiin_ isaa_ gadi_ aanaa_ magaala_ B ish oof t uu tii_ naaf_ barbaadi_ gaafa_ Ee bla_ 4tti_
+Turtii koo magaala shaambuutti godhuuf hoteela bareedaa naaf filadhu,book_hotel,book_hotel,Tur tii_ koo_ magaala_ sh aam buu tti_ godhuuf_ hoteela_ baree daa_ naaf_ fil adhu_
+Magaala walisootii gaafa Guraandhala 3 hanga 7tti hoteela mijataa naaf qabi,book_hotel,book_hotel,Magaala_ wal is oot ii_ gaafa_ G uraan dhala_ 3_ hanga_ 7tti_ hoteela_ mij ataa_ naaf_ qabi_
+Maaloo Hoteela naafileet adamaatti gaafa fulbaana 5 hanga 10tti naaf qabi,book_hotel,book_hotel,Maaloo_ Hoteela_ n aaf ileet _ ad am aatti_ gaafa_ fulbaana_ 5_ hanga_ 10tti_ naaf_ qabi_
+Oromiyaatti magaalli hoteelota bebbeekamoon beekamtu kami ,book_hotel,travel_suggestion,Oromiyaatti_ magaal li_ ho teel ota_ b e b beek am oon_ beek am tu_ kami_
+Mudde 7 hanga Amajjii 23tti boqonnaaf gara bishooftuu waanin deemuuf hoteela gaarii naaf qabi,book_hotel,book_hotel,Mudde_ 7_ hanga_ Amajjii_ 2 3tti_ boqo n naaf_ gara_ bish oof tuu_ waanin_ deemuuf_ hoteela_ gaarii_ naaf_ qabi_
+Finfinneetti Hoteelli nyaanni aadaa qofti itti argamu naaf barbaadi mee ,book_hotel,book_hotel,Finfinn eetti_ Ho teelli_ ny aanni_ aadaa_ qof ti_ itti_ argamu_ naaf_ barbaadi_ mee_
+Afeerra irbaata dilbataa dhufu Boontuu waliini kalandari kootti dabalu dandeessa,calendar_update,calendar_update,Af eer ra_ irbaata_ dil b ataa_ dhufu_ Boon tuu_ walii ni_ kalandari_ kootti_ dabalu_ dandeessa_
+Kalaandari koo torbeen dhufu bilisa akka ta'u naf godhii,calendar_update,calendar_update,Kal aandar i_ koo_ t or bee n_ dhufu_ bil isa_ akka_ ta'u_ naf_ godhii_
+Maaloo waamicha koo Faayan waliin Hagayya 30tti  kalaandarii koo irraa haquu dandeessaa,calendar_update,calendar_update,Maaloo_ waam ich a_ koo_ F aay an_ waliin_ H ag ayy a_ 30tti_ kalaandarii_ koo_ irraa_ haquu_ dandeessaa_
+Beellama mana yaala ani Jimaataf beellame ittuma fufte haqu dandessa,calendar_update,cancel_reservation,B eel lama_ mana_ y aala_ ani_ J im aataf_ beel l ame_ itt uma_ fuf te_ haqu_ dandessa_
+ Beellama guyyaa 3ffaa kalaandarii koo irraa hundaasa na qulqulleessu dandeessa,calendar_update,calendar_update,B eel lama_ guyyaa_ 3 ff aa_ kalaandarii_ koo_ irraa_ hund aasa_ na_ qulqull eessu_ dandeessa_
+Maaloo ji'a kanaf kalandarii koo bilisa akka naf gootuun barbada,calendar_update,calendar_update,Maaloo_ ji'a_ kanaf_ kalandarii_ koo_ bil isa_ akka_ naf_ g oot uun_ barbada_
+Maaloo imaala koo guyyaa roobitti imala gabaa deemu dabali,calendar_update,calendar_update,Maaloo_ im aala_ koo_ guyyaa_ roob itti_ imala_ gab aa_ deemu_ dabali_
+Maaloo sagantaa paartii maatii Amajjii 12 sagantaa koo keessaa haqi.,calendar_update,calendar_update,Maaloo_ s agan taa_ p aar tii_ maatii_ Amajjii_ 1 2_ s agan taa_ koo_ keessaa_ haq i._
+Kalandarii koo irraa bellama imala tuurizimii haqu dandeessa,calendar_update,calendar_update,Kal andar ii_ koo_ irraa_ b el lama_ imala_ t uur iz im ii_ haqu_ dandeessa_
+"""Kalaadarii kootti sagantaa """"Guyyaa dhaloota Baabbe """" jeedhu naf dabalu dandessa""",calendar_update,calendar_update,""" Kal aad ar ii_ kootti_ s agan taa_ """" Guyyaa_ dhal oota_ B aab b e_ """"_ jeedhu_ naf_ dabalu_ dand ess a ""_"
+"Affeerra guyyaa dhaloota Guraandhala 10, 2024tti kaalaandarii koo irraa akka haqamu nan barbaada, maaloo.",calendar_update,calendar_update,"A ff eer ra_ guyyaa_ dhal oota_ G uraan dhala_ 10 ,_ 202 4tti_ kaalaandarii_ koo_ irraa_ akka_ haq amu_ nan_ barbaada,_ maal oo ._"
+Ebla 10f beellamni akka hin jirre mirkaneessuu dandeessa,calendar_update,calendar_update,E bla_ 10 f_ beel lam ni_ akka_ hin_ j irre_ mirkaneessuu_ dandeessa_
+Afeerra koo Muddee 5ffaa kalaandarii koo irraa na balleesuu dandeessa,calendar_update,calendar_update,Af eer ra_ koo_ M uddee_ 5 ff aa_ kalaandarii_ koo_ irraa_ na_ ball ees uu_ dandeessa_
+Maaloo beellama walgahii torban dhufuu kalaandarii koo irratti dabali,calendar_update,calendar_update,Maaloo_ beel lama_ walg ah ii_ torban_ dhuf uu_ kalaandarii_ koo_ irratti_ dabali_
+Bellama affeerra laqanaf Leensa wajiinif kamisaa dhufu gaafa 3  kalandari koo irraatti qabadhe haquu dandeessa,calendar_update,calendar_update,B el lama_ aff eer ra_ laq anaf_ L eensa_ w aj iin if_ kam isaa_ dhufu_ gaafa_ 3_ kalandari_ koo_ irraatti_ qabadhe_ haquu_ dandeessa_
+Utaalcha kalandari kootti dabaluuf akkamittan bishaan daakuu balleessu danda'a,calendar_update,calendar_update,U t aal ch a_ kalandari_ kootti_ dabal uuf_ akkamittan_ bishaan_ d aak uu_ ball eessu_ danda'a_
+Nyaata mana nyaata Harmeeti sa'aati 12:25f naf qabame haqu dandeessa,cancel_reservation,confirm_reservation,Nyaata_ mana_ nyaata_ Harmee ti_ sa'aati_ 12 : 2 5 f_ naf_ qabame_ haqu_ dandeessa_
+Hoteela Haayyuuti teessoon nama 5f qabe na hin barbachisuti haqi maaloo,cancel_reservation,cancel_reservation,Hoteela_ H aa yy uuti_ teess oon_ nama_ 5 f_ qabe_ na_ hin_ barbachis u ti_ haqi_ maaloo_
+Bakka ani qabadhe sagantaa keessa gatuu dandeessaa maaloo,cancel_reservation,cancel_reservation,Bakka_ ani_ qabadhe_ s agan taa_ keessa_ g at uu_ dandeessaa_ maaloo_
+Hoteela Ijoo keessatti bakkan laaqana Urgeef akka qabu godhe haqi maaloo,cancel_reservation,cancel_reservation,Hoteela_ I j oo_ keessatti_ bakkan_ laaq ana_ U r g eef_ akka_ qabu_ godhe_ haqi_ maaloo_
+Ajaajan mana nyaata Kaakudha irbaataf qabu haqi maaloo,cancel_reservation,cancel_reservation,Ajaaj an_ mana_ nyaata_ Kaak u dha_ irbaataf_ qabu_ haqi_ maaloo_
+Hoteela Ijooti nyaatan Sifaanif qabe akkamittan haqa,cancel_reservation,cancel_reservation,Hoteela_ I j oot i_ ny aatan_ S if aan if_ qabe_ akkamittan_ haq a_
+Kanan ajaajadhe ture akkamittan haqu danda'aa,cancel_reservation,cancel_reservation,Kan an_ ajaajadhe_ ture_ akkamittan_ haqu_ danda'aa_
+Maaloo  har'aa Laaqanaf kanan ajaajadhee akkan haquuf na gargaari,cancel_reservation,cancel_reservation,Maaloo_ har 'aa_ L aaq anaf_ kanan_ ajaaj adhee_ akkan_ haq uuf_ na_ gargaari_
+Bakkan Caaltuuf hotela Milkoomi qabe na barbachisu haqi,cancel_reservation,cancel_reservation,B akkan_ C aalt uuf_ ho t el a_ Milkoom i_ qabe_ na_ barbachis u_ haqi_
+Mana nyaata Lakkuudha sa'aati 4WDtti ajaajan kewwaadhe akka hafu goochu dandessa,cancel_reservation,confirm_reservation,Mana_ nyaata_ L akk uudha_ sa'aati_ 4 WDtti_ ajaaj an_ k e ww aadh e_ akka_ haf u_ goo chu_ dandessa_
+Maaloo Nyaatan Lataaf Hoteela Milkoomiti qabe sana haquf na gargari,cancel_reservation,cancel_reservation,Maaloo_ Nyaatan_ L at aaf_ Hoteela_ Milkoom iti_ qabe_ sana_ haq uf_ na_ gargari_
+Irbaatan mana nyaata Michuudha wixaata galgaalaf ajaajadhe ture akka haqamuu gochuu dandeessa,cancel_reservation,cancel_reservation,Irb aatan_ mana_ nyaata_ Michuudha_ w ix aata_ gal g aal af_ ajaajadhe_ ture_ akka_ haq amuu_ gochuu_ dandeessa_
+Nyaatan sa'aati 2: 45f mana nyaata Michuuti qabadhe haqu dandeessa,cancel_reservation,cancel_reservation,Nyaatan_ sa'aati_ 2 : _ 4 5 f_ mana_ nyaata_ Mich uuti_ qabadhe_ haqu_ dandeessa_
+Bakkan namoota 5f mana nyaata Kaakuuti qabae sana akka haqamu godhi,cancel_reservation,cancel_reservation,B akkan_ nam oota_ 5 f_ mana_ nyaata_ Kaak uuti_ qab a e_ sana_ akka_ haq amu_ godhi_
+Akkamittin nyaata Seenaaf mana nyaata Kaakuutt  qabe haquu danda'a,cancel_reservation,cancel_reservation,Akkam ittin_ nyaata_ S ee naaf_ mana_ nyaata_ Kaak uu tt _ qabe_ haquu_ danda'a_
+Ajaaja koo akka haquuf gaafachuu nan danda'aa,cancel_reservation,cancel_reservation,Ajaaja_ koo_ akka_ haq uuf_ gaaf achuu_ nan_ danda'aa_
+Waxabajji 5-12ttii buufata xiyyaarra Dirre Dawwa keessaa konkolaata kireffachu nan danda'aa,car_rental,car_rental,W ax ab aj j i_ 5 - 12 ttii_ buu f ata_ x iyy aar ra_ D irre_ D aww a_ keessaa_ konkolaata_ kir e ff achu_ nan_ danda'aa_
+Buufata xiyyaaraa idil-addunyaa boolee keessaa Amajjii 2-10tti kireeffannaa konkolaataa koo na mirkanesssi,car_rental,car_rental,B uuf ata_ x iyy aar aa_ i dil - add u ny aa_ b oolee_ keessaa_ Amajjii_ 2 - 10tti_ kireeff annaa_ konkolaataa_ koo_ na_ mirkaness si_
+Bishooftu keessaatti konkolaata akkan kireeffadhuf na gargari,car_rental,car_rental,B ish oof tu_ keessaatti_ konkolaata_ akkan_ kireeff adh uf_ na_ gargari_
+Amboo keessa konkolaata 5/1 - 5/15tt jira,car_rental,car_rental,Amboo_ keessa_ konkolaata_ 5 / 1_ - _ 5 / 1 5 tt _ jira_
+Guraandhala 5 hanga 10f konkolaata kireeffamu Finfinnee keessa nan argadhaa,car_rental,car_rental,G uraan dhala_ 5_ hanga_ 10 f_ konkolaata_ kireeffamu_ Finfinnee_ keessa_ nan_ argadhaa_
+Torban dhufuuf konkolaataan kireeffamuu gaarii gara buufata xiyyaaraa Dambii Dolloo gessuu jira,car_rental,car_rental,Torb an_ dhuf uuf_ konkol aat aan_ kireeff amuu_ gaarii_ gara_ buu f ata_ x iyy aar aa_ D amb ii_ D ol l oo_ g ess uu_ jira_
+Beddelle keessatti konkolaata kireeffachuf na qajeelchu dandeessa,car_rental,car_rental,B e dd ell e_ keessatti_ konkolaata_ kireeff ach uf_ na_ qajeel chu_ dandeessa_
+Konkolaatan Toyota kan yeroo Amajji 5 hanga 9 giddutti kireffamu Wallaggaa Naqamtee keessa jira,car_rental,car_rental,Konkol aatan_ T o y ota_ kan_ yeroo_ Am aj j i_ 5_ hanga_ 9_ gidd utti_ kir e ff amu_ W all aggaa_ Naqamtee_ keessa_ jira_
+Ji'a dhufuuf konkolaataa eessatti kireeffachuu danda'a Oromiyaa keessatti,car_rental,car_rental,Ji'a_ dhuf uuf_ konkolaataa_ eessatti_ kireeff achuu_ danda'a_ Oromiyaa_ keessatti_
+"Guraandhala 11 hanga Guraandhala 13 gidduutti Oromiyaa, Adaama keessatti konkolaataa Toyota kireeffamuu na barbadi",car_rental,car_rental,"G uraan dhala_ 1 1_ hanga_ G uraan dhala_ 1 3_ gidd uutti_ Oromiy aa ,_ Adaam a_ keessatti_ konkolaataa_ T o y ota_ kireeff amuu_ na_ barbad i_"
+Maaloo konkolaata kireeffamu naf barbadii,car_rental,car_rental,Maaloo_ konkolaata_ kireeffamu_ naf_ barbad ii_
+Fulbaana 12 hanga fulbaana 15tti kan kireeffamu konkoolata suuzukii  Naqamtee keessa nan argaadha,car_rental,car_rental,Fulbaana_ 1 2_ hanga_ fulbaana_ 1 5tti_ kan_ kireeffamu_ ko nkoo lata_ s uuz u kii_ Naqamtee_ keessa_ nan_ arg aadha_
+Akkaata kamin konkolaatan kirrefaama Finfinee keessati,car_rental,car_rental,Akk aata_ kamin_ konkol aatan_ k irr e f aama_ Finfin ee_ keess ati_
+Shaashamneedha konkolaata akkan kireeffadhuf na gargaruu dandeessa,car_rental,car_rental,Sh aash am nee dha_ konkolaata_ akkan_ kireeff adh uf_ na_ gargaruu_ dandeessa_
+Oromiyaa keessaa bakka meeqan konkolaata kireeffachun naf eeyyamama,car_rental,car_rental,Oromiyaa_ keessaa_ bakka_ meeqan_ konkolaata_ kireeff achun_ naf_ eeyy am ama_
+Dhaabatni Wixaata hanga jimaataf konkolaata kireessu Adaama keessa jira,car_rental,car_rental,Dh aab at ni_ W ix aata_ hanga_ jim aataf_ konkolaata_ kir eessu_ Adaam a_ keessa_ jira_
+Sadaasa 3 sa'aatti 4WDf bakkan qabadhe naf raggasisu dandeessa,confirm_reservation,confirm_reservation,S ad aasa_ 3_ sa'aatti_ 4 WD f_ bakkan_ qabadhe_ naf_ r agg a sis u_ dandeessa_
+Maaloo Wixaata dhufu sa'aatti 10WBttii bakkan qabadhe naf mirkaneessi,confirm_reservation,confirm_reservation,Maaloo_ W ix aata_ dhufu_ sa'aatti_ 10 WB ttii_ bakkan_ qabadhe_ naf_ mirkaneessi_
+Bakkan Burqaaf mana nyaata Kaakuuti qabe akka mirkaneessan goodhi,confirm_reservation,confirm_reservation,B akkan_ B ur q aaf_ mana_ nyaata_ Kaak uuti_ qabe_ akka_ mirkaneess an_ goodh i_
+Akkamittan ajaaja koo Gammachuuf mana nyaata Kaakuuti qabu mirkaneessa,confirm_reservation,confirm_reservation,Akkamittan_ ajaaja_ koo_ G amm achuuf_ mana_ nyaata_ Kaak uuti_ qabu_ mirkan eessa_
+Sa'aati 5 WDttii hoteela Ijoodha ajaaja akkan qabu naf mirkaneessu dandeessa,confirm_reservation,confirm_reservation,Sa' aati_ 5_ WD ttii_ hoteela_ I j oo dha_ ajaaja_ akkan_ qabu_ naf_ mirkaneessu_ dandeessa_
+Hoteela Milkoom keessatti Sadaasa 9 sa'aatti 9tti bakka qabachu fi dhiisuu ikoo mirkaneessuuf na gargarii ,confirm_reservation,confirm_reservation,Hoteela_ Milkoom _ keessatti_ S ad aasa_ 9_ sa'aatti_ 9tti_ bakka_ qabachu_ fi_ dh iis uu_ i koo_ mirkaneess uuf_ na_ gargarii_
+Fulbaana 10 sa'aatti 9 WBf keennadhe sagantaa amma keessaa akka jira,confirm_reservation,confirm_reservation,Fulbaana_ 10_ sa'aatti_ 9_ WB f_ keenn adhe_ s agan taa_ amma_ keessaa_ akka_ jira_
+Ajaajan sa'aatti 9 WDttii qabu kamiyyuu ilaaltee na mirkaneessu dandeessa,confirm_reservation,confirm_reservation,Ajaaj an_ sa'aatti_ 9_ WD ttii_ qabu_ kam iyy uu_ il aalt ee_ na_ mirkaneessu_ dandeessa_
+Maaloo Waxabajjii 23 sa'aatti 7tti bakkan qabadhe akka mirkaneessitun barbada,confirm_reservation,confirm_reservation,Maaloo_ W ax ab ajjii_ 2 3_ sa'aatti_ 7tti_ bakkan_ qabadhe_ akka_ mirkaneess it un_ barbada_
+Keennaf sa'aatii 7 WDtti  ajaajnii koo mirkanaa'uu isaa mirkaneessuu dandeessa,confirm_reservation,confirm_reservation,Keen naf_ sa'aatii_ 7_ WDtti_ ajaaj n ii_ koo_ mirkan aa' uu_ isaa_ mirkaneessuu_ dandeessa_
+Mana nyaata Kaakuuti kanan ajaajadhe irraa deebin yeroo sadi mirkaneesu dandeessaa,confirm_reservation,confirm_reservation,Mana_ nyaata_ Kaak uuti_ kanan_ ajaajadhe_ irraa_ dee b in_ yeroo_ sad i_ mirkan ees u_ dandeessaa_
+Ajaajni koo sa'aatti 4 WDtti mana nyaata magaala keenyaa keessaatti fuudhatama qaba,confirm_reservation,confirm_reservation,Ajaaj ni_ koo_ sa'aatti_ 4_ WDtti_ mana_ nyaata_ magaala_ k eenyaa_ keessaatti_ f uudh at ama_ qaba_
+Bakka Abboomaan Sa'aati 12 WBttii qabate mirkaneessifi,confirm_reservation,confirm_reservation,Bakka_ A b boo maan_ Sa' aati_ 1 2_ WB ttii_ qab at e_ mirkaneess i fi_
+Hoteela IIjooti bakka Seenaaf qabe mirkanessu nan danda'aa,confirm_reservation,cancel_reservation,Hoteela_ I I j oot i_ bakka_ S ee naaf_ qabe_ mirkaness u_ nan_ danda'aa_
+Ajaajan Abdiif Mana nyaata Kaakuutti keenne sana mirkaneessu dandeessa,confirm_reservation,confirm_reservation,Ajaaj an_ A b d iif_ Mana_ nyaata_ Kaak uutti_ keen ne_ sana_ mirkaneessu_ dandeessa_
+Mana nyaata Kaakuudha Sanyiin ajaaja akka qabu mirkaneessu dandeessaa,confirm_reservation,confirm_reservation,Mana_ nyaata_ Kaak uudha_ S an y iin_ ajaaja_ akka_ qabu_ mirkaneessu_ dandeessaa_
+Dhadhaa baksuuf yeroo hangam namatti fudhata,cook_time,cook_time,Dh adhaa_ b aks uuf_ yeroo_ hangam_ nam atti_ fudhata_
+Ganama hanqaaquu  nyaadhee deemuuf saatii meeqaan hirribaa ka'u,cook_time,cook_time,Gan ama_ han q aaq uu_ nyaadh ee_ deemuuf_ saatii_ meeqaan_ h irr ibaa_ ka' u_
+Cororsaan daqiiqaa meeqa fudhata bilchaachuuf ,cook_time,cook_time,Coror saan_ d aqiiqaa_ meeqa_ fudhata_ bilch aach uuf_
+Aannan Quluu tokko itichuuf yeroo hangamii na gaafata,cook_time,cook_time,A ann an_ Q ul uu_ tokko_ it ich uuf_ yeroo_ hangamii_ na_ gaaf ata_
+Cuumboo qopheessuun qorii qopheessuu caala yeroo hangamii fudhata,cook_time,cook_time,Cuumboo_ qopheessuun_ qor ii_ qopheess uu_ caala_ yeroo_ hangamii_ fudhata_
+Cuukkoo qopheessuuf saatii baayyeen eegaa,cook_time,cook_time,Cuukk oo_ qopheessuuf_ saatii_ baa yy een_ ee gaa_
+Maaloo cororsaa qopheessuuf daqiiqaa meeqa akka na barbaachisu naaf eeri,cook_time,cook_time,Maaloo_ c oror saa_ qopheessuuf_ d aqiiqaa_ meeqa_ akka_ na_ barbaachisu_ naaf_ eeri_
+Marqaa mo bunaqalaa qopheessuutu yeroo hedduu fudhata,cook_time,cook_time,Mar qaa_ m o_ b un aq alaa_ qopheess uu tu_ yeroo_ h e dd uu_ fudhata_
+Aannan hangamitti ittituu danda'a maaloo,cook_time,cook_time,A ann an_ hangam itti_ itt ituu_ danda'a_ maaloo_
+Cororsaa qopheessuuf Istoofii humna akkamii qabachuun qaba,cook_time,ingredients_list,Coror saa_ qopheessuuf_ I s too f ii_ humna_ akkamii_ qab achuun_ qaba_
+Maxinoon saatii meeqatti bilchaata,cook_time,cook_time,M ax in oon_ saatii_ meeq atti_ bilch aata_
+Cuumboo qopheessuuf yeroo hangamii natti fudhata,cook_time,cook_time,Cuumboo_ qopheessuuf_ yeroo_ hangamii_ natti_ fudhata_
+Dhadhaa baksuun yeroo hedduu natti fudhachuu ni danda'aa,cook_time,cook_time,Dh adhaa_ b aks uun_ yeroo_ h e dd uu_ natti_ fudh achuu_ ni_ danda'aa_
+Cororsaa moo caccabsaa qopheessuutu irra nama tursiisa,cook_time,restaurant_reviews,Coror saa_ moo_ c accab saa_ qopheess uu tu_ irra_ nama_ tur siisa_
+Barakaa bunaa danfisuun daqiiqaa meeqa fudhata,cook_time,cook_time,Bar ak aa_ b un aa_ danfis uun_ d aqiiqaa_ meeqa_ fudhata_
+Daabboo tolchuun yeroo hangamii namatti fudhata,cook_time,cook_time,D aab boo_ tolch uun_ yeroo_ hangamii_ nam atti_ fudhata_
+Qr.800 doolaara Ameerikaa meeqa bituun danda'a,exchange_rate,exchange_rate,Qr. 8 00_ dool aara_ Ameerikaa_ meeqa_ bit uun_ danda'a_
+Maaloo haamma qarshii Itoopiyaa gara Paawundii Ijiptitti naaf deebisi,exchange_rate,exchange_rate,Maaloo_ h aam ma_ qarshii_ Itoopiyaa_ gara_ P aaw un dii_ I ji p t itti_ naaf_ deebis i_
+Shilingii Keeniyaa gara Qarshii Itoopiyaatti naaf deebisi,exchange_rate,exchange_rate,Sh il ingii_ Keeniyaa_ gara_ Qarshii_ Itoopiyaatti_ naaf_ deebis i_
+Maaloo Alibaabaa irraa saatii harkaa Doolaara Ameerikaa 200 ta'e Qarshii Itoopiyaan naaf biti,exchange_rate,exchange_rate,Maaloo_ A l i baa baa_ irraa_ saatii_ har k aa_ Dool aara_ Ameerikaa_ 2 00_ ta'e_ Qarshii_ Itoop iyaan_ naaf_ bit i_
+Maaloo Kanaadaa irraa 600$ gara Itoopiyaatti yoon erge Qarshii meeqa naaf ta'a,exchange_rate,exchange_rate,Maaloo_ Kanaadaa_ irraa_ 6 00 $ _ gara_ Itoopiyaatti_ yoon_ erg e_ Qarshii_ meeqa_ naaf_ ta'a_
+Qr.800 doolaara Awustiraaliyaatti meeqa ta'a,exchange_rate,exchange_rate,Qr. 8 00_ dool aara_ Aw u s t ir aal iyaatti_ meeqa_ ta'a_
+Doolaara 600 Osoon baankii Oromiyaa kaawwadhee meeqa naaf ta'a Qarshiitti,exchange_rate,exchange_rate,Dool aara_ 6 00_ Osoon_ baankii_ Oromiyaa_ k aaww adhee_ meeqa_ naaf_ ta'a_ Q arsh iitti_
+Maaloo Qarshii Itoopiyaa 10 gara dolaara kanaadaa fi dolaara ameerikaatti naaf shallagi,exchange_rate,exchange_rate,Maaloo_ Qarshii_ Itoopiyaa_ 10_ gara_ d ol aara_ kan aadaa_ fi_ d ol aara_ ameerik aatti_ naaf_ sh all ag i_
+Maaloo Qr.6000 Shilingii keeniyaa meeqa ta'a,exchange_rate,exchange_rate,Maaloo_ Qr. 6 000_ Sh il ingii_ keeniyaa_ meeqa_ ta'a_
+Maaloo hamma Qarshii Itoopiyaa gara Yuuroo tti baruun barbaada,exchange_rate,exchange_rate,Maaloo_ h amma_ Qarshii_ Itoopiyaa_ gara_ Y uur oo_ tti_ bar uun_ barbaada_
+Doolaarri Awustiraaliyaa 70 Qarshii meeqa ta'a,exchange_rate,exchange_rate,Dool aar r i_ Aw u s t ir aal iyaa_ 7 0_ Qarshii_ meeqa_ ta'a_
+Doolaarri kanaadaa 1000 Qarshii Itoopiyaa meeqa,exchange_rate,exchange_rate,Dool aar r i_ kan aadaa_ 1 000_ Qarshii_ Itoopiyaa_ meeqa_
+Gatiin jijjiirraa Qarshii Itoopiyaa fi Dolaara kanaadaa gidduu jiru meeqa ,exchange_rate,exchange_rate,Gatiin_ ji jji irraa_ Qarshii_ Itoopiyaa_ fi_ D ol aara_ kan aadaa_ gidd uu_ jiru_ meeqa_
+Dinnaarii liibiiyaa tokko Qarshii Itoopiyaatti meeqa baasa,exchange_rate,exchange_rate,D in n aar ii_ l ii b ii y aa_ tokko_ Qarshii_ Itoopiyaatti_ meeqa_ baa sa_
+Maaloo doolaarri gara qarshii Itoophiyaatti meeqaan jijjiirama,exchange_rate,exchange_rate,Maaloo_ dool aar r i_ gara_ qarshii_ Itooph iyaatti_ meeqaan_ jijjiir ama_
+Doolaara 788 Qarshii Itoopiyaatti naaf deebisi,exchange_rate,exchange_rate,Dool aara_ 7 8 8_ Qarshii_ Itoopiyaatti_ naaf_ deebis i_
+Cuumboon Waggaa tokkoof Qorrisiituu keessa turuu ni danda'aa,food_last,food_last,Cuum boon_ W aggaa_ tokk oof_ Qor r is ii tuu_ keessa_ turuu_ ni_ danda'aa_
+Torban tokkoof marqaa tursiistuu keessa fuudhee fayyadamuu nan danda''aa,food_last,food_last,Torb an_ tokk oof_ mar qaa_ tursiis tuu_ keessa_ f uudh ee_ fayyadam uu_ nan_ danda' 'aa_
+Guyyaa dhaloota koo torbee dhufu kabajuuf Baaduu kana tursiisuu nan danda'aa,food_last,food_last,Guyyaa_ dhal oota_ koo_ torbee_ dhufu_ k ab aj uuf_ Baad uu_ kana_ tursiis uu_ nan_ danda'aa_
+Baaduun guyyaa meeqa booda dhamdhama isaa gadi dhiisa,food_last,food_last,Baad uun_ guyyaa_ meeqa_ booda_ dh am dh ama_ isaa_ gadi_ dh iisa_
+cuukkoon Hangamiif turuu danda'a,food_last,food_last,cuukk oon_ H an gam iif_ turuu_ danda'a_
+Baaduun kan alaa'uuf hangam yoo turedha,food_last,food_last,Baad uun_ kan_ al aa' uuf_ hangam_ yoo_ tur e dha_
+Turtiin yeroo Baaduu bakka irra gara bakkaatti gargarii ni ta'aa,food_last,travel_suggestion,Tur tiin_ yeroo_ Baad uu_ bakka_ irra_ gara_ bakk aatti_ gargarii_ ni_ ta'aa_
+Guyyaa sadiif buna qalaa qorrisiistuu keessa ture nyaachuun maal akka fidu naaf eeri,food_last,food_last,Guyyaa_ sad iif_ buna_ qalaa_ qorrisiistuu_ keessa_ ture_ nyaach uun_ maal_ akka_ f i d u_ naaf_ eeri_
+Baatii tokkoof Marqaa tursiisuun ni danda'amaa,food_last,food_last,Baatii_ tokk oof_ Mar qaa_ tursiis uun_ ni_ danda'amaa_
+Marqaa wiixata darbe qorrisiistuu seene yoon nyaadhe na dhukkubsaa,food_last,food_last,Mar qaa_ w ii x ata_ darbe_ qorrisiistuu_ seen e_ yoon_ nyaadh e_ na_ dh ukk ub saa_
+Waggaa shaniif Cuuqqoon turuu danda'aa,food_last,food_last,W aggaa_ sh aniif_ C uu q q oon_ turuu_ danda'aa_
+buna qalaa Jimaata darbe hojjetame nyaachuu nan dand'aaa,food_last,restaurant_reviews,buna_ qalaa_ J im aata_ darbe_ hojjet ame_ nyaach uu_ nan_ dand ' aa a_
+Baaduun erga qorrisiituu Torban kamisa darbee seene har'a nyaatamuu danda'aa,food_last,food_last,Baad uun_ er ga_ qorris ii tuu_ Torb an_ kam isa_ darbee_ seen e_ har 'a_ nyaat amuu_ danda'aa_
+Foolii osoo hin godhatiin Waaddiin Foonii hangamiif qorrisiistuu keesa tura,food_last,food_last,F ool ii_ osoo_ hin_ godh atiin_ W aad d iin_ F oo n ii_ hangamiif_ qorrisiistuu_ k ee sa_ tur a_
+Qoriin osoo homaa hin taane waggaa 1 turuu ni dand'aaa,food_last,food_last,Qor iin_ osoo_ ho maa_ hin_ t aan e_ waggaa_ 1_ turuu_ ni_ dand ' aa a_
+Dabaaqulli turtii hangamii booda tortora,food_last,food_last,D ab aa qul li_ turtii_ hangamii_ booda_ t or t or a_
+Amma kana arittidhan herrega baankii hojii gamtaa koo ugguruu dandeessa,freeze_account,freeze_account,Amma_ kana_ ar itt i dhan_ herrega_ baankii_ hojii_ gam taa_ koo_ uggur uu_ dandeessa_
+Maaloo herregni baankii koo akka cufaamuf na gargarii,freeze_account,freeze_account,Maaloo_ h erre gni_ baankii_ koo_ akka_ cuf aam uf_ na_ gargarii_
+Dafii amma kana herrega baankii koo cufii,freeze_account,freeze_account,D af ii_ amma_ kana_ herrega_ baankii_ koo_ cuf ii_
+Kana booda herrega baankii koo wanan hin barbadneef na cufii maaloo,freeze_account,freeze_account,K ana_ booda_ herrega_ baankii_ koo_ wan an_ hin_ barbad neef_ na_ cuf ii_ maaloo_
+Herrega baankii koo akka qabamu gochuu dandeessa,freeze_account,freeze_account,Herrega_ baankii_ koo_ akka_ qabamu_ gochuu_ dandeessa_
+Akkamittan herregni baankii koo akka qabamu godha,freeze_account,freeze_account,Akkamittan_ h erre gni_ baankii_ koo_ akka_ qabamu_ go dha_
+Herrega baankii Gadaa koo akkan ugguruf maaloo na gargari,freeze_account,freeze_account,Herrega_ baankii_ Gadaa_ koo_ akkan_ uggur uf_ maaloo_ na_ gargari_
+Maaloo herrega baankii koo hojii ala godhii,freeze_account,freeze_account,Maaloo_ herrega_ baankii_ koo_ hojii_ ala_ godhii_
+Herrega baankii koo ugguruu nan danda'aa,freeze_account,freeze_account,Herrega_ baankii_ koo_ uggur uu_ nan_ danda'aa_
+herrega baankii koo akka cufamuf na gargarii,freeze_account,freeze_account,herrega_ baankii_ koo_ akka_ cuf am uf_ na_ gargarii_
+Maaloo gargarsaa keen barbada akkati herrega baankii koo cuftuuf,freeze_account,freeze_account,Maaloo_ gargar saa_ k een_ barbada_ akk ati_ herrega_ baankii_ koo_ cuf tuuf_
+Hataataman herrega baankii koo akka hin hojjenne godhi,freeze_account,freeze_account,H at aat aman_ herrega_ baankii_ koo_ akka_ hin_ hojje n ne_ godhi_
+Maaloo dafiitti amma kana herrega baankii Gadaakoo akka qabamu godhii,freeze_account,freeze_account,Maaloo_ daf iitti_ amma_ kana_ herrega_ baankii_ Gad aa koo_ akka_ qabamu_ godhii_
+Akkamittan herrega baankii koo uggura,freeze_account,freeze_account,Akkamittan_ herrega_ baankii_ koo_ uggur a_
+Herrega baankii Awaash koo hatattaman ugguruu dandeessa,freeze_account,freeze_account,Herrega_ baankii_ Awaash_ koo_ h atatt aman_ uggur uu_ dandeessa_
+Akkamittan ariitidhan herrega baankii Awaash koo ugguru danda'aa,freeze_account,freeze_account,Akkamittan_ ar ii t i dhan_ herrega_ baankii_ Awaash_ koo_ uggur u_ danda'aa_
+Cuukkoon maal malee qophaayuu hin dandeenye ,ingredients_list,ingredients_list,Cuukk oon_ maal_ malee_ qophaay uu_ hin_ dand eeny e_
+Maaloo osoo wantoota Booka oromoo irraa qopheessinu naaf himi,ingredients_list,ingredients_list,Maaloo_ osoo_ wantoota_ Boo ka_ oromoo_ irraa_ qopheess in u_ naaf_ himi_
+Farsoo buqqurii qopheessuuf oromoon maal maalitti gargaarama,ingredients_list,ingredients_list,F ars oo_ bu q q ur ii_ qopheessuuf_ orom oon_ maal_ maal itti_ gargaar ama_
+Maaloo Cukkoo qopheessuuf daakuu gosa kam fayyadamna,ingredients_list,ingredients_list,Maaloo_ C ukk oo_ qopheessuuf_ d aak uu_ gosa_ kam_ fayyadam na_
+Maaloo qabiyyeewwan Dhadhaa baqsanii tursiisuuf nu fayyadan naaf eeri,ingredients_list,ingredients_list,Maaloo_ qab iyy eewwan_ Dh adhaa_ b aq s an ii_ tursiis uuf_ nu_ fayyad an_ naaf_ eeri_
+Gosoonni midhaanii biddeen tolchuuf itti gargaaramnu maali fa'a,ingredients_list,ingredients_list,G o s oonni_ mi dh aanii_ b i ddee n_ tolch uuf_ itti_ gargaar am nu_ maali_ fa' a_
+Adaraa shoorbaa qopheessuuf waantoota itti fayyadamnu naaf tarreessi,ingredients_list,ingredients_list,Adaraa_ sh oor baa_ qopheessuuf_ waan toota_ itti_ fayyadam nu_ naaf_ tarr eessi_
+Adaraa ittoo lukkuu qopheessuuf waantoota na barbaachisan muraasa naaf eeri,ingredients_list,ingredients_list,Adaraa_ ittoo_ l ukk uu_ qopheessuuf_ waan toota_ na_ barbaachis an_ muraasa_ naaf_ eeri_
+Cuumboo qopheessuuf midhaan akkamii fayyadamnaa maaloo,ingredients_list,ingredients_list,Cuumboo_ qopheessuuf_ mi dh aan_ akkamii_ fayyadam n aa_ maaloo_
+Cuukkoo qopheessuuf waantoota akkamiin fayyadama maaloo,ingredients_list,ingredients_list,Cuukk oo_ qopheessuuf_ waan toota_ akkam iin_ fayyad ama_ maaloo_
+Buddeena maalirraa qophaaya maaloo,ingredients_list,ingredients_list,Bu ddee na_ maal irraa_ qophaay a_ maaloo_
+Gosoota albuudota nyaata cuumboo keessatti argaman naaf eeri,ingredients_list,ingredients_list,G o soota_ al buu d ota_ nyaata_ cuum boo_ keessatti_ argaman_ naaf_ eeri_
+Adaraa yoon maal keessaa hambisne gonkuma Qoriin qophaayuu hin danda'u,ingredients_list,ingredients_list,Adaraa_ yoon_ maal_ keessaa_ ham bis ne_ go n kuma_ Qor iin_ qophaay uu_ hin_ danda'u_
+Caccabsaan xaafii qofa irra qophaayuu danda'aa,ingredients_list,restaurant_reviews,Caccab saan_ x aaf ii_ qofa_ irra_ qophaay uu_ danda'aa_
+Akayii qopheessuuf maalitti gargaaramna maaloo,ingredients_list,ingredients_list,A k ayii_ qopheessuuf_ maal itti_ gargaar am na_ maaloo_
+Shoorbaan maalirraa qophaa'a maaloo ,ingredients_list,ingredients_list,Sh oor b aan_ maal irraa_ qoph aa 'a_ maaloo_
+Dhalli akkawuntii qusannaa koo baankii Shaggar hamammiin naaf dabalaa jiraa,interest_rate,interest_rate,Dh alli_ akk aw untii_ qusannaa_ koo_ baankii_ Sh ag gar _ ham amm iin_ naaf_ dabal aa_ jiraa_
+Maaloo kanfaltiin Interneeta teelee koo ji'a kana hangam natti dabalee,interest_rate,bill_balance,Maaloo_ kanfal tiin_ Internee ta_ teel ee_ koo_ ji'a_ kana_ hangam_ natti_ dabal ee_
+Hamma baankii oromiyaa koo naaf dhalu baruu waanin barbaaduuf natti himi,interest_rate,interest_rate,H amma_ baankii_ oromiyaa_ koo_ naaf_ dhal u_ bar uu_ waanin_ barbaad uuf_ natti_ himi_
+Herreega qusannaa dargaaggootaa koo baankii awwaash hammam akka dhale na beeksisi,interest_rate,interest_rate,H erreega_ qusannaa_ d arg aag g oot aa_ koo_ baankii_ awwaash_ hammam_ akka_ dhal e_ na_ beeksisi_
+Hangi dhalaa ani baankii siinqee irraa argadhu kan awwaash ni caalaa,interest_rate,interest_rate,H an g i_ dh alaa_ ani_ baankii_ siinqee_ irraa_ argadhu_ kan_ awwaash_ ni_ caal aa_
+Baankii Oromiyaa irraa mee dhibentaa hammamii bu'aa akkan ji'aan argadhu naaf eeri,interest_rate,interest_rate,Baankii_ Oromiyaa_ irraa_ mee_ dh ib en taa_ hammam ii_ bu 'aa_ akkan_ ji' aan_ argadhu_ naaf_ eeri_
+Dhalli akkawuntii daa'immanii baankii Awaash kan dargaggootaa meeqaan caalaa,interest_rate,interest_rate,Dh alli_ akk aw untii_ d aa' imm an ii_ baankii_ Awaash_ kan_ d arg agg oot aa_ meeqaan_ caal aa_
+Hamma dhala herreega sochootuu koo baankii gadaa naaf eeri,interest_rate,interest_rate,H amma_ dhala_ herreega_ sochoot uu_ koo_ baankii_ gad aa_ naaf_ eeri_
+Garagarummaa baankiin awwaashii fi baankii oromiyaa maamiltootaaf kennan naaf himimee,interest_rate,interest_rate,G ar agar ummaa_ baan k iin_ aww aash ii_ fi_ baankii_ oromiyaa_ maam il toot aaf_ ken nan_ naaf_ himimee_
+Akkaawuntii koo Teelebirr baatitti hangam naaf dabala ,interest_rate,bill_balance,Akk aawuntii_ koo_ Teel e birr _ baat itti_ hangam_ naaf_ dabal a_
+Ji'a ji'aan dhala hangamiin baankii daldala Itoopiyaa irraa argachaa jira laata,interest_rate,interest_rate,Ji'a_ ji' aan_ dhala_ hangam iin_ baankii_ dald ala_ Itoopiyaa_ irraa_ arg ach aa_ jira_ laata_
+Oddeffannoo dhala herrega qusannaa koo baankii awwaash naaf himi,interest_rate,interest_rate,O dd e ff annoo_ dhala_ herrega_ qusannaa_ koo_ baankii_ awwaash_ naaf_ himi_
+Awaash baankii irraa liqeeffadhee yoon mana bitadhe baatiin hangamin kanfala,interest_rate,interest_rate,Awaash_ baankii_ irraa_ liq eeff adhee_ yoon_ mana_ bit adhe_ baat iin_ hangamin_ kanf ala_
+Bankiin dhala irraa bilisaa kan akka Hijiraa akkamiin dhala argata,interest_rate,interest_rate,B an k iin_ dhala_ irraa_ bil isaa_ kan_ akka_ H i jiraa_ akkam iin_ dhala_ arg ata_
+Maaliif bu'aan akkawuntii qusannoo koo baankii Gadaa akka gadi bu'e naaf eeri,interest_rate,interest_rate,Maaliif_ bu' aan_ akk aw untii_ qusannoo_ koo_ baankii_ Gadaa_ akka_ gadi_ bu' e_ naaf_ eeri_
+Baankiin siinqee qonnaan bultootaaf dhala hangam kenna,interest_rate,interest_rate,Baan k iin_ siinqee_ qo nn aan_ bu l toot aaf_ dhala_ hangam_ ken na_
+Gara Naqamtee deemuuf waraqaa ragaa na barbaachisaa,international_visa,international_visa,Gara_ Naqamtee_ deemuuf_ w ar aqaa_ r ag aa_ na_ barbaachisaa_
+Biyya Jaarmaan deemuuf Vizaa kam qabaachuu na barbaachisa,international_visa,international_visa,B iyy a_ J aar maan_ deemuuf_ V i zaa_ kam_ qabaachuu_ na_ barbaachisa_
+Biyyi viizaa malee deemuun danda'amu naaf eeri,international_visa,international_visa,B iyy i_ viizaa_ malee_ deem uun_ danda' amu_ naaf_ eeri_
+Gara Ameerikaa deemuuf Imbaasii Ameerikaa quunnamuun dirqamaa ,international_visa,international_visa,Gara_ Ameerikaa_ deemuuf_ Im baasii_ Ameerikaa_ q uun nam uun_ dirqamaa_
+Gara jarmaan imaluuf seerri imaltootaaf mootummaan jarmaan maali,international_visa,international_visa,Gara_ j ar maan_ imaluuf_ s eer r i_ imal toot aaf_ m oot um maan_ j ar maan_ maali_
+Biyya somaaliyaa deemuuf vizaa malee nin danda'aa,international_visa,ingredients_list,B iyy a_ so maal iyaa_ deemuuf_ v i zaa_ malee_ n in_ danda'aa_
+Maaloo Awustraaliyaa deemee daawwachuuf eyyama turtii qabaachuun na barbaachisaa,international_visa,international_visa,Maaloo_ Aw u s t r aal iyaa_ deemee_ daaww achuuf_ e yy ama_ turtii_ qabaachuun_ na_ barbaachisaa_
+Ameerikaatti imaluuf Ulaagaan jalqaba guutuun narra jiru maali,international_visa,international_visa,Amee rikaatti_ imaluuf_ U l aag aan_ jal qaba_ guu tuun_ narra_ jiru_ maali_
+Gara fuulduraatti biyyoota Afirikaa kamittuu imaluuf Viizaan na barbaachisaa,international_visa,international_visa,Gara_ f uu l dur aatti_ biyy oota_ Afirik aa_ kam itt uu_ imaluuf_ V ii z aan_ na_ barbaachisaa_
+Osoon eeyyama deemsaa hin qabaanne keeniyaa yoon imale maaltu umamuu danda'a,international_visa,international_visa,Osoon_ eeyyama_ deem saa_ hin_ qab aann e_ keeniyaa_ yoon_ imal e_ maaltu_ um amuu_ danda'a_
+Biyya keeniyaatti imaluufis viizaa qabaachuun qabaa,international_visa,international_visa,B iyy a_ keen iyaatti_ imal uuf is _ viizaa_ qabaachuun_ qabaa_
+Kanaadaatti qacaramee hojjechuuf waraqaan seensaa na barbaachisaa,international_visa,recipe,Kan aad aatti_ q a c ar amee_ hojjech uuf_ w ar aq aan_ seen saa_ na_ barbaachisaa_
+Olompikii paaris irratti hirmaachuuf waraqaa eenyummaa gandaa na barbaachisaa,international_visa,international_visa,O l om p i kii_ p aar is _ irratti_ hirm aach uuf_ w ar aqaa_ eeny ummaa_ g and aa_ na_ barbaachisaa_
+Viizaa daawwii baafachuun umuriiin ni daangeffamaa,international_visa,international_visa,V iizaa_ daaww ii_ baa f achuun_ um ur ii in_ ni_ d aan g e ff amaa_
+Viizaa hojii qabaachuun dirqamaa Ingilizii deemuuf,international_visa,international_visa,V iizaa_ hojii_ qabaachuun_ dirqamaa_ In g il iz ii_ deemuuf_
+Gara Afirikaa kibaatti imaluun dura waajjira godaansaa deemuun na barbaachisaa,international_visa,international_visa,Gara_ Afirik aa_ k i baa tti_ imal uun_ dura_ waajjira_ go d aan saa_ deem uun_ na_ barbaachisaa_
+Lakkoofsa bilbila caalaa irratti bilbilimee,make_call,make_call,Lakkoofsa_ bilbila_ caal aa_ irratti_ bilbil imee_
+Hojjettuu biiroo keenyaaf bilbili,make_call,make_call,Ho j je tt uu_ b i ir oo_ k eenyaaf_ bilbili_
+Maaloo bilbila koo fayyadamii Tolasaa naaf waami,make_call,make_call,Maaloo_ bilbila_ koo_ fayyadam ii_ Tol a saa_ naaf_ waam i_
+Eessa akka jirun baraa caalaatti bilbili,make_call,make_call,E essa_ akka_ jir un_ bar aa_ caal aatti_ bilbili_
+Maaloo akka na gargaaruuf bilbilii Tolasaa waami,make_call,make_call,Maaloo_ akka_ na_ gargaar uuf_ bilbilii_ Tol a saa_ waam i_
+Lakkoofsa kiyya isa kan teelee fayyadamuun Ilillii waami,make_call,make_call,Lakkoofsa_ k iyy a_ isa_ kan_ teel ee_ fayyadamuun_ I l ill ii_ waam i_
+Harmee bilbilaan waamuu dandeessaa,make_call,make_call,Har mee_ bilbil aan_ waam uu_ dandeessaa_
+Maaloo akkan achi jiru bilbiluun harmee yaadachiisi,make_call,make_call,Maaloo_ akkan_ ach i_ jiru_ bilbil uun_ har mee_ yaadachiisi_
+Bilbila safaariikoom fayyadamii Jaalannee waami,make_call,make_call,Bilbil a_ s af aar ii koom _ fayyadam ii_ Jaal ann ee_ waam i_
+Akkan mana jiru hiriyaakoof bilbiluun yaadachiisi,make_call,make_call,Akkan_ mana_ jiru_ hir iy aa koof_ bilbil uun_ yaadachiisi_
+Bilbilii Maatiikoo waami,make_call,make_call,Bilbil ii_ M aat ii koo_ waam i_
+Firoomsaa bilbilii waami,make_call,make_call,F ir oo m saa_ bilbilii_ waam i_
+Lakkoofsi koo meeqa akka ta'e bilbiliii gaafadhu,make_call,make_call,L akkoof si_ koo_ meeqa_ akka_ ta'e_ bilbil i ii_ gaafadhu_
+Teeletti bilbilii waamicha koo naaf jijjiiri,make_call,make_call,Teel e tti_ bilbilii_ waam ich a_ koo_ naaf_ jijjiiri_
+Bilbillikoo tolasaa akka waamu taasisis,make_call,make_call,Bilbil l i koo_ tol a saa_ akka_ waam u_ t aa sis is _
+Harmeef bilbilimee,make_call,make_call,Harmee f_ bilbil imee_
+Nyaata Cireef hojjeetachu danda'uu irratti yaada maalii na kennu dandeessa,meal_suggestion,meal_suggestion,Nyaata_ C ir eef_ hojjee t achu_ danda' uu_ irratti_ yaada_ maal ii_ na_ kennu_ dandeessa_
+"Hardhaa irbaata koo mal qopheefadhu, yaada na keennu dandeessa",meal_suggestion,meal_suggestion,"Har dhaa_ irbaata_ koo_ mal_ qoph eef adh u ,_ yaada_ na_ keennu_ dandeessa_"
+Naannoo kanatti nyaatni Oromoo namonnii baay'inaan ajaajatan kami,meal_suggestion,meal_suggestion,Naannoo_ kanatti_ nyaat ni_ Oromoo_ nam o nn ii_ baay' in aan_ ajaaj atan_ kami_
+Manni Piizaa aarii ta'e naannoo kana jira,meal_suggestion,restaurant_suggestion,Manni_ P iizaa_ aar ii_ ta'e_ naannoo_ kana_ jira_
+Irbaataf kamtu gaarii akka ta'e natti himu dandeessa,meal_suggestion,meal_suggestion,Irb aataf_ kamtu_ gaarii_ akka_ ta'e_ natti_ himu_ dandeessa_
+Nyaata aadaa Oromoo mana nyaata kamin argaachu danda'aa,meal_suggestion,restaurant_suggestion,Nyaata_ aadaa_ Oromoo_ mana_ nyaata_ kamin_ arg aachu_ danda'aa_
+Wa'ee nyaata aadaa Oromoo cumboo gorsa akkami qabda,meal_suggestion,meal_suggestion,W a' ee_ nyaata_ aadaa_ Oromoo_ c um boo_ gor sa_ akkam i_ qab da_
+Nyaata Oromoo gaarii ta'e akkan hojjeettadhuf na gorsuu dandeessa,meal_suggestion,meal_suggestion,Nyaata_ Oromoo_ gaarii_ ta'e_ akkan_ hojjee tt adh uf_ na_ gor suu_ dandeessa_
+"Yaada wa'ee nyaata Oromoo irratti na keennu dandeessa, laqana koof wan barbadef",meal_suggestion,meal_suggestion,"Y aad a_ w a' ee_ nyaata_ Oromoo_ irratti_ na_ keennu_ dandeess a,_ laq ana_ koof_ w an_ barbad e f_"
+Halkan kana irbaata Oromoo mi'aawaa nyaachuuf yaada qabda,meal_suggestion,meal_suggestion,H al kan_ kana_ irbaata_ Oromoo_ mi'aaw aa_ nyaachuuf_ yaada_ qab da_
+Ciree koo hardhaaf nyaata Oromoo kam ajaajadhu,meal_suggestion,meal_suggestion,C ir ee_ koo_ har dhaaf_ nyaata_ Oromoo_ kam_ ajaaj adhu_
+Maaloo nyaata aadaa Oromoo akkan yaaluf gorsa naf keenni.,meal_suggestion,meal_suggestion,Maaloo_ nyaata_ aadaa_ Oromoo_ akkan_ y aal uf_ gor sa_ naf_ keenn i._
+Nyaatni aadaa Oromoo yeroo fuudha fi heeruma nyaatamu kami,meal_suggestion,meal_suggestion,Ny aat ni_ aadaa_ Oromoo_ yeroo_ f uudha_ fi_ h eer uma_ nyaat amu_ kami_
+Oromiyaatti yeroo ayaana nyaatoota akkami nyaatuu,meal_suggestion,time,Oromiyaatti_ yeroo_ ay aana_ nyaat oota_ akkam i_ nyaat uu_
+Manneen nyaataa Oromoo naannoo kanatti jaallattaman kami,meal_suggestion,restaurant_suggestion,Mann een_ nyaataa_ Oromoo_ naannoo_ kanatti_ jaall att aman_ kami_
+Nyaata aadaa Oromoo keessaa kan baay'ee gaaridha jeettu jira,meal_suggestion,meal_suggestion,Nyaata_ aadaa_ Oromoo_ keessaa_ kan_ baay'ee_ gaar idha_ jee ttu_ jira_
+Adaraa tajaajila bishaanii kan ji'a kanaaf yoo xiqqaate meeqan qopheessa,min_payment,min_payment,Adaraa_ tajaajila_ bishaanii_ kan_ ji'a_ kan aaf_ yoo_ xiqqaate_ meeqan_ qoph eessa_
+Tajaajila liqii Baankii siinqee argachuuf yoo xiqqaate  hangamii qusachuu nagaafata,min_payment,min_payment,Tajaajila_ liq ii_ Baankii_ siinqee_ argachuuf_ yoo_ xiqqaate_ hangamii_ qus achuu_ nag aaf ata_
+kanfaltii Ibsaa koo isa gadi aanaa naaf himuu dandeessaa,min_payment,min_payment,kanfaltii_ I b saa_ koo_ isa_ gadi_ aanaa_ naaf_ himuu_ dandeessaa_
+Maaloo tajaajila bishaanii isa gadi aanaa kan baatii kanaa na beeksisi,min_payment,min_payment,Maaloo_ tajaajila_ bishaanii_ isa_ gadi_ aanaa_ kan_ baatii_ kanaa_ na_ beeksisi_
+Maaloo osoo tajaajila bihsaaniif kanfaltii gadi aanaa ani baasuu qabu naaf himtee,min_payment,min_payment,Maaloo_ osoo_ tajaajila_ b i h s aan iif_ kanfaltii_ gadi_ aanaa_ ani_ baas uu_ qabu_ naaf_ him tee_
+Itoophiyaa keessatti gatiin konkolaataa inni gadi aanaan meeqa,min_payment,min_payment,Itoophiyaa_ keessatti_ g atiin_ konkolaataa_ inni_ gadi_ aanaan_ meeqa_
+Adaraa kanfaltii humna ibsaaf yoo xiqqaate hangam na barbaachisa,min_payment,min_payment,Adaraa_ kanfaltii_ humna_ ibs aaf_ yoo_ xiqqaate_ hangam_ na_ barbaachisa_
+Maaloo qarshii inni gadi aanaan baasii bishaaniif raawachuu qabu meeqa ,min_payment,min_payment,Maaloo_ qarshii_ inni_ gadi_ aanaan_ baasii_ bishaan iif_ r aaw achuu_ qabu_ meeqa_
+Magaala Naqamteeti gatiin mana jireenyaa inni gadi aanu meeqaan argam,min_payment,weather,Magaala_ Naqamt ee ti_ g atiin_ mana_ jir eenyaa_ inni_ gadi_ aan u_ meeqaan_ arg am _
+Bishaaniif baasii xiqqaa ani raawwachuu qabu meeqa ,min_payment,min_payment,B ish aan iif_ baasii_ xiqqaa_ ani_ raawwachuu_ qabu_ meeqa_
+Magaala ambootti Mana kiraa argachuuf meeqa qabaachuun qaba,min_payment,min_payment,Magaala_ am boo tti_ Mana_ kiraa_ argachuuf_ meeqa_ qabaachuun_ qaba_
+Tajaajila raayidii inni gadi aanaan meeqaan argama,min_payment,min_payment,Tajaajila_ r aay i dii_ inni_ gadi_ aanaan_ meeqaan_ argama_
+Maaloo tajaajila interneetii argachuuf maallaqa gadi aanaan narraa eegamu meeqa,min_payment,min_payment,Maaloo_ tajaajila_ in ternee tii_ argachuuf_ maallaqa_ gadi_ aanaan_ n arraa_ ee gam u_ meeqa_
+Tajaajila bishaanii argachuuf yoo xiqqaate meeqa kanfaluun qaba,min_payment,min_payment,Tajaajila_ bishaanii_ argachuuf_ yoo_ xiqqaate_ meeqa_ kanfal uun_ qaba_
+Qarshii 50 teelee irraa liqeeffachuuf yoo tiqqaate baatiitti hangamin guutuu qaba,min_payment,min_payment,Qarshii_ 5 0_ teel ee_ irraa_ liq eeff achuuf_ yoo_ t iq q aate_ baat iitti_ hangamin_ guu tuu_ qaba_
+Maaloo tajaajila Kuufama interneetii kan guyyaa tokkoo argachuuf meeqa na barbaachisa,min_payment,min_payment,Maaloo_ tajaajila_ K uuf ama_ in ternee tii_ kan_ guyyaa_ tokkoo_ argachuuf_ meeqa_ na_ barbaachisa_
+Kaardii viizaa koo fayyadamuun kaffaltii gaazii kaffaluu danda'aa,pay_bill,pay_bill,K aardii_ viizaa_ koo_ fayyadamuun_ kaffaltii_ g aa z ii_ kaffal uu_ danda'aa_
+Baasii ishuuraansii faayya koo hundaa al tokkotti herrega baankii koo irraa na kafali,pay_bill,freeze_account,Baasii_ ish uur aan sii_ f aa yy a_ koo_ hun daa_ al _ tokko tti_ herrega_ baankii_ koo_ irraa_ na_ k af al i_
+Maaloo kaffaltii mana yaala karaa baankii raawwachuu dandeessa,pay_bill,pay_bill,Maaloo_ kaffaltii_ mana_ y aala_ karaa_ baankii_ raawwachuu_ dandeessa_
+Maaloo tarkaanfiiwwan kaffaltii liqii baankii koo itti kaffalu natti himii,pay_bill,pay_bill,Maaloo_ t ark aan f iiwwan_ kaffaltii_ liq ii_ baankii_ koo_ itti_ kaffalu_ natti_ himii_
+Maaloo akkaataa liqii barattootaa koo kaffalu irratti qajeelfama naaf kenni,pay_bill,recipe,Maaloo_ akk aataa_ liq ii_ bar att oot aa_ koo_ kaffalu_ irratti_ qajeelf ama_ naaf_ ken ni_
+Baasii ibsaa narra jiru hunda herrega baankii kootin kaffalii,pay_bill,pay_bill,Baasii_ ibsaa_ narra_ jiru_ hunda_ herrega_ baankii_ koot in_ kaffal ii_
+Karaan ani herrega qusannaa kootti fayyadamee kaffaltii elektirikii koo kaffalu jiraa,pay_bill,pay_bill,K ar aan_ ani_ herrega_ qusannaa_ kootti_ fayyadam ee_ kaffaltii_ ele k t ir i kii_ koo_ kaffalu_ jiraa_
+Kaffaltii Inshuraansii koo akkan kaffaluuf na gargarii maaloo,pay_bill,pay_bill,Kaffaltii_ In sh uraan sii_ koo_ akkan_ kaffal uuf_ na_ gargarii_ maaloo_
+Kaffaltiin mana yaala koo akkan kaffalamuf na gargaaruu dandeessa,pay_bill,pay_bill,Kaffal tiin_ mana_ y aala_ koo_ akkan_ kaffal am uf_ na_ gargaaruu_ dandeessa_
+Herrega baankii koo irraa kaffaltii mana barumsaa akkamittin kaffaluu danda'aa,pay_bill,pay_bill,Herrega_ baankii_ koo_ irraa_ kaffaltii_ mana_ bar umsaa_ akkamittin_ kaffal uu_ danda'aa_
+Baasii ishuuraansii faayya uwwisuuf na gargarii maaloo,pay_bill,pay_bill,Baasii_ ish uur aan sii_ f aa yy a_ uww is uuf_ na_ gargarii_ maaloo_
+Kaffalti liqii Manaa koo amma kana daftee na kaffaluu dandeessa,pay_bill,pay_bill,Kaffal ti_ liq ii_ M anaa_ koo_ amma_ kana_ daf tee_ na_ kaffal uu_ dandeessa_
+Buusiin waggaan hidha laga Abbaayyaf godhamuf baankii irraa erguu ni dandeessaa,pay_bill,calendar_update,B uu s iin_ w agg aan_ h idha_ l a ga_ A b baa yy af_ godh am uf_ baankii_ irraa_ erg uu_ ni_ dandeessaa_
+Kaffaltii kiraa mana koo toora interneetiin kaffaluun akka danda'amu beektaa,pay_bill,pay_bill,Kaffaltii_ kiraa_ mana_ koo_ toora_ in ternee tiin_ kaffal uun_ akka_ danda' amu_ beek taa_
+Maaloo kaffaltii nyaata koo akka na kaffaltu barbadaa,pay_bill,pay_bill,Maaloo_ kaffaltii_ nyaata_ koo_ akka_ na_ kaffal tu_ barbad aa_
+Maaloo kaffalti baasii geejibaa koo herrega baankii Oromiyaatin akka kaffaluuf haala mijeessi,pay_bill,pay_bill,Maaloo_ kaffalti_ baasii_ gee ji baa_ koo_ herrega_ baankii_ Oromiy aat in_ akka_ kaffal uuf_ haala_ mij eessi_
+Maaloo herreega qusaannoo koo baankii Awaash tiif lakkoofsa icciitiii 7878 kana fayyadami,pin_change,pin_change,Maaloo_ herreega_ qus aannoo_ koo_ baankii_ Awaash_ t iif_ lakkoofsa_ icc ii t i ii_ 7 8 7 8_ kana_ fayyadam i_
+Maaloo haala kamiinan lakkoofsa icciitii koo baankii daldalaa jiijjiiruu danda'a,pin_change,pin_change,Maaloo_ haala_ kam ii nan_ lakkoofsa_ icciitii_ koo_ baankii_ dald alaa_ j ii jjiir uu_ danda'a_
+Maaloo lakkoofsa 6767 kana lakkoofsa icciitii duraa isa 545 kanaan bakka naaf buuis,pin_change,pin_change,Maaloo_ lakkoofsa_ 6 7 6 7_ kana_ lakkoofsa_ icciitii_ duraa_ isa_ 5 4 5_ kan aan_ bakka_ naaf_ buu is _
+Akkamittan lakkoofsa Icciitii koo kan baankii gamtaa oromiyaa geeddara,pin_change,pin_change,Akkamittan_ lakkoofsa_ I cc iitii_ koo_ kan_ baankii_ gam taa_ oromiyaa_ gee dd ara_
+Maaloo haalan ittiin Herreeqa dhala irraa bilisaa koof lakkoofsa icciitii jijjiiru naaf himi,pin_change,pin_change,Maaloo_ h aal an_ ittiin_ H err ee q a_ dhala_ irraa_ bil isaa_ koof_ lakkoofsa_ icciitii_ jijjiir u_ naaf_ himi_
+Haala kamiinanan lakkoofsa icciitii gabaabaa akkawuuntii koof fayyadamuu danda'a,pin_change,pin_change,H aala_ kam iin an an_ lakkoofsa_ icciitii_ gab aa baa_ akk aw uun tii_ koof_ fayyadam uu_ danda'a_
+Lakkoofsa icciitii koo waanin dagadheef maaloo dafii naaf jijjiiri maaloo,pin_change,pin_change,Lakkoofsa_ icciitii_ koo_ waanin_ d ag adh eef_ maaloo_ daf ii_ naaf_ jijjiiri_ maaloo_
+Osoon lakkoofsa iccitii koo kan baankii siinqee dagadhee eenyun gaafadha,pin_change,pin_change,Osoon_ lakkoofsa_ icc i tii_ koo_ kan_ baankii_ siinqee_ d ag adhee_ eeny un_ gaaf adha_
+Maaloo lakkoofsa icciitii koo baankii Gadaa yaadachaa hin jiruu naaf jijjiiri,pin_change,pin_change,Maaloo_ lakkoofsa_ icciitii_ koo_ baankii_ Gadaa_ yaadach aa_ hin_ jiruu_ naaf_ jijjiiri_
+Lakkoosfa dabarsituu CBE birr koo jijjiiruuf na gargaari,pin_change,pin_change,L akk oos f a_ dabarsituu_ C B E _ birr _ koo_ jijjiir uuf_ na_ gargaari_
+Lakkoofsi icciitii koo kan baankii Siinqee amma naaf jijjiiramuu qaba maaloo na gargaari,pin_change,pin_change,L akkoof si_ icciitii_ koo_ kan_ baankii_ Siinqee_ amma_ naaf_ jijjiir amuu_ qaba_ maaloo_ na_ gargaari_
+Maaloo lakkoofsa iccitii baankii Awwaash koo naaf eeri,pin_change,pin_change,Maaloo_ lakkoofsa_ icc i tii_ baankii_ A ww aash_ koo_ naaf_ eeri_
+887 kana lakkoofsa icciitii baankii Siinqee koo naaf godhi,pin_change,pin_change,8 8 7_ kana_ lakkoofsa_ icciitii_ baankii_ Siinqee_ koo_ naaf_ godhi_
+Herreega koo baankii awaach kan 87 jalqabuuf lakkoofsa dabarsituu gara 2213tti naaf deebisi,pin_change,pin_change,H erreega_ koo_ baankii_ aw aach _ kan_ 8 7_ jal qabuuf_ lakkoofsa_ dabarsituu_ gara_ 2 2 1 3tti_ naaf_ deebis i_
+Maaloo lakkoofsa icciitii moobaayil baankii koo baankii siinqee gara 8965tti naaf jijjiiri,pin_change,pin_change,Maaloo_ lakkoofsa_ icciitii_ moobaayil _ baankii_ koo_ baankii_ siinqee_ gara_ 8 9 6 5tti_ naaf_ jijjiiri_
+Maaloo Akkaawuntii baankii koo laakkoofsa icciitii waanin dagadheef naaf jijjiiri,pin_change,pin_change,Maaloo_ Akk aawuntii_ baankii_ koo_ l aa kk oof sa_ icciitii_ waanin_ d ag adh eef_ naaf_ jijjiiri_
+Sirboota siyaasa naf taphaachisu dandessaa,play_music,play_music,Sirb oota_ s iy aasa_ naf_ taphaachis u_ dand essaa_
+Shaggooyye Tarree sirba koo keessaa na taphadhuu,play_music,play_music,Sh ag goo yy e_ Tarree_ sirba_ koo_ keessaa_ na_ taph adh uu_
+"""Maaloo tarree tapha koo """"Jaalala"""" jedhu taphachuu jalqabi""",play_music,play_music,""" Maaloo_ tarree_ taph a_ koo_ """" Jaal al a """"_ jedhu_ taph achuu_ jal qab i ""_"
+Faaruu Leenca qaraaniyoo jedhu Qindoomina faarfannoolii afaan oromoo keessa barbaadi,play_music,ingredients_list,Faar uu_ L een c a_ q ar aan iy oo_ jedhu_ Q in d oo mi na_ f aar f ann ool ii_ af aan_ oromoo_ keessa_ barbaadi_
+Aalbaamii solomoon addunyaa guuttummaa dhageeffachuun barbaada,play_music,play_music,A al baa mii_ s ol om oon_ add u ny aa_ guu tt ummaa_ dhag eeff achuun_ barbaada_
+"""Sirba """"Sanyii mootii""""  jeedhamu na banu dandessa""",play_music,play_music,""" Sirba_ """" S an y ii_ m oot ii """"_ jeedh amu_ na_ ban u_ dand ess a ""_"
+Muuziqaa garee Awuusoo magaala Naqamteen sirbame na taphachiisi maloo,play_music,play_music,M uuz iq aa_ gar ee_ Aw uu soo_ magaala_ Naqamt een_ sirb ame_ na_ taphach iisi_ maloo_
+Faarfannoota hafuuraa durii na barbaachisu waan ta'eef naaf jechisiisi,play_music,play_music,Faar f ann oota_ haf uur aa_ dur ii_ na_ barbaachisu_ waan_ ta' eef_ naaf_ je ch is iisi_
+"""Amma sirba """"Oromummaa"""" jeedhamu na taphadhuu""",play_music,play_music,""" Amma_ sirba_ """" Orom um m aa """"_ jeedh amu_ na_ taph adh uu ""_"
+Oromooon yeroo faacha ajjeesee galu maal jedhee geerara,play_music,cook_time,Orom oo o n_ yeroo_ f aach a_ aj jee s ee_ galu_ maal_ jedh ee_ g eer ara_
+Sanyii Leencaa' naaf taphachuu dandeessaa,play_music,play_music,S an y ii_ L een c aa' _ naaf_ taph achuu_ dandeessaa_
+Albaamii bilisee karrassaa sana naaf bani,play_music,play_music,A l baa mii_ bil isee_ k arr a ss aa_ sana_ naaf_ bani_
+Muuziqaa dhageffachuun barbadaa na Jalqabsisuu dandeessaa,play_music,play_music,M uuz iq aa_ dhag e ff achuun_ barbad aa_ na_ J al qab sis uu_ dandeessaa_
+"""Sirba"""" Lafti Oromiyaa gaddisaa"""" jedhu na sirbisisii""",play_music,play_music,""" Sirb a """"_ L af ti_ Oromiyaa_ gad d is aa """"_ jedhu_ na_ sirb is is ii ""_"
+Maaloo sirba walaloon isa 'Waa'ee keenya' jedhe jalqabu taphachuu dandeessaa,play_music,play_music,Maaloo_ sirba_ wal al oon_ isa_ ' W aa'ee_ k eeny a' _ jedh e_ jal qabu_ taph achuu_ dandeessaa_
+"""Sirba """"Bulloo"""" jedhu argatte na taphachuu dandeessaa""",play_music,play_music,""" Sirba_ """" B ul l oo """"_ jedhu_ arg att e_ na_ taph achuu_ dandeess aa ""_"
+Maaloo Tuuristoonni yeroo gara oromiyaatti deemaan sokkeetti akkamii isaan barbaachisa,plug_type,plug_type,Maaloo_ T uur is toonni_ yeroo_ gara_ orom iyaatti_ deem aan_ s okk eetti_ akkamii_ isaan_ barbaachisa_
+Maaloo Ameerikaatti chaarjera Itoopiyaa keessa jiru fayyadamuu nan danda'aa,plug_type,plug_type,Maaloo_ Amee rikaatti_ chaar j er a_ Itoopiyaa_ keessa_ jiru_ fayyadam uu_ nan_ danda'aa_
+Oromiyaa irraa gara Jaappaan yoon imale akkamiin bilbilakoo chaarjeffadhaa,plug_type,plug_type,Oromiyaa_ irraa_ gara_ J aa pp aan_ yoon_ imal e_ akkam iin_ bilbil akoo_ chaarje ff adhaa_
+Maaloo silkii isaanii chaarjeffachuuf Atileetonni oromoo sokkeeta akkamii qabatanii deemuu qabu,plug_type,plug_type,Maaloo_ sil kii_ is aanii_ chaarje ff achuuf_ A t ileet o nni_ oromoo_ sokkeeta_ akkamii_ qab at an ii_ deemuu_ qabu_
+Daawwattoonni yeroo gara Ugaandaa deemaan sokkeeta akkamii isaan barbaachisa,plug_type,plug_type,D aaww att oonni_ yeroo_ gara_ U g aan daa_ deem aan_ sokkeeta_ akkamii_ isaan_ barbaachisa_
+Maaloo gosoota sokkeettiiwwan garaagaraa Itoopiyaatti baay'inaan argaman naaf eeri,plug_type,plug_type,Maaloo_ go soota_ sokkee tt iiwwan_ gar aa gar aa_ Itoopiyaatti_ baay' in aan_ argaman_ naaf_ eeri_
+Maaloo chaayinaatti sokkeettii Itoopiyaa jiru fayyadamuu nan danda'aa bilbila chaarjii godhuuf,plug_type,plug_type,Maaloo_ ch aay in aatti_ sokkeettii_ Itoopiyaa_ jiru_ fayyadam uu_ nan_ danda'aa_ bilbila_ chaar jii_ godhuuf_
+Silkii koo chaarjessuuf gosa sokkeettii kam qabadhee gara Ameerikaa deemu,plug_type,plug_type,S il kii_ koo_ chaarjessuuf_ gosa_ sokkeettii_ kam_ qabadhee_ gara_ Ameerikaa_ deemu_
+Maaloo namoonni yeroo baay'ee Itoopiyaatti gosoota chaarjeerii akkamii fayyadamu,plug_type,plug_type,Maaloo_ namoonni_ yeroo_ baay'ee_ Itoopiyaatti_ go soota_ chaar j eer ii_ akkamii_ fayyad amu_
+Maaloo sokkeeta gosooota akkamiin gabaa Oromiyaa keessaa argadha,plug_type,plug_type,Maaloo_ sokkeeta_ go s oo ota_ akkam iin_ gab aa_ Oromiyaa_ keessaa_ argadha_
+Maaloo jijjiirtuun sokkeettii ameerikaatti akka na barbaachisu naaf mirkaneessi,plug_type,plug_type,Maaloo_ jijjiir tuun_ sokkeettii_ ameerik aatti_ akka_ na_ barbaachisu_ naaf_ mirkaneessi_
+Maaloo Sokkeettii Itoopiyaa keessatti Argamu kanaadaatti nan argadhaa,plug_type,plug_type,Maaloo_ S okkee ttii_ Itoopiyaa_ keessatti_ Ar gam u_ kan aad aatti_ nan_ argadhaa_
+Sokkeettii bilbilaa walfakkaatan Itoopiyafi keeniyaatti nan argadhaa maaloo,plug_type,plug_type,S okkee ttii_ bilbilaa_ wal fakk aatan_ Itoop iy af i_ keen iyaatti_ nan_ argadhaa_ maaloo_
+Chaarjeran Itoopiyaatti fayyadamaa ture Ameerikaatti fayyadamuu nan danda'aa,plug_type,plug_type,C haar j er an_ Itoopiyaatti_ fayyadam aa_ ture_ Amee rikaatti_ fayyadam uu_ nan_ danda'aa_
+Maaloo gosoota sokkeettiiwwan bilbilaa gabaarratti argaman naaf eeri oromiyaa keessatti,plug_type,plug_type,Maaloo_ go soota_ sokkee tt iiwwan_ bilbilaa_ gab aar r atti_ argaman_ naaf_ eeri_ oromiyaa_ keessatti_
+Yeroon gara Chaayinaatti imalu bilbila koo guuttachuuf maaltu na barbaachisa,plug_type,plug_type,Yeroon_ gara_ C h aay in aatti_ imalu_ bilbila_ koo_ guu tt achuuf_ maaltu_ na_ barbaachisa_
+Maaloo ittoo lukkuu qopheessuf na gargaaruu dandeessa,recipe,recipe,Maaloo_ ittoo_ l ukk uu_ qopheess uf_ na_ gargaaruu_ dandeessa_
+Maaloo qajelfaamoota keekiin ittin tolchamu na keennu dandeessa,recipe,recipe,Maaloo_ q aj el f aam oota_ k eek iin_ ittin_ tolch amu_ na_ keennu_ dandeessa_
+Buddeena tolchuuf wantoota na barbachisaan natti himu dandeessa maaloo,recipe,recipe,Bu ddee na_ tolch uuf_ wantoota_ na_ barbachis aan_ natti_ himu_ dandeessa_ maaloo_
+Qorii qopheessuf mi'aa dheedhi ani fayyaadamu qabuf qajeelfama na keenni,recipe,recipe,Qor ii_ qopheess uf_ mi 'aa_ dh ee dh i_ ani_ fayy aad amu_ qab uf_ qajeelf ama_ na_ keenni_
+Nyaata gosa gosa hojjechuuf tarkaanfiiwwan ani hordofuu qabu maal fa'a natti himu dandeessa,recipe,recipe,Nyaata_ gosa_ gosa_ hojjech uuf_ t ark aan f iiwwan_ ani_ hor d of uu_ qabu_ maal_ fa' a_ natti_ himu_ dandeessa_
+Qajeelfam ittoon lukkuu ittin hojjeetamu natti himi maaloo ,recipe,recipe,Qajeelf am _ itt oon_ l ukk uu_ ittin_ hojjee t amu_ natti_ himi_ maaloo_
+Foon loon irraa ittoo diimaa qopheesuf qajeelfamni hordofamu mal fa'i,recipe,recipe,F oon_ l oon_ irraa_ ittoo_ diimaa_ qophees uf_ qajeelf am ni_ hor d of amu_ mal_ fa' i_
+Haala kaamin suugoo paastaa gaarii ta'ee qopheessa,recipe,recipe,H aala_ k aam in_ s uu g oo_ p aas taa_ gaarii_ ta' ee_ qoph eessa_
+Piizaa wantoota akkamirran qopheessu dandaa'a,recipe,recipe,P iizaa_ wantoota_ akkam irr an_ qopheess u_ dand aa 'a_
+Marqaa akkmmittan hojjeechu dandaa'a,recipe,recipe,Mar qaa_ akk m m ittan_ hojjee chu_ dand aa 'a_
+Qajeelfama marqaan ittin qopheessan na keennu dandeessa,recipe,recipe,Qajeelf ama_ mar q aan_ ittin_ qopheess an_ na_ keennu_ dandeessa_
+Maaloo daabboo akkamitti akka tolchan natti himu dandeessa,recipe,recipe,Maaloo_ daab boo_ akkamitti_ akka_ tolch an_ natti_ himu_ dandeessa_
+Keekii chokolaatti akkamittan tolchuu danda'aa,recipe,recipe,K eekii_ ch o kol aatti_ akkamittan_ tolch uu_ danda'aa_
+Qajeelfaamota foon looni irraa suugoo hojjetaan na barsisuu dandeessa,recipe,ingredients_list,Qajeelf aam ota_ f oon_ l oo ni_ irraa_ s uu g oo_ hojjet aan_ na_ bar sis uu_ dandeessa_
+Qajeelfama buddeena ittin tolchan akkan argaadhuf na gargaruu dandeessa,recipe,recipe,Qajeelf ama_ bu ddee na_ ittin_ tolch an_ akkan_ arg aadh uf_ na_ gargaruu_ dandeessa_
+Qajeelfam qophii nyaata Micirraan barbaada eessan argaadha,recipe,recipe,Qajeelf am _ qoph ii_ nyaata_ M i c irr aan_ barbaada_ eess an_ arg aadha_
+Maqaa Singitaanin kabaja guyyaa maatif mana nyaata Michuudha teessoo 15f qabsiifachuu na danda'aa,restaurant_reservation,restaurant_reservation,Maqaa_ Sin g it aan in_ k ab aj a_ guyyaa_ m aat if_ mana_ nyaata_ Michuudha_ teessoo_ 1 5 f_ qab s ii f achuu_ na_ danda'aa_
+Hardha galgala sa'aatii 2tti mana nyaata Kichuudha nama 3f bakka qabun  na barbaachisa ta'aa,restaurant_reservation,restaurant_reservation,Har dha_ galgala_ sa'aatii_ 2tti_ mana_ nyaata_ K ich uudha_ nama_ 3 f_ bakka_ qab un_ na_ barbaachisa_ ta'aa_
+Bor gara galgalaa sa;aati 11WBtti iddoo nama 21f ga'u argachuu nan danda'a,restaurant_reservation,restaurant_reservation,Bor _ gara_ gal galaa_ s a ; aati_ 1 1 WBtti_ idd oo_ nama_ 2 1 f_ ga' u_ argachuu_ nan_ danda'a_
+Maaloo sa'aati 3 WDtti cireef bakka namoota 3f akka argannuf nu gargarii,restaurant_reservation,restaurant_reservation,Maaloo_ sa'aati_ 3_ WDtti_ cir eef_ bakka_ nam oota_ 3 f_ akka_ arg ann uf_ nu_ gargarii_
+Maqaa koodhan mana nyaata Harmeedha bakka nama 4f ta'u na qabsisuu dandeessa,restaurant_reservation,restaurant_reservation,Maqaa_ koo dhan_ mana_ nyaata_ Harmee dha_ bakka_ nama_ 4 f_ ta'u_ na_ qab sis uu_ dandeessa_
+Mana nyaata Aayyoodha amma yeroo kanatti cireef  bakka naf argu dandeessa?,restaurant_reservation,restaurant_suggestion,Mana_ nyaata_ A ayy oo dha_ amma_ yeroo_ kanatti_ cir eef_ bakka_ naf_ arg u_ dandeess a ? _
+"Mana nyaata Dureettidha guyyaa dhaloota koo Guraandhala 2f, waaree duura bakka afur na qabu dandeessa",restaurant_reservation,restaurant_reservation,"Mana_ nyaata_ D ur ee tt idha_ guyyaa_ dhal oota_ koo_ G uraan dhala_ 2 f ,_ waaree_ d uu ra_ bakka_ af ur _ na_ qabu_ dandeessa_"
+Mana dhugaatii Wabiidha nama saddeetiif bakka nama 2f akkan qabadhuuf na gargaruu dandeessa,restaurant_reservation,restaurant_reservation,Mana_ dh ug aatii_ W ab ii dha_ nama_ sad dee t iif_ bakka_ nama_ 2 f_ akkan_ qab adhuuf_ na_ gargaruu_ dandeessa_
+Sa'aatti 6tti laqaanaf mana nyaata Ilillitti teessoo 5 na qabu dandeessa,restaurant_reservation,restaurant_reservation,Sa' aatti_ 6tti_ laq aan af_ mana_ nyaata_ I l ill itti_ teessoo_ 5_ na_ qabu_ dandeessa_
+Teessoo nama 6f ta'u kaaffee Ilillii dha maqaa koodhan sa'aatii waarree duraa sa'aatti 2:00tti na qabu dandeessa?,restaurant_reservation,restaurant_reservation,T eess oo_ nama_ 6 f_ ta'u_ k aa ff ee_ I l ill ii_ dha_ maqaa_ koo dhan_ sa'aatii_ w aar r ee_ duraa_ sa'aatti_ 2 : 00 tti_ na_ qabu_ dandeess a ? _
+Maqaa Caala jeedhun mana nyaata Seenaati sa'aati 6 WDtti teessoo nama 5f akka na qaban goochu dandeessa,restaurant_reservation,restaurant_reservation,Maqaa_ C aala_ jeedh un_ mana_ nyaata_ S een aati_ sa'aati_ 6_ WDtti_ teessoo_ nama_ 5 f_ akka_ na_ qaban_ goo chu_ dandeessa_
+Maaloo mana nyaata Gadaatti  namoota 6f ta'uu na qopheessuu dandeessa,restaurant_reservation,restaurant_reservation,Maaloo_ mana_ nyaata_ Gad aatti_ nam oota_ 6 f_ ta' uu_ na_ qopheess uu_ dandeessa_
+Teessoo 6 mana nyaata Milkoodha sa'aati 12tti naf qabu dandeessa,restaurant_reservation,confirm_reservation,T eess oo_ 6_ mana_ nyaata_ Mil koo dha_ sa'aati_ 1 2tti_ naf_ qabu_ dandeessa_
+Guyyaa bori sa'aati 7WBtti ajaajni koo mana nyaata nama 2fi akka fudhaatame naf mirkaneessi,restaurant_reservation,confirm_reservation,Guyyaa_ bor i_ sa'aati_ 7 WBtti_ ajaaj ni_ koo_ mana_ nyaata_ nama_ 2 fi_ akka_ fudh aat ame_ naf_ mirkaneessi_
+Mana nyaata Kichuu keessatti namoota sagaliif sa'aatii lamatti bakki akka qabamu gochuu nan danda'aa,restaurant_reservation,restaurant_reservation,Mana_ nyaata_ K ich uu_ keessatti_ nam oota_ sagal iif_ sa'aatii_ lam atti_ bakk i_ akka_ qabamu_ gochuu_ nan_ danda'aa_
+"Caamsaa 6, galgaala sa'aati 2f mana nyaata Giftiidha bakka 4 qabachu nan danda'aa",restaurant_reservation,restaurant_reservation,"Caamsaa_ 6 ,_ gal g aala_ sa'aati_ 2 f_ mana_ nyaata_ G if t ii dha_ bakka_ 4_ qabachu_ nan_ danda'aa_"
+Gatiin ykn filannoon Marareef kenname akkami,restaurant_reviews,restaurant_reviews,Gatiin_ y k n_ fil ann oon_ Mar ar eef_ kenn ame_ akkam i_
+Nyaannii filatamaan naannoo naqamteetti sirriitti beekamu kamii,restaurant_reviews,restaurant_reviews,Ny aann ii_ filat amaan_ naannoo_ n aqam t eetti_ sirr iitti_ beek amu_ kam ii_
+Maaloo oromiyaa keessatti bakkeewwan caccabsaan sirriitti filatamu naaf eeri,restaurant_reviews,restaurant_reviews,Maaloo_ oromiyaa_ keessatti_ bakk eewwan_ c accab saan_ sirr iitti_ filat amu_ naaf_ eeri_
+Nyaanni maamiltoonni yeroo hunda filatan kami,restaurant_reviews,restaurant_reviews,Ny aanni_ maam il toonni_ yeroo_ hunda_ filat an_ kami_
+Namoonni nyaata aadaa Oromoo isa kam laaqanaaf filatu,restaurant_reviews,restaurant_reviews,Nam oonni_ nyaata_ aadaa_ Oromoo_ isa_ kam_ laaq an aaf_ filat u_
+Abootiin gadaa buna qalaa baay'ee ni jaallatuu ,restaurant_reviews,restaurant_reviews,A b oot iin_ gad aa_ buna_ qalaa_ baay'ee_ ni_ jaall at uu_
+Daadhiin dhiibbaa akkamii qabaa,restaurant_reviews,ingredients_list,D aadh iin_ dh ii bbaa_ akkamii_ qabaa_
+Maamiltoonni waa'ee cororssaa maal jedhu,restaurant_reviews,restaurant_reviews,M aam il toonni_ w aa'ee_ c oror ss aa_ maal_ jedhu_
+Yeroo hunda nyaanni aadaa oromoo filannoof hin dhiyaanne maal jedhama,restaurant_reviews,restaurant_reviews,Yeroo_ hunda_ ny aanni_ aadaa_ oromoo_ fil ann oof_ hin_ dhiy aann e_ maal_ jedh ama_
+Maaloo bunni qalaa maaliif akkas jaallatama,restaurant_reviews,restaurant_reviews,Maaloo_ b un ni_ qalaa_ maal iif_ akk as_ jaall at ama_
+Namoonni buna Harargee dhugan sadarkaa akkamii kennuuf,restaurant_reviews,restaurant_reviews,Nam oonni_ buna_ Har arg ee_ dh ug an_ sadarkaa_ akkamii_ kenn uuf_
+Nyaanni aadaa filatamaa naannoo kanatti beekamu maali,restaurant_reviews,restaurant_reviews,Ny aanni_ aadaa_ filat amaa_ naannoo_ kanatti_ beek amu_ maali_
+Salaaletti nyaanni yeroo mara maamiltoonni flatan maal jedhama,restaurant_reviews,restaurant_reviews,S al aal e tti_ ny aanni_ yeroo_ m ara_ maam il toonni_ f l atan_ maal_ jedh ama_
+Kakuu maammeetti nyaanni aadaan yeroo hedduu maamiltoonni flatan naaf eeri,restaurant_reviews,restaurant_reviews,K ak uu_ maam mee tti_ ny aanni_ aad aan_ yeroo_ h e dd uu_ maam il toonni_ f l atan_ naaf_ eeri_
+Kamiseetti nyaanni yeroo hedduu filatamu tareessi,restaurant_reviews,restaurant_reviews,K am is eetti_ ny aanni_ yeroo_ h e dd uu_ filat amu_ t ar eessi_
+Cuukkoo yoon yaale akkami,restaurant_reviews,restaurant_reviews,Cuukk oo_ yoon_ y aal e_ akkam i_
+Manneen nyaata Finfinnee keessa jiran nyaata Oromoo sirritti hojjeetan jiruuu,restaurant_suggestion,restaurant_suggestion,Mann een_ nyaata_ Finfinnee_ keessa_ jiran_ nyaata_ Oromoo_ sirr itti_ hojjee t an_ jir uu u_
+"Nyaata aadaa Wallagaa mi'aawaa, Jimmaa keessa essattin argachuu danda'aa",restaurant_suggestion,restaurant_suggestion,"Nyaata_ aadaa_ W all ag aa_ mi'aaw aa ,_ Jimmaa_ keessa_ ess att in_ argachuu_ danda'aa_"
+Naannoo mana jireenya kooti manna nyaata argachuun danda'aa,restaurant_suggestion,restaurant_suggestion,Naannoo_ mana_ jireenya_ kooti_ man na_ nyaata_ argachuun_ danda'aa_
+Filannoowwan gaariin ala nyaachuuf  ta'an maal fa'a,restaurant_suggestion,travel_suggestion,F il ann oowwan_ gaariin_ ala_ nyaachuuf_ ta'an_ maal_ fa' a_
+Manneen nyaataa gaarii jettee yaaddu tokko tokko irraatti gorsaa na kennuu dandeessaa,restaurant_suggestion,travel_suggestion,Mann een_ nyaataa_ gaarii_ je tt ee_ yaad d u_ tokko_ tokko_ irraatti_ gor saa_ na_ kennuu_ dandeessaa_
+Ganama kana ciree eessaa akkan argachuu danda'uu natti himu dandeessa,restaurant_suggestion,restaurant_suggestion,Gan ama_ kana_ cir ee_ eessaa_ akkan_ argachuu_ danda' uu_ natti_ himu_ dandeessa_
+"Mannen nyaata, nyaatni Oromoo qulqullinan itti qopha'aan Amboo keessa jiran natti himi",restaurant_suggestion,meal_suggestion,"Mann en_ nyaat a,_ nyaat ni_ Oromoo_ qulqull in an_ itti_ qoph a' aan_ Amboo_ keessa_ jiran_ natti_ himi_"
+Finfinnee keessaa manni nyaata aadaa Oromo argataan eessaa,restaurant_suggestion,restaurant_suggestion,Finfinnee_ keessaa_ manni_ nyaata_ aadaa_ Orom o_ arg at aan_ eessaa_
+Naannoo kana manni nyaata afeeraa laaqanaf gaariidha jeettu kami,restaurant_suggestion,restaurant_suggestion,Naannoo_ kana_ manni_ nyaata_ af eer aa_ laaqanaf_ gaariidha_ jee ttu_ kami_
+Bakkeewwan ani burger mi'aawaa itti fudhadhu naannoo kanati beektaa,restaurant_suggestion,travel_suggestion,Bakk eewwan_ ani_ b ur g er _ mi'aaw aa_ itti_ fudh adhu_ naannoo_ kan ati_ beek taa_
+Akka yaada keetti naannoo kanaa bakka nyaataa hundarra gaarii ta'e eessaa argachuun danda'a,restaurant_suggestion,restaurant_suggestion,Akka_ yaada_ k eetti_ naannoo_ kanaa_ bakka_ nyaataa_ hund arra_ gaarii_ ta'e_ eessaa_ argachuun_ danda'a_
+Mannii nyaata Cuumboo mi'aawaa qopheessu Naqamtee keessa essaa jira,restaurant_suggestion,restaurant_suggestion,Mann ii_ nyaata_ Cuumboo_ mi'aaw aa_ qopheess u_ Naqamtee_ keessa_ essaa_ jira_
+Haraar keessaa manni nyaata Oromoo beekamoo ta'aan jiruu,restaurant_suggestion,restaurant_suggestion,Har aar _ keessaa_ manni_ nyaata_ Oromoo_ beek amoo_ ta' aan_ jiruu_
+Mannii nyaata hawwata ta'e magaala kana jiraa,restaurant_suggestion,restaurant_suggestion,Mann ii_ nyaata_ haww ata_ ta'e_ magaala_ kana_ jiraa_
+Mana nyaata Oromoo eessan argachuu danda'aa,restaurant_suggestion,meal_suggestion,Mana_ nyaata_ Oromoo_ eess an_ argachuu_ danda'aa_
+Shashaamannee  keessatti manneen nyaataa Oromoo gaariin jiraachuu isaanii beektaa,restaurant_suggestion,restaurant_suggestion,Sh ash aam ann ee_ keessatti_ m ann een_ nyaataa_ Oromoo_ gaariin_ jir aachuu_ is aanii_ beek taa_
+Bakkan amma taa'ee eegaa jiru kana maaloo tolasaaf qoodi,share_location,share_location,B akkan_ amma_ t aa'ee_ ee gaa_ jiru_ kana_ maaloo_ tol as aaf_ qood i_
+Abdiidhaan amma mana huccuu aadaa haadha caayaan jira jedhiin,share_location,share_location,A b dii dh aan_ amma_ mana_ h u cc uu_ aadaa_ h aadha_ c aay aan_ jira_ jedhiin_
+Caaltuun hoteela ililliitti akka na dubbistu dhaamiif,share_location,interest_rate,C aalt uun_ hoteela_ il ill iitti_ akka_ na_ dubbis tu_ dh aam iif_
+Bakkan amma jiru bilbilee caalaatti himuu nan danda'aa,share_location,make_call,B akkan_ amma_ jiru_ bilbil ee_ caal aatti_ himuu_ nan_ danda'aa_
+Bakkan amma jiru kana Tolasaaf yoon hime maal rakkoo qaba,share_location,share_location,B akkan_ amma_ jiru_ kana_ Tol as aaf_ yoon_ him e_ maal_ rakk oo_ qaba_
+Obolaan koo akka nabira dhufaniif amma bakkan jiru itti himi,share_location,share_location,O bol aan_ koo_ akka_ n ab ira_ dhuf aniif_ amma_ bakkan_ jiru_ itti_ himi_
+Adaraa eessatti argamu obboloota koof eeri,share_location,share_location,Adaraa_ eessatti_ argamu_ o b bol oota_ koof_ eeri_
+Mana keenya isa haaraa keessatti akkan argamu Jaalallee kootti himi,share_location,share_location,Mana_ keenya_ isa_ haar aa_ keessatti_ akkan_ argamu_ Jaal allee_ kootti_ himi_
+Hacaaluuf iddoon amma itti argamu yaadachiisi,share_location,share_location,H a caal uuf_ idd oon_ amma_ itti_ argamu_ yaadachiisi_
+Bakka dura itti wal argine akkan jiru jaalallee koof qoodi,share_location,share_location,Bakka_ dura_ itti_ wal_ arg in e_ akkan_ jiru_ jaalallee_ koof_ qood i_
+Dafanii akka na qaqqabaniif bakkan amma jiru maatii kiyyaan ga'i,share_location,share_location,D af an ii_ akka_ na_ q aq qab aniif_ bakkan_ amma_ jiru_ maatii_ k iyy aan_ ga' i_
+Adaraa kallattiin amma irra imalaa jiru maatii kootti beeksisi,share_location,share_location,Adaraa_ kallatt iin_ amma_ irra_ imal aa_ jiru_ maatii_ kootti_ beeksisi_
+Abbaa kootiin daandii guddaarratti koottuu jedhii itti himi,share_location,share_location,A bbaa_ kootiin_ d aan dii_ gudd aar r atti_ koo tt uu_ jedhii_ itti_ himi_
+Maqaala naqamtee akkan jiru Tolasaatti himuu dandeessaa,share_location,text,M aq aala_ n aqam tee_ akkan_ jiru_ Tol as aatti_ himuu_ dandeessaa_
+Bakkan amma itti argamu kana Obseef qoodi,share_location,share_location,B akkan_ amma_ itti_ argamu_ kana_ O b s eef_ qood i_
+Caalaaf bakka argama koo qooduu dandeessa,share_location,share_location,Caal aaf_ bakka_ argama_ koo_ qood uu_ dandeessa_
+Dibaabee tarre bittaa kootti na dabaali maaloo,shopping_list_update,shopping_list_update,D i baa b ee_ tarre_ bittaa_ kootti_ na_ dab aal i_ maaloo_
+Qullubii adi bittaadhaf tarree bitta koo keessatti dabalu nan danda'aa,shopping_list_update,shopping_list_update,Q ul l ub ii_ ad i_ bitt aadh af_ tarree_ bitta_ koo_ keessatti_ dabalu_ nan_ danda'aa_
+Tarree bittaa koo irratti Muuzaa dabaluu nan danda'aa,shopping_list_update,shopping_list_update,Tarree_ bittaa_ koo_ irratti_ M uu zaa_ dabaluu_ nan_ danda'aa_
+Maaloo buna  tarree bittaa kootti dabaluu dandeessaa,shopping_list_update,shopping_list_update,Maaloo_ buna_ tarree_ bittaa_ kootti_ dabaluu_ dandeessaa_
+Torbaan dhufu bittaaf  yeroon deemutti burtukaana bitu akkan hin daganne na yaadachiisi maaloo,shopping_list_update,transactions,Torbaan_ dhufu_ bitt aaf_ yeroon_ deem utti_ b ur t u k aana_ bit u_ akkan_ hin_ d ag anne_ na_ yaadachiisi_ maaloo_
+Tarree bitta koo kana irratti uffaata halkaani naf dabali maaloo,shopping_list_update,shopping_list_update,Tarree_ bitta_ koo_ kana_ irratti_ u ff aata_ h al k aan i_ naf_ dabali_ maaloo_
+Akkamittan baaduun tarree bittaa koo irra yoo hin jiraanne qofa dabalu danda'a,shopping_list_update,shopping_list_update,Akkamittan_ baa d uun_ tarree_ bittaa_ koo_ irra_ yoo_ hin_ jir aann e_ qofa_ dabalu_ danda'a_
+Tarree bittaa kootti burtuukanni yoo hin dabalamne ta'e akkamittan dabaladha,shopping_list_update,shopping_list_update,Tarree_ bittaa_ kootti_ b ur t uu kan ni_ yoo_ hin_ dabal am ne_ ta'e_ akkamittan_ dabal adha_
+Saamuuna uffaata tarree gurgurtaa koo irratti dabalamu na mirkaneessu dandeessa,shopping_list_update,shopping_list_update,S aam uu na_ u ff aata_ tarree_ gurgurtaa_ koo_ irratti_ dabal amu_ na_ mirkaneessu_ dandeessa_
+"Burtuukanin tarree bitta koo keessatti akka hammatame mirkaneessuu dandeessa, Yoo hin jiranne maaloo itti dabali",shopping_list_update,shopping_list_update,"B ur t uu kan in_ tarree_ bitta_ koo_ keessatti_ akka_ hamm atame_ mirkaneessuu_ dandeess a,_ Y oo_ hin_ jir anne_ maaloo_ itti_ dabali_"
+Kookiin tarre bittatti  hin dabalamne yoo ta'e na dabalu dandeessa,shopping_list_update,shopping_list_update,Koo k iin_ tarre_ bitt atti_ hin_ dabal am ne_ yoo_ ta'e_ na_ dabalu_ dandeessa_
+Avookadoon tarree bitta kootti akka hin dabalamne ilaalte itti na dabalu dandeessa,shopping_list_update,shopping_list_update,A v oo k ad oon_ tarree_ bitta_ kootti_ akka_ hin_ dabal am ne_ il aalt e_ itti_ na_ dabalu_ dandeessa_
+Tarree bittaa koo hardhaa irratti teessoo dabalataa kaa’uu kee mirkaneessu dandeessa,shopping_list_update,shopping_list_update,Tarree_ bittaa_ koo_ har dhaa_ irratti_ teessoo_ dabal ataa_ k aa ’ uu_ k ee_ mirkaneessu_ dandeessa_
+Maaloo timaatima tarree bittaa koo irratti na dabali,shopping_list_update,shopping_list_update,Maaloo_ t im aat im a_ tarree_ bittaa_ koo_ irratti_ na_ dabali_
+Burtukaana tarree bittaa koo irratti dabalu hin dagatiini,shopping_list_update,shopping_list_update,B ur t u k aana_ tarree_ bittaa_ koo_ irratti_ dabalu_ hin_ d ag at ii ni_
+Tarree bittaa koo irratti buddeennni yoo hin jiranne itti dabaluu dandessa,shopping_list_update,shopping_list_update,Tarree_ bittaa_ koo_ irratti_ bu ddee n nni_ yoo_ hin_ jir anne_ itti_ dabaluu_ dandessa_
+Akkamittan bara kana mana barumsaaf baasii meeqa akkan baase beekuu danda'a,spending_history,spending_history,Akkamittan_ bara_ kana_ mana_ bar um s aaf_ baasii_ meeqa_ akkan_ baase_ beek uu_ danda'a_
+Yeroo dhiyoo asitti nyaata bunaf jeedhe herrega baankii koo irratti hammam akkan baasu natti himuu dandeessaa,spending_history,spending_history,Yeroo_ dhiyoo_ asitti_ nyaata_ bu naf_ jeedh e_ herrega_ baankii_ koo_ irratti_ hammam_ akkan_ baas u_ natti_ himuu_ dandeessaa_
+Baasii hangamin kiraa konkolaataf jedhee ji'oota darban keessaa baaseraa,spending_history,spending_history,Baasii_ hangamin_ kiraa_ konkol aataf_ jedh ee_ ji' oota_ darban_ keessaa_ baas er aa_
+Yeroo dhiyoo asitti meeqa akkan baase akkan baruf na gargaaruu dandeessa,spending_history,spending_history,Yeroo_ dhiyoo_ asitti_ meeqa_ akkan_ baase_ akkan_ bar uf_ na_ gargaaruu_ dandeessa_
+Waliigalaa kaleessaa guyyaa dhalootaf qarshii meeqa akkan baasee natti himuu dandeessa,spending_history,spending_history,Wal ii galaa_ kal eessaa_ guyyaa_ dhal oot af_ qarshii_ meeqa_ akkan_ baasee_ natti_ himuu_ dandeessa_
+Qarshii meeqan torbaan kana keessa Cuumboof jeedhe fixe,spending_history,spending_history,Qarshii_ meeqan_ torbaan_ kana_ keessa_ Cuum boo f_ jeedh e_ f ix e_
+Yeroo darbe guyyaa Eebba koo irratti hammam akkan fixe natti himu dandeessa,spending_history,spending_history,Yeroo_ darbe_ guyyaa_ Ee b ba_ koo_ irratti_ hammam_ akkan_ f ix e_ natti_ himu_ dandeessa_
+Dhiheenya kana dhugaa irratti hammam akkan baasee natti himuu dandeessa,spending_history,spending_history,Dh i h eenya_ kana_ dh u gaa_ irratti_ hammam_ akkan_ baasee_ natti_ himuu_ dandeessa_
+Sagaanta guyyaa dhaloota torban darbee irraatti hangamin fixe,spending_history,spending_history,S ag aan ta_ guyyaa_ dhal oota_ torban_ darbee_ irraatti_ hangamin_ f ix e_
+Baasiin ufaata kootii garmalee deemaa tureeraa,spending_history,travel_suggestion,Baasiin_ uf aata_ koot ii_ gar malee_ deem aa_ tur eer aa_
+Buna dhuguuf dhiyeenya kana meeqan baasa jira,spending_history,spending_history,Buna_ dh ug uuf_ dhiyeenya_ kana_ meeqan_ baa sa_ jira_
+Baasiin nyaataf jeedhe yeroo dhiyoo asitti baasee na shallaguu dandeessa,spending_history,spending_history,Baasiin_ ny aataf_ jeedh e_ yeroo_ dhiyoo_ asitti_ baasee_ na_ sh all ag uu_ dandeessa_
+Yeroo dhiyoo asitti baasiin imalaf baasa baasu dabala jiramoo,spending_history,spending_history,Yeroo_ dhiyoo_ asitti_ baas iin_ imal af_ baa sa_ baas u_ dabal a_ jir amoo_
+Baasiin Kununsaa riffeensa koof ji'oota kudha lama darban keessaa baasee beekun danda'aa,spending_history,spending_history,Baasiin_ K un un saa_ r i ff eensa_ koof_ ji' oota_ ku dha_ lama_ darban_ keessaa_ baasee_ beekun_ danda'aa_
+Bara kana keessa baasiin zayitaa nyaataf baase hangaam ta'eera,spending_history,spending_history,B ara_ kana_ keessa_ baas iin_ z ay it aa_ ny aataf_ baase_ han g aam _ ta'eera_
+Kaffaltiin bishaani koo yeroo darbe meeqa ture,spending_history,bill_balance,Kaffal tiin_ bishaan i_ koo_ yeroo_ darbe_ meeqa_ ture_
+Maaloo yoo naaf bilbile akkan hojiirra jiru barreeffamaan beeksisi,text,make_call,Maaloo_ yoo_ naaf_ bilbil e_ akkan_ ho ji irra_ jiru_ barreeffamaan_ beeksisi_
+Ergaa gabaaba baga geessanii Hiriyoota koof ergiif,text,text,E r gaa_ gab aab a_ b a ga_ g eess an ii_ Hir iyoota_ koof_ erg iif_
+Akkan dhufuu hin dandeenye Hambisaaf barreessi,text,text,Akkan_ dhuf uu_ hin_ dand eeny e_ H am bis aaf_ barreessi_
+Bor beellama irratti akkan hin argamne jaallallee kooitti naaf barreessi,text,text,Bor _ beel lama_ irratti_ akkan_ hin_ arg am ne_ jaall allee_ koo itti_ naaf_ barreessi_
+Baga ayyaana irreechaa geessan jedhii barreessiif hiriyoota koo maraaf,text,text,B a ga_ ayy aana_ irr ee ch aa_ g eess an_ jedhii_ barreessiif_ hir iyoota_ koo_ mar aaf_
+Baay'ee bareedda jedhiin jalallee koo barreeffamaan,text,text,B aay ' ee_ baree dd a_ jedhiin_ jal allee_ koo_ barreeffamaan_
+Ergaa barreeffamaa naaf ergi mee,text,make_call,E r gaa_ barreeff amaa_ naaf_ erg i_ mee_
+Boqochuu aartistii keenyaan gaddi akka natti dhaga'ame hiriyoota koof barreessi,text,text,B o qo chuu_ aar t is tii_ k eeny aan_ gad d i_ akka_ natti_ dhag a' ame_ hir iyoota_ koof_ barreessi_
+Ergaa barreeffamaan qal'oo mudhii soonsaa jedhiin jaalallee koon,text,text,E r gaa_ barreeffamaan_ q al ' oo_ m u dh ii_ s oo n saa_ jedhiin_ jaalallee_ koon_
+Gara biyyaa galaa waanin jiruuf maatii koof ergaa kana ergi,text,travel_notification,Gara_ biyy aa_ galaa_ waanin_ jir uuf_ maatii_ koof_ ergaa_ kana_ erg i_
+Akkan isa eegaa jiru caala barreessi beeksisi,text,text,Akkan_ isa_ ee gaa_ jiru_ caala_ barreessi_ beeksisi_
+Yeroon Finfinnee ga'u akkan bilbiluuf hiriyaa koo galaanee yaadachiisi,text,make_call,Yeroon_ Finfinnee_ ga' u_ akkan_ bilbil uuf_ hir iyaa_ koo_ gal aan ee_ yaadachiisi_
+Gidduu kana gara biyyaa akkan galu jaalallee koof barreessimee,text,travel_notification,Gidd uu_ kana_ gara_ biyy aa_ akkan_ galu_ jaalallee_ koof_ barreess imee_
+Farda yaabadhee dhufaa akkan jiru Caaltuutti barreessi,text,text,F ar da_ y aab adhee_ dhuf aa_ akkan_ jiru_ C aalt uutti_ barreessi_
+Sin jaalladha jedhii barreessiif Haadha kootiif ,text,text,S in_ jaall adha_ jedhii_ barreessiif_ H aadha_ koot iif_
+Maaloo caalaan 'baga gammadde' jedhii barreessiif,text,text,Maaloo_ caal aan_ ' b a ga_ g amm add e '_ jedhii_ barreessiif_
+Amma yeroon meeqa beeku nan danda'aa,time,time,Amma_ yeroon_ meeqa_ beeku_ nan_ danda'aa_
+Wallaaga bahaatti amma yeroon meeqa akka ta'e natti himu dandessaa,time,time,W all aa ga_ bah aatti_ amma_ yeroon_ meeqa_ akka_ ta'e_ natti_ himu_ dand essaa_
+Akka Lixaa Oromiyaatti amma yeroon meeqa,time,time,Akka_ L ix aa_ Oromiyaatti_ amma_ yeroon_ meeqa_
+Walteessa yeroo bahaa Afirikaattin amma kanatti yeroon meeqa ta'eera natti himii,time,time,Wal t eessa_ yeroo_ bahaa_ Afirik aa ttin_ amma_ kanatti_ yeroon_ meeqa_ ta'eera_ natti_ himii_
+Maaloo yeroon  meeqa akka ta'e natti himi,time,time,Maaloo_ yeroon_ meeqa_ akka_ ta'e_ natti_ himi_
+Oromiyaa keessa Gimbiitti amma yeroon meeqa akka ta'e natti himii maaloo,time,time,Oromiyaa_ keessa_ G im b iitti_ amma_ yeroon_ meeqa_ akka_ ta'e_ natti_ himii_ maaloo_
+Amma yeroon daqiqaa meeqa fi seekoondi meqaa wajjin ta'eera,time,travel_notification,Amma_ yeroon_ d aq iq aa_ meeqa_ fi_ s ee koo n d i_ m e qaa_ w aj j in_ ta'eera_
+Yeroon meeqa ta'uuf amma,time,time,Yeroon_ meeqa_ ta' uuf_ amma_
+Waaree booda yoo ta'e natti himi maaloo,time,min_payment,W aaree_ booda_ yoo_ ta'e_ natti_ himi_ maaloo_
+Akka Oromiyaatti amma yeroon meeqa ta'eera,time,time,Akka_ Oromiyaatti_ amma_ yeroon_ meeqa_ ta'eera_
+Finfinnee keessatti sa'aati meeqa ta'eera,time,time,Finfinnee_ keessatti_ sa'aati_ meeqa_ ta'eera_
+Amma yeroon meqaa akka ta'e natti himu dandessa,time,time,Amma_ yeroon_ m e qaa_ akka_ ta'e_ natti_ himu_ dandessa_
+Amma kana yeroon meeqa akka ta'e natti himi maaloo,time,time,Amma_ kana_ yeroon_ meeqa_ akka_ ta'e_ natti_ himi_ maaloo_
+Bishooftuutti yeroon meeqa,time,time,B ish oof t uutti_ yeroon_ meeqa_
+Adaama keessatti yeroon meeqa ta'era amma,time,time,Adaam a_ keessatti_ yeroon_ meeqa_ ta' er a_ amma_
+ Ammaa jechun yeroo meeqatti jechuudha,time,cook_time,Am maa_ je ch un_ yeroo_ meeq atti_ je ch uudha_
+Giddugali waalteessa yeroo kan Argeentina kan warra kan irraa addaa,timezone,timezone,Gidd u gal i_ waalteessa_ yeroo_ kan_ Ar g een t i na_ kan_ w arra_ kan_ irraa_ ad daa_
+Maaloo giddugala waalteessa yeroo kan Angoola akkan fayyadamuuf na qjeelchu dandeessa ,timezone,timezone,Maaloo_ giddugala_ waalteessa_ yeroo_ kan_ An g ool a_ akkan_ fayyadam uuf_ na_ q j eel chu_ dandeessa_
+Maalawiin giddugala waalteessa yeroo mataa ishee qabachuu dandeessii,timezone,timezone,Maal aw iin_ giddugala_ waalteessa_ yeroo_ m ataa_ ish ee_ qab achuu_ dandeess ii_
+Maaloo Gaanaan giddugala waalteessaa kam keessa akka jirtu akkan beekuf na gargarii,timezone,timezone,Maaloo_ G aanaan_ giddugala_ waalteessaa_ kam_ keessa_ akka_ jir tu_ akkan_ beekuf_ na_ gargarii_
+Amma Samaraadha ganamaa moo galgaala,timezone,share_location,Amma_ S am ar aadha_ gan amaa_ moo_ gal g aala_
+Maaloo giddugala waalteessa yeroo Jibuutii na barsiisii,timezone,timezone,Maaloo_ giddugala_ waalteessa_ yeroo_ J ib uu tii_ na_ barsiis ii_
+Koongoon gosaa giddugala waalteessa yeroo isaa kam gargaramtii,timezone,timezone,Koo n g oon_ go saa_ giddugala_ waalteessa_ yeroo_ isaa_ kam_ gargar am tii_
+Maaloo Sudaan giddugala waalteessa yeroo kam keessa akka jirtu natti himuu dandeessa,timezone,timezone,Maaloo_ S u d aan_ giddugala_ waalteessa_ yeroo_ kam_ keessa_ akka_ jir tu_ natti_ himuu_ dandeessa_
+Ummatni Oromoo giddugala waalteessa yeroo isaa kam fayyadamuu,timezone,timezone,U m m at ni_ Oromoo_ giddugala_ waalteessa_ yeroo_ isaa_ kam_ fayyadam uu_
+Jibuutii yoon deeme giddugala yeroo isaa kamin fayyadamaa,timezone,timezone,J ib uu tii_ yoon_ deem e_ giddugala_ yeroo_ isaa_ kamin_ fayyadam aa_
+Akkaa giddugala waalteessa yeroo Tookiyootti ganama meeqattin irribaa kahu qaba,timezone,timezone,Akk aa_ giddugala_ waalteessa_ yeroo_ T oo k iy ootti_ ganama_ meeq att in_ irr ibaa_ k ah u_ qaba_
+Giddugala waalteessa yeroo Oromiyaa natti himuu dandeessa,timezone,timezone,Giddugala_ waalteessa_ yeroo_ Oromiyaa_ natti_ himuu_ dandeessa_
+Akkata fayyadama giddugala waalteessa yeroo kan Loondoon na barsisii maaloo,timezone,timezone,Akk ata_ fayyad ama_ giddugala_ waalteessa_ yeroo_ kan_ L oo n d oon_ na_ bar sis ii_ maaloo_
+Wa'ee giddugala waalteessa yeroo kan Keeniyaa wan beektu irraa na qooduu dandeessa,timezone,timezone,W a' ee_ giddugala_ waalteessa_ yeroo_ kan_ Keeniyaa_ w an_ beek tu_ irraa_ na_ qood uu_ dandeessa_
+Naayirobiin giddugala waalteessa yeroo akkamii keessa akka jirtu natti himii,timezone,timezone,N aay ir o b iin_ giddugala_ waalteessa_ yeroo_ akkamii_ keessa_ akka_ jir tu_ natti_ himii_
+Wa'ee giddugala waalteessa yeroo kan Jibuutin fayyadamtu na barsiisii maaloo,timezone,timezone,W a' ee_ giddugala_ waalteessa_ yeroo_ kan_ J ib uu t in_ fayyadam tu_ na_ barsiis ii_ maaloo_
+Dhiyeenya kana gurgurtawwan rawwataman mal fa'ii,transactions,transactions,Dh iy eenya_ kana_ gurgur t aww an_ raww at aman_ mal_ fa'ii_
+Bittaa dhumaa hardhaa godhe maal akka ta'e natti himuu dandeessaa,transactions,transactions,Bitt aa_ dhum aa_ har dhaa_ godhe_ maal_ akka_ ta'e_ natti_ himuu_ dandeessaa_
+Bittaa koo meeshaa mana akkan ilaaluuf na qajeelchuu dandeessaa,transactions,transactions,Bitt aa_ koo_ mee sh aa_ mana_ akkan_ ilaal uuf_ na_ qajeel chuu_ dandeessaa_
+Koophee bittachuf Naqaamteetti maallaqa hangamiin fixe ture,transactions,spending_history,Koo ph ee_ bitt ach uf_ N aq aam t eetti_ maallaqa_ hangam iin_ f ix e_ ture_
+Ji'a fuulbaanatti wantoota shanan kaardii maasteeri koon bite na tarreessii,transactions,transactions,Ji'a_ f uu l baan atti_ wantoota_ sh an an_ kaardii_ m aas t eeri_ koon_ bite_ na_ tarr eess ii_
+Yeroo dhumaaf yoom bittaa akkan  raawwadhe beekun danda'aa,transactions,transactions,Yeroo_ dhum aaf_ y oo m _ bittaa_ akkan_ raaww adhe_ beekun_ danda'aa_
+Yeroo xumuraaf bittawwaan kaardii viizaa koon rawwadhe mal fa'ii,transactions,transactions,Yeroo_ xumur aaf_ bitt aww aan_ kaardii_ viizaa_ koon_ raww adhe_ mal_ fa'ii_
+Bittaan meeshaa inni dhuma maallaqa heeddu na baasisee,transactions,spending_history,Bitt aan_ mee sh aa_ inni_ dh uma_ maallaqa_ h ee dd u_ na_ baas isee_
+Maaloo baasii waliigalaa  bittaa koo isa dhiyoo naaf kennuu dandeessa,transactions,transactions,Maaloo_ baasii_ walii galaa_ bittaa_ koo_ isa_ dhiyoo_ naaf_ kennuu_ dandeessa_
+Bittaa kaardii Visaa koottin ji'a darbe keessa raawwatame natti agarsiisii,transactions,transactions,Bitt aa_ kaardii_ V isaa_ koo ttin_ ji'a_ darbe_ keessa_ raaww atame_ natti_ agar siis ii_
+Farfaanoota sagalee ani bite hunda galmeesite qabdaa,transactions,spending_history,F arfaan oota_ sagal ee_ ani_ bite_ hunda_ gal mee s it e_ qab daa_
+Baasii bittaa koo isa dhumaaf herrega qusaanna koo irraa amman hirdhisee natti himii,transactions,transactions,Baasii_ bittaa_ koo_ isa_ dhum aaf_ herrega_ qus aan na_ koo_ irraa_ amm an_ hir dh isee_ natti_ himii_
+Ji'a darbee bittan rawwataman jiruu,transactions,transactions,Ji'a_ darbee_ bitt an_ raww at aman_ jiruu_
+Akkamitti odeffannoo bittaa koo argachuu akkan danda'u natti himuu dandeessaa,transactions,transactions,Akkam itti_ o d e ff annoo_ bittaa_ koo_ argachuu_ akkan_ danda'u_ natti_ himuu_ dandeessaa_
+Maallaqni koo eessa akka deeme gabaabinaan ibsuu dandeessa,transactions,transactions,Maal laqni_ koo_ eessa_ akka_ deem e_ gab aab in aan_ ibs uu_ dandeessa_
+Kaardii  Vizaa koo irratti bittan yeroo xumuraf raawwatame natti agarsiisuu dandeessa,transactions,transactions,K aardii_ V i zaa_ koo_ irratti_ bitt an_ yeroo_ xumur af_ raaww atame_ natti_ agar siis uu_ dandeessa_
+Mallaqa koo naf dabarsii maaloo,transfer,calendar_update,M allaq a_ koo_ naf_ dabars ii_ maaloo_
+Maallaqa koo akkan sochosuf akkamitti na gargaruu dandessaa,transfer,transfer,Maallaqa_ koo_ akkan_ soch o s uf_ akkamitti_ na_ gargaruu_ dand essaa_
+ Herrega cheekii irraa Qr. b gara qabsisa liqii narra jirutti dabarsu dandeessa,transfer,transfer,Herrega_ cheekii_ irraa_ Qr._ b _ gara_ qab s isa_ liq ii_ narra_ jir utti_ dabarsu_ dandeessa_
+Herrega cheekii koo irraa gara herregaa qusannaa kootti Qr. 8000 amma na dabarsuu dandessaa,transfer,transfer,Herrega_ cheekii_ koo_ irraa_ gara_ h erre gaa_ qusannaa_ kootti_ Qr._ 8 000_ amma_ na_ dabarsuu_ dand essaa_
+Qarshii dhibba shan baankii Sinqee irraa gara baankii daldalatti erguu dandeessa,transfer,transfer,Qarshii_ dh ib ba_ sh an_ baankii_ Sinqee_ irraa_ gara_ baankii_ dald al atti_ erg uu_ dandeessa_
+Maaloo maallaqa akkaawuntii gidduutti sochoosuuf gargaari,transfer,transfer,Maaloo_ maallaqa_ akkaawuntii_ gidd uutti_ soch oos uuf_ gargaari_
+Maaloo akkata mallaqaa herrega baankii tokko irraa kan biratti dabarsan nati himu dandessa,transfer,transfer,Maaloo_ akk ata_ m all aqaa_ herrega_ baankii_ tokko_ irraa_ kan_ bir atti_ dabars an_ n ati_ himu_ dandessa_
+Akkamittin hiriyyaa kootif qaarshii kuma tokko herrega qusannaa koo irraa erguu danda'a,transfer,transfer,Akkam ittin_ hir iyyaa_ koot if_ q aar sh ii_ kuma_ tokko_ herrega_ qusannaa_ koo_ irraa_ erg uu_ danda'a_
+Akkamittan maallaqa herrega tokko irra gara biraatti dabarsu danda'a,transfer,transfer,Akkamittan_ maallaqa_ herrega_ tokko_ irra_ gara_ bir aatti_ dabarsu_ danda'a_
+Obboleettii koottif qarshii 1000 herega gudunfa koo irraa  dabarsii maaloo,transfer,transfer,O b bol ee ttii_ koo tt if_ qarshii_ 1 000_ h er e ga_ gu d un f a_ koo_ irraa_ dabars ii_ maaloo_
+Herrega qusannaa Gudunfaa koo irraa gara herrega cheekii Ispeeshalii kootti  qarshii kuma sadif fi dhiba shan dabarsuu dandeessaa,transfer,transfer,Herrega_ qusannaa_ Gu d un faa_ koo_ irraa_ gara_ herrega_ cheekii_ I s p ee sh al ii_ kootti_ qarshii_ kuma_ sad if_ fi_ dh ib a_ sh an_ dabarsuu_ dandeessaa_
+Herregaa baankii koo irraa qarshii dhibba lama Boontuuf dabarsii maloo,transfer,transfer,Herre gaa_ baankii_ koo_ irraa_ qarshii_ dh ib ba_ lama_ Boon tuuf_ dabars ii_ maloo_
+Maallaqa koo sochosuu nan danda'a,transfer,transfer,Maallaqa_ koo_ soch o suu_ nan_ danda'a_
+Qr. x herrega qusannaa irraa gara cheekiitti akkan erguuf na gargari,transfer,transfer,Qr._ x _ herrega_ qusannaa_ irraa_ gara_ ch eek iitti_ akkan_ erg uuf_ na_ gargari_
+Qusaanaf herregaa cheekii koo irraa Qr. 2200 gara herrega Gudunfa kootti naf dabarsu dandeessa,transfer,transfer,Q u s aan af_ h erre gaa_ cheekii_ koo_ irraa_ Qr._ 2 2 00_ gara_ herrega_ Gu d un f a_ kootti_ naf_ dabarsu_ dandeessa_
+hatattaman mallaqa koo herrega baankii Awaash irraa gara herrega baankii Oromiyaatti naf ergi.,transfer,balance,h atatt aman_ m allaq a_ koo_ herrega_ baankii_ Awaash_ irraa_ gara_ herrega_ baankii_ Oromiyaatti_ naf_ erg i._
+Afaan Oromoon nagaa jeechuuf jechoota akkamiin fayyadama,translate,translate,Afaan_ Oromoon_ nagaa_ jee ch uuf_ je ch oota_ akkam iin_ fayyad ama_
+Akkamittan Afaan Oromoon siin wal baruun barbadaa jedha,translate,translate,Akkamittan_ Afaan_ Oromoon_ s iin_ wal_ bar uun_ barbad aa_ jedha_
+Akkaataa Afaan Oromootiin  nagaan bula jedhu na barsiisuu dandeessaa,translate,translate,Akk aataa_ Afaan_ Oromoot iin_ nag aan_ bu la_ jedhu_ na_ barsiis uu_ dandeessaa_
+Jaalala koo afaan oromoon akkamittin ibsachu danda'aa,translate,translate,Jaal ala_ koo_ af aan_ orom oon_ akkamittin_ ibs achu_ danda'aa_
+Afaan Oromoon baga nagaan dhuftan akkamiiti akkan jeedhu natti himii maaloo,translate,translate,Afaan_ Oromoon_ b a ga_ nag aan_ dhuf t an_ akkam ii ti_ akkan_ jeedhu_ natti_ himii_ maaloo_
+Afaan oromoon cukkoon akkamitti barreeffama,translate,translate,Afaan_ orom oon_ c ukk oon_ akkamitti_ barreeff ama_
+Afaan Oromoon nagaa bulten malii,translate,translate,Afaan_ Oromoon_ nagaa_ bu l t en_ mal ii_
+Afaan Oromoon olma gaarii akkamittin jedha,translate,translate,Afaan_ Oromoon_ ol ma_ gaarii_ akkamittin_ jedha_
+Finfinneetti akkam jeedhen annaan bitachu danda'a Afaan Oromoon,translate,translate,Finfinn eetti_ akkam _ jeedh en_ ann aan_ bit achu_ danda'a_ Afaan_ Oromoon_
+Afaan oromoon akkamitti konkolaataan qabatama,translate,translate,Afaan_ orom oon_ akkamitti_ konkol aat aan_ qab at ama_
+Akkaataa Afaan Oromoon nagaa walgaafatan na barsiisi maloo,translate,translate,Akk aataa_ Afaan_ Oromoon_ nagaa_ wal gaaf atan_ na_ bar siisi_ maloo_
+Afaan Oromoon nagaan bula akkamittin jedha,translate,translate,Afaan_ Oromoon_ nag aan_ bu la_ akkamittin_ jedha_
+Afaan Oromoon magaala kana aduu baasa jira akkamiinan jedha,translate,translate,Afaan_ Oromoon_ magaala_ kana_ ad uu_ baa sa_ jira_ akkam ii nan_ jedha_
+Afaan Oromoon deemun barbadaa akkamittin jeedha,translate,translate,Afaan_ Oromoon_ deem un_ barbad aa_ akkamittin_ jee dha_
+Oromiyaa keessatti dhifaama akkamitti gafaadha,translate,translate,Oromiyaa_ keessatti_ dhi f aama_ akkamitti_ gaf aadha_
+Oromiyaa keessatti akkamitti akka nagaa gaafatan beektaa,translate,translate,Oromiyaa_ keessatti_ akkamitti_ akka_ nagaa_ gaaf atan_ beek taa_
+Gara jimmaa Imaluu koof Mana hojii kootti ergaa barreeffamaan beeksisuu nan danda'aa,travel_notification,travel_notification,Gara_ jimmaa_ Imal uu_ koof_ Mana_ hojii_ kootti_ ergaa_ barreeffamaan_ beeksis uu_ nan_ danda'aa_
+Fulbaana 1 hanga Sadaasa 3 Keeniyaa akkan turu Abbaa koof himi,travel_notification,travel_notification,Fulbaana_ 1_ hanga_ S ad aasa_ 3_ Keeniyaa_ akkan_ tur u_ A bbaa_ koof_ himi_
+Workshooppii hirmaachuuf gara jamaayikaa Fulbaana 1 hanga Onkolollessa 1tti akkan imalu waajjira koo beeksisi,travel_notification,travel_notification,W or k sh oo pp ii_ hirm aach uuf_ gara_ j am aay ik aa_ Fulbaana_ 1_ hanga_ O nkol ol l essa_ 1 tti_ akkan_ imalu_ waajjira_ koo_ beeksisi_
+Boorana deemuuf geejjiba kam akkan filadhu maatii koo gaafadhu,travel_notification,travel_notification,Boo r ana_ deemuuf_ gee jji ba_ kam_ akkan_ fil adhu_ maatii_ koo_ gaafadhu_
+Torbee kana gara jimmaa akkan imaluu Maatii kootti nagaa naaf dhaami,travel_notification,travel_notification,Torb ee_ kana_ gara_ jimmaa_ akkan_ imal uu_ M aatii_ kootti_ nagaa_ naaf_ dh aam i_
+Hiriyoonni koo naqamtee deemaa akkan jiru beekuu isaanii naaf mirkaneessi,travel_notification,share_location,Hir iy oonni_ koo_ n aqam tee_ deem aa_ akkan_ jiru_ beek uu_ is aanii_ naaf_ mirkaneessi_
+Hiriyaakoo kanaadaa jiraatuuf Ancootee qabadheefii akkan deemu feedhii isaa gaafadhu,travel_notification,text,Hir iy aa koo_ kan aadaa_ jir aat uuf_ Ancoot ee_ qab adh eef ii_ akkan_ deemu_ f ee dh ii_ isaa_ gaafadhu_
+Maaloo turtii koo magaala Mattuu Sadaasa 5 hanga  Mudde 20tti ta'uu isaa hiriyaakoof himi,travel_notification,travel_notification,Maaloo_ turtii_ koo_ magaala_ M att uu_ S ad aasa_ 5_ hanga_ Mudde_ 20 tti_ ta' uu_ isaa_ hir iy aa koof_ himi_
+Maal qabadhee Ilu Abbaa boor akkan deemu maatii koo gaafadhu,travel_notification,travel_notification,Maal _ qabadhee_ I l u_ A bbaa_ boo r _ akkan_ deemu_ maatii_ koo_ gaafadhu_
+Manni hojii koo imalaakoo Fulbaana 20 hanga Onkoloolleessa 2 beekuu waan qabaniif yaadachiisi,travel_notification,travel_notification,Manni_ hojii_ koo_ imal aa koo_ Fulbaana_ 20_ hanga_ O nkol ool l eessa_ 2_ beek uu_ waan_ qab aniif_ yaadachiisi_
+Maaloo baankii koof ergaa daawwii ameerikaa akkan godhu naaf dhaamuu dandeessaa,travel_notification,interest_rate,Maaloo_ baankii_ koof_ ergaa_ daaww ii_ ameerik aa_ akkan_ godh u_ naaf_ dh aam uu_ dandeessaa_
+Imala koo gara Dambidoolloo Fulbaana 1 hanga onkoloolessa 10tti ta'uu isaa jaalallee koof himi,travel_notification,travel_notification,Imala_ koo_ gara_ D amb i dool l oo_ Fulbaana_ 1_ hanga_ o nkol ool essa_ 10tti_ ta' uu_ isaa_ jaalallee_ koof_ himi_
+Guyyaa lama booda gara koongoo akkan deemu akkamiin Hiriyaa koof himu,travel_notification,travel_notification,Guyyaa_ lama_ booda_ gara_ koo n g oo_ akkan_ deemu_ akkam iin_ Hir iyaa_ koof_ himu_
+Imalakoo Mudde 20  hanga amajjii 20 gara London Manajara koof naaf yaadachiisi,travel_notification,travel_notification,Imalakoo_ Mudde_ 20_ hanga_ am ajjii_ 20_ gara_ L o n d o n_ M an aj ara_ koof_ naaf_ yaadachiisi_
+Ameeriikaa daawwachuuf fedha guddaa akkan qabu mana hojii koo beeksisi,travel_notification,travel_notification,Amee r ii k aa_ daaww achuuf_ fe dha_ guddaa_ akkan_ qabu_ mana_ hojii_ koo_ beeksisi_
+Gara Jaappaan imaluuf waanin jiruuf maal fuudhee akkan deemuuf hiriyaakoo gaafadhu,travel_notification,travel_notification,Gara_ J aa pp aan_ imaluuf_ waanin_ jir uuf_ maal_ f uudh ee_ akkan_ deemuuf_ hir iy aa koo_ gaafadhu_
+Taphni gareen yeroo ayyaanaa taphatamu maali,travel_suggestion,travel_suggestion,T aph ni_ gar een_ yeroo_ ayy aanaa_ taph atamu_ maali_
+Oromiyaatti magaalli godambaa uumamaan beekamtu kami,travel_suggestion,weather,Oromiyaatti_ magaal li_ go d am baa_ uum amaan_ beek am tu_ kami_
+Harargeetti miira nama gammachiisu uumuuf maal gochuun qaba,travel_suggestion,travel_suggestion,Har arg eetti_ mi ira_ nama_ g amm ach iis u_ uum uuf_ maal_ gochuun_ qaba_
+Turistiin Dirre Dawwa deeme iddowwan akkami dawwachuu  qaba,travel_suggestion,travel_suggestion,Tur is tiin_ D irre_ D aww a_ deem e_ idd o wwan_ akkam i_ d aww achuu_ qaba_
+Maaloo maqaa bakka hawwata sadarkaa shanaffaa qabu Adaama keessa jiru natti himi,travel_suggestion,travel_suggestion,Maaloo_ maqaa_ bakka_ haww ata_ sadarkaa_ sh an aff aa_ qabu_ Adaam a_ keessa_ jiru_ natti_ himi_
+Imalakoo Baaletti godhurratti Haalan aadaa uumatichaan wal baru naaf eeri,travel_suggestion,weather,Imalakoo_ B aal e tti_ godh ur r atti_ H aal an_ aadaa_ uum at ich aan_ wal_ bar u_ naaf_ eeri_
+Adaamaatti maal hojjechuu akkan qabne eenyuun gaafadhu,travel_suggestion,travel_suggestion,Adaam aatti_ maal_ hojjech uu_ akkan_ qab ne_ eeny uun_ gaafadhu_
+Ji'a kana keessaa iddoon turistootan baayyee dawwatamee natti himi,travel_suggestion,spending_history,Ji'a_ kana_ keessaa_ idd oon_ tur is toot an_ baa yy ee_ d aww at amee_ natti_ himi_
+"Oromiyaa mara akkan daawwadhuuf, waantoota barbaachisan hundumaa naaf eeri",travel_suggestion,travel_suggestion,"Oromiyaa_ m ara_ akkan_ daaww adh uuf ,_ waan toota_ barbaachis an_ hund um aa_ naaf_ eeri_"
+Finfinnee keessaa mana nyaata gaariin jiraa,travel_suggestion,restaurant_suggestion,Finfinnee_ keessaa_ mana_ nyaata_ gaariin_ jiraa_
+Oromiyaatti Tulluu diimtuutti aanee Gaarri ol dheeraan kami,travel_suggestion,travel_suggestion,Oromiyaatti_ T ul l uu_ dii m t uutti_ aan ee_ G aar r i_ ol _ dh eer aan_ kami_
+"Itti aansee garamitti akkan imalu yaada barbaadaa jira, yaada naf keennu dandeessa",travel_suggestion,meal_suggestion,"I tti_ aan s ee_ gar am itti_ akkan_ imalu_ yaada_ barbaad aa_ jir a,_ yaada_ naf_ keennu_ dandeessa_"
+Ambotti mana amantaa deemuu nan danda'aa,travel_suggestion,restaurant_reviews,Am bo tti_ mana_ am an taa_ deemuu_ nan_ danda'aa_
+"Haroon waancii, laangaanoo waantoota nama bashannansiisan qabuu",travel_suggestion,travel_suggestion,"Har oon_ waan c ii ,_ l aan g aan oo_ waan toota_ nama_ b ashann an siis an_ qab uu_"
+Bineensi oromiyaa qofa keessatti argamu maali,travel_suggestion,translate,B in een si_ oromiyaa_ qofa_ keessatti_ argamu_ maali_
+Turtii baatii tokkoof Adaamaatti maallaqa hangamii qabaachuun qaba,travel_suggestion,travel_suggestion,Tur tii_ baatii_ tokk oof_ Adaam aatti_ maallaqa_ hangamii_ qabaachuun_ qaba_
+Yeroo  hojii wan dhageeffadhu toora taphaachistu hojii koo keessatti na dabalu dandeessa?,update_playlist,update_playlist,Yeroo_ hojii_ w an_ dhag eeff adhu_ toora_ taphaachistu_ hojii_ koo_ keessatti_ na_ dabalu_ dandeess a ? _
+Sirbaan guyyaa dhaloota taphaachifadhu toora taphachistuu guyyaa dhaloota koo keessa na galchu dandeessa,update_playlist,update_playlist,Sirb aan_ guyyaa_ dhal oota_ taphaach if adhu_ toora_ taphachistuu_ guyyaa_ dhal oota_ koo_ keessa_ na_ gal chu_ dandeessa_
+Sirboota baayy'ee toora taphachistuu aadaa keessatti dabali,update_playlist,update_playlist,Sirb oota_ baa yy ' ee_ toora_ taphachistuu_ aadaa_ keessatti_ dabali_
+Motii mootota kan jedhu toora taphaachistu haara koo keessa akka galu goodhi,update_playlist,update_playlist,M o tii_ m oot ota_ kan_ jedhu_ toora_ taphaachistu_ h aara_ koo_ keessa_ akka_ galu_ goodh i_
+Maaloo toora taphachistu koo keessatti farfaanna farfattoota gartuu Amboo dafii kootu jeedhu naf dabali,update_playlist,update_playlist,Maaloo_ toora_ taphachistu_ koo_ keessatti_ farfaanna_ f arf att oota_ gar tuu_ Amboo_ daf ii_ koot u_ jeedhu_ naf_ dabali_
+Sirbi 'birillee' jeedhu toora taphachistuu aadaa  keessaa akka naf galuu gochu dandeessa,update_playlist,update_playlist,Sirb i_ ' bir ill ee '_ jeedhu_ toora_ taphachistuu_ aadaa_ keessaa_ akka_ naf_ gal uu_ goch u_ dandeessa_
+Maaloo farfaanna kana toora taphachistu waqeeffana koo keessa galchun na gargaruu ,update_playlist,update_playlist,Maaloo_ farfaanna_ kana_ toora_ taphachistu_ w aq eeff ana_ koo_ keessa_ gal ch un_ na_ gargaruu_
+Farfaanna amma taphaachu jiru toora taphachisu jaalladhu keessatti na dabalu danda'aa,update_playlist,update_playlist,Farfaanna_ amma_ taphaach u_ jiru_ toora_ taphachis u_ jaall adhu_ keessatti_ na_ dabalu_ danda'aa_
+Sirbaa 'hambaa' jeedhu kana toora taphaachistu aadaa koo keessa naf galchii,update_playlist,update_playlist,Sirb aa_ ' ham baa '_ jeedhu_ kana_ toora_ taphaachistu_ aadaa_ koo_ keessa_ naf_ gal ch ii_
+Toora taphaachistu kootti farfaanna Addisuu kan madda haara galfi jeedhu na dabalu dandeessa,update_playlist,update_playlist,Toora_ taphaachistu_ kootti_ farfaanna_ A dd isuu_ kan_ m adda_ h aara_ gal fi_ jeedhu_ na_ dabalu_ dandeessa_
+Toora taphachistu kaadhana koo  keessatti farfaanna na dabalu dandeessa,update_playlist,update_playlist,Toora_ taphachistu_ k aadh ana_ koo_ keessatti_ farfaanna_ na_ dabalu_ dandeessa_
+Maaloo farafaanna amma kana toora taphachistu jaalladhutti keessatti na dabalu dandessa,update_playlist,update_playlist,Maaloo_ f ar af aan na_ amma_ kana_ toora_ taphachistu_ jaall adh utti_ keessatti_ na_ dabalu_ dandessa_
+Maaloo 'sitti adda hin bahu' kan Biliseen farfaatame toora taphachistuu koo keessa galchi,update_playlist,update_playlist,Maaloo_ ' s itti_ adda_ hin_ bah u '_ kan_ Bil is een_ f arf aat ame_ toora_ taphachistuu_ koo_ keessa_ gal ch i_
+Maaloo sirba kana toora taphachistu shaggooyye koo keessatti dabalu dandeessa,update_playlist,update_playlist,Maaloo_ sirba_ kana_ toora_ taphachistu_ sh ag goo yy e_ koo_ keessatti_ dabalu_ dandeessa_
+Farfaanna amma dhageeffacha jiru toora taphachistu abdi namati horutti na dabalu dandeessa,update_playlist,update_playlist,Farfaanna_ amma_ dhag eeff ach a_ jiru_ toora_ taphachistu_ ab d i_ nam ati_ hor utti_ na_ dabalu_ dandeessa_
+Sirbaa kana toora taphachistu qabsoo keessa galchu ni dandeessa,update_playlist,update_playlist,Sirb aa_ kana_ toora_ taphachistu_ qabsoo_ keessa_ gal chu_ ni_ dandeessa_
+Adaamaan yeroo ammaa kana ni ho'itii laata,weather,weather,Adaam aan_ yeroo_ ammaa_ kana_ ni_ ho ' i tii_ laata_
+Qilleensi kun shumburaa qotuuf gaariidha moo akkami,weather,recipe,Q ill een si_ k un_ sh um b ur aa_ qo tuuf_ gaariidha_ moo_ akkam i_
+Maaloo garbuu qotuuf amma ni mijataa,weather,weather,Maaloo_ gar b uu_ qo tuuf_ amma_ ni_ mij ataa_
+Haalli qilleensa torban kanaa magaala Bishooftuu maal fakkaata,weather,weather,H aal li_ qilleensa_ torban_ kanaa_ magaala_ B ish oof tuu_ maal_ fakk aata_
+Ijoolleen yeroo gara Yuunivarsitii dhufan wayyaa akkamii isaan barbaachisa,weather,international_visa,I j ool l een_ yeroo_ gara_ Y uun i v ars i tii_ dhuf an_ w a yyaa_ akkamii_ isaan_ barbaachisa_
+Maaloo naannoo adaamaatti haalli teempreecharaa hangami,weather,weather,Maaloo_ naannoo_ adaam aatti_ h aal li_ t ee m p r ee ch araa_ hangam i_
+Dirre dawaa jiraachuuf maal gochuun qaba,weather,weather,D irre_ dawaa_ jir aach uuf_ maal_ gochuun_ qaba_
+Maaloo haalli qilleensaa kun midhaaniif gaarii waan ta'u fakkaataa,weather,weather,Maaloo_ h aal li_ qill een saa_ k un_ mi dh aan iif_ gaarii_ waan_ ta'u_ fakk aataa_
+Teempireecharri gadi aanaan meeqaa Ambotti,weather,min_payment,T ee m p ir ee ch arr i_ gadi_ aanaan_ meeq aa_ Am bo tti_
+Jimma yeroo gannaa deemuuf maal gochuun qaba,weather,travel_suggestion,Jimma_ yeroo_ g annaa_ deemuuf_ maal_ gochuun_ qaba_
+lafti yoo dummessaa'e waan roobu sitti fakkaataa,weather,weather,l af ti_ yoo_ d um m ess aa'e_ waan_ roob u_ s itti_ fakk aataa_
+Midhaan facaasuuf qonnaan bulaan oromoo waqtii akkamii eega,weather,international_visa,M i dh aan_ f a c aas uuf_ qo nn aan_ bu l aan_ oromoo_ w aq tii_ akkamii_ eega_
+Kaleessa hoo'i olaanaan oromiyaatti galmaa'e meeqa ture,weather,weather,Kal eessa_ hoo ' i_ ol aanaan_ orom iyaatti_ gal m aa'e_ meeqa_ ture_
+Haalli qilleensa torban kanaa maal fakkaata ,weather,weather,H aal li_ qilleensa_ torban_ kanaa_ maal_ fakk aata_
+Maaloo habaaboon yeroo kam akka daraaru naaf eeri,weather,weather,Maaloo_ h ab aab oon_ yeroo_ kam_ akka_ dar aar u_ naaf_ eeri_
+Dirree dawaan Ho'i isaa meeqa irra jira amma,weather,weather,Dirree_ daw aan_ Ho ' i_ isaa_ meeqa_ irra_ jira_ amma_

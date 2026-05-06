@@ -14,7 +14,7 @@ def naive_bayes_hyperparameter():
     Best k (BPE merges)      : 1500
     Best alpha (smoothing)   : 0.1
     """
-    dl = DataLoader("orm")
+    dl = DataLoader("xho")
 
     # hyperparameter grid
     k_values = [100, 200, 300, 500, 750, 1000, 1500, 2000]
